@@ -36,4 +36,4 @@ Settings > Pages > Source: **GitHub Actions**, then push to `main`. The workflow
 
 ## Design
 
-Styled after the owner's Karnak app (colours, type, components) with original SVG drawings made by `scripts/art.py`: no photos, no copied plans. See `docs/RECOVERY.md`.
+Own Rome identity (travertine, terracotta, arches) with original SVG drawings from `scripts/art.py` and credited Wikimedia Commons photos listed in `content/photos.json`. See `docs/RECOVERY.md` and `docs/PHOTOS.md`.

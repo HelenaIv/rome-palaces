@@ -6,13 +6,13 @@ none is a survey, an elevation or a plan of a real building, and the pages say s
 import html
 import math
 
-INK = "#273a30"
-GOLD = "#b58a4d"
-SAND = "#e9dfcc"
-STONE = "#8d784f"
-OPEN = "#3d7a4f"
-CLOSED = "#a24a30"
-CERT = {"established": "#3d7a4f", "interpretation": "#3d6fb6", "disputed": "#c2762d", "unknown": "#8a8a80"}
+INK = "#231a15"
+GOLD = "#c0562c"
+SAND = "#e2d4ba"
+STONE = "#9a7b55"
+OPEN = "#2f6b4a"
+CLOSED = "#7a2f4a"
+CERT = {"established": "#2f6b4a", "interpretation": "#3d6fb6", "disputed": "#c2762d", "unknown": "#8a8a80"}
 
 
 def esc(s):

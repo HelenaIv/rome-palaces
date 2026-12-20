@@ -13,7 +13,7 @@ import markdown
 
 import art
 from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VISIT, era_order,
-                  load_anatomy, load_map, load_sources, validate)
+                  load_anatomy, load_map, load_photos, load_sources, validate)
 
 DIST = ROOT / "dist"
 SITE = ROOT / "site"
@@ -38,6 +38,10 @@ def short(title):
     return title.replace("Palazzo della ", "").replace("Palazzo ", "")
 
 
+import hashlib as _hl
+ASSET_V = _hl.sha1(b"".join(open(p, "rb").read() for p in sorted((Path(__file__).resolve().parent.parent / "site").iterdir()))).hexdigest()[:8]
+
+
 def page(title, body, root="", current="", description=""):
     links = "".join(
         '<a href="%s%s"%s>%s</a>' % (root, href, ' aria-current="page"' if key == current else "", label)
@@ -46,10 +50,12 @@ def page(title, body, root="", current="", description=""):
     desc = esc(description or "An illustrated guide to the palazzi of Rome: which ones you can enter, which stay closed, and what each is built from.")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#273a30"><meta name="description" content="{desc}">
+<meta name="theme-color" content="#231a15"><meta name="description" content="{desc}">
 <title>{esc(title)}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css?v={ASSET_V}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
@@ -64,9 +70,9 @@ def page(title, body, root="", current="", description=""):
 <footer>
   <div class="footer-brand">ROME <span>Look at the door before you knock.</span></div>
   <div><a href="{root}method.html">About this draft &amp; method</a><a href="{root}sources.html">Sources</a><span>English</span></div>
-  <p>Illustrated research draft · Every drawing is original and either decorative or explanatory, never a survey · Opening times and access remain to be checked on site.</p>
+  <p>Research draft · Drawings are original and decorative or explanatory, never a survey · Photographs from Wikimedia Commons, credited where shown · Opening times still to be checked on site.</p>
 </footer>
-<script src="{root}assets/app.js" defer></script>
+<script src="{root}assets/app.js?v={ASSET_V}" defer></script>
 </body></html>
 """
 
@@ -97,6 +103,41 @@ def chip_group(key, label, items, open_=True):
             f'<div class="chips">{chips}</div></details>')
 
 
+from urllib.parse import quote
+
+PHOTOS = {}
+
+
+def photo_src(ph, w=1100):
+    return "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=%d" % (quote(ph["file"].replace(" ", "_")), w)
+
+
+def photo_page(ph):
+    return "https://commons.wikimedia.org/wiki/File:%s" % quote(ph["file"].replace(" ", "_"))
+
+
+def credit(ph):
+    lic = esc(ph["license"])
+    if ph.get("license_url"):
+        lic = f'<a href="{esc(ph["license_url"])}" rel="noopener">{lic}</a>'
+    return (f'{esc(ph["author"])} · {lic} · <a href="{photo_page(ph)}" rel="noopener">Wikimedia Commons</a>')
+
+
+def arch_photo(ph, root="", w=1100, lazy=True, cap=True):
+    img = (f'<img src="{photo_src(ph, w)}" alt="{esc(ph["caption"])}" '
+           f'{"loading=\"lazy\" " if lazy else ""}decoding="async" onerror="this.closest(\'figure\').classList.add(\'broken\')">')
+    c = (f'<figcaption><span>{esc(ph["caption"])}</span><small>{credit(ph)}</small></figcaption>' if cap else "")
+    return f'<figure class="arch-photo"><div class="arch">{img}</div>{c}</figure>'
+
+
+def card_visual(e, n):
+    phs = PHOTOS.get(e["id"])
+    if phs:
+        return (f'<span class="arch"><img src="{photo_src(phs[0], 700)}" alt="" loading="lazy" decoding="async" '
+                f'onerror="this.parentNode.remove()"></span>' + art.motif(e["styles"][0], n))
+    return art.motif(e["styles"][0], n)
+
+
 def card(e, n):
     search = " ".join([e["title"], e["area"], e["summary"]] + e["styles"] + e["eras"] + e["architects"]
                       + [f["name"] for f in e["families"]]).lower()
@@ -105,7 +146,7 @@ def card(e, n):
         f'data-eras="{esc("|".join(e["eras"]))}" data-styles="{esc("|".join(e["styles"]))}" '
         f'data-families="{esc("|".join(f["name"] for f in e["families"]))}" data-architects="{esc("|".join(e["architects"]))}" '
         f'data-area="{esc(e["area"])}" data-year="{e["sortYear"]}" data-name="{esc(e["title"])}" data-search="{esc(search)}">'
-        f'<a class="card-image" href="palazzi/{e["id"]}.html" aria-label="{esc(e["title"])}">{art.motif(e["styles"][0], n)}'
+        f'<a class="card-image" href="palazzi/{e["id"]}.html" aria-label="{esc(e["title"])}">{card_visual(e, n)}'
         f'<span class="num {"open" if e["access"] == "open" else "closed"}">{n}</span></a>'
         f'<div class="card-body"><span class="kicker">{esc(ACCESS[e["access"]])} · {esc(e["visit"])}</span>'
         f'<h3><a href="palazzi/{e["id"]}.html">{esc(e["title"])}</a></h3>'
@@ -141,6 +182,15 @@ def build_index(entries, mp):
         + chip_group("architect", "Architect", [(v, v) for v in archs], open_=False)
     )
     cards = "".join(card(e, nums[e["id"]]) for e in entries)
+    gal = []
+    for e in entries:
+        for ph in PHOTOS.get(e["id"], [])[:1]:
+            gal.append(f'<a class="gal-item" href="palazzi/{e["id"]}.html">{arch_photo(ph, w=800, cap=False)}<span>{esc(short(e["title"]))}</span></a>')
+    gallery_html = ""
+    if gal:
+        gallery_html = (f'<section class="section dark" id="pictures"><div class="section-head reveal">{eyebrow("In pictures")}'
+                        f'<h2>Doors, courts <em>and ceilings.</em></h2><p class="lede">Open-licensed photographs from Wikimedia Commons, with credits on each entry page.</p></div>'
+                        f'<div class="gallery reveal">{"".join(gal)}</div></section>')
 
     body = f"""
 <section class="hero">
@@ -158,6 +208,7 @@ def build_index(entries, mp):
     <p class="photo-note"><span>A palazzo in the manner of Rome’s 16th-century palaces, drawn for this guide</span><span>Decorative, not a real building</span></p>
   </div>
 </section>
+<div class="arcade" aria-hidden="true"></div>
 <div class="intro-strip"><p>Palazzi are sorted into two groups, open to the public and not open, and can be filtered by era, style, family and architect. Details stay marked until someone has checked them on site.</p><a href="method.html">About the method ↗</a></div>
 
 <section class="section" id="explore">
@@ -178,6 +229,7 @@ def build_index(entries, mp):
   </div>
 </section>
 
+{gallery_html}
 <section class="section band" id="browse">
   <div class="section-head reveal">
     {eyebrow("Browse the palazzi")}
@@ -263,7 +315,9 @@ def render_entry(e, entries, mp, sources):
         cites = "".join(
             f'<li><a href="../sources.html#{esc(ci["source"])}">{esc(sources[ci["source"]]["publisher"])}: {esc(sources[ci["source"]]["title"])}</a>'
             f' <span class="locator">({esc(ci["locator"])})</span></li>' for ci in c["citations"])
-        ev.append(f'<li id="claim-{cid}"><span class="badge cert-{c["certainty"]}">{esc(CERTAINTY[c["certainty"]])}</span> {esc(c["text"])}<ul class="cites">{cites}</ul></li>')
+        n_src = len(c["citations"])
+        ev.append(f'<li id="claim-{cid}"><span class="badge cert-{c["certainty"]}">{esc(CERTAINTY[c["certainty"]])}</span> {esc(c["text"])}'
+                  f'<details class="mini"><summary>{n_src} source{"s" if n_src != 1 else ""}</summary><ul class="cites">{cites}</ul></details></li>')
 
     questions = "".join(f"<li>{esc(q)}</li>" for q in e["questions"])
     caveats = "".join(f"<li>{esc(q)}</li>" for q in e["caveats"])
@@ -271,6 +325,18 @@ def render_entry(e, entries, mp, sources):
         f'<li><a href="../sources.html#{esc(s)}">{esc(sources[s]["publisher"])}: {esc(sources[s]["title"])}</a></li>' for s in e["sources"])
     fams = "".join(f'<li>{esc(f["name"])} <span class="muted">({esc(f["role"])})</span></li>' for f in e["families"])
     archs = "".join(f"<li>{esc(a)}</li>" for a in e["architects"]) or '<li class="muted">Not recorded</li>'
+
+    phs = PHOTOS.get(e["id"], [])
+    drawing = (f'<div class="art-panel">{art.motif(e["styles"][0], nums[e["id"]], big=True)}</div>'
+               '<p class="art-cap">Decorative drawing in the manner of the period. It is not an elevation or plan of this building.</p>')
+    if phs:
+        hero_art = arch_photo(phs[0], w=1000, lazy=False) + f'<div class="fallback">{drawing}</div>'
+    else:
+        hero_art = drawing
+    photos_html = ""
+    if phs:
+        photos_html = ('<section class="photos reveal"><h2>In pictures</h2><div class="photo-row">'
+                       + "".join(arch_photo(ph, root="../") for ph in phs) + '</div></section>')
 
     idx = [x["id"] for x in entries].index(e["id"])
     prev_e = entries[idx - 1] if idx > 0 else None
@@ -294,12 +360,12 @@ def render_entry(e, entries, mp, sources):
     <p class="badges">{access_badge(e)}<span class="badge visit">{esc(e["visit"])}</span>{statuses}</p>
   </div>
   <figure class="entry-art">
-    <div class="art-panel">{art.motif(e["styles"][0], nums[e["id"]], big=True)}</div>
-    <figcaption>Decorative drawing in the manner of the period. It is not an elevation or plan of this building.</figcaption>
+    {hero_art}
   </figure>
 </section>
 
 <section class="glance reveal">{glance}</section>
+{photos_html}
 
 <section class="where reveal">
   <div class="where-map">
@@ -328,12 +394,11 @@ def render_entry(e, entries, mp, sources):
   <nav class="toc" aria-label="On this page"><span class="eyebrow">On this page</span>{toc_html}</nav>
   <div class="prose">
     {body_html}
-    <section id="evidence"><h2>Evidence</h2>
-    <p class="muted">Numbers in the text point here. Each claim carries a certainty label and the sources behind it.</p>
-    <ol class="evidence">{"".join(ev)}</ol></section>
+    <details class="acc" id="evidence"><summary><span>Evidence behind the numbers</span><small>{len(ev)} claims</small></summary>
+    <ol class="evidence">{"".join(ev)}</ol></details>
     <section id="questions"><h2>Open questions</h2><ul>{questions}</ul>
     <div class="note-box"><b>Caveats</b><ul>{caveats}</ul></div></section>
-    <section id="sources"><h2>Sources for this entry</h2><ul>{srcs}</ul></section>
+    <details class="acc" id="sources"><summary><span>Sources</span><small>{len(e["sources"])} listed</small></summary><ul>{srcs}</ul></details>
   </div>
 </div>
 <nav class="pager" aria-label="Other palazzi">{pager}</nav>
@@ -396,7 +461,7 @@ def build_anatomy(sources):
         texts.append(
             f'<div class="step-text{" on" if i == 0 else ""}" data-step="{i}" data-layers="{" ".join(s["layers"])}">'
             f'<h3>{i+1}. {esc(s["label"])}</h3><p>{esc(s["text"])}</p>'
-            f'<span class="badge cert-{s["certainty"]}">{esc(CERTAINTY[s["certainty"]])}</span><ul class="cites">{cites}</ul></div>')
+            f'<span class="badge cert-{s["certainty"]}">{esc(CERTAINTY[s["certainty"]])}</span><details class="mini"><summary>Sources</summary><ul class="cites">{cites}</ul></details></div>')
     body = f"""
 <section class="section page-head">
   <div class="section-head">
@@ -424,21 +489,22 @@ def build_sources(entries, sources, meta):
         for s in e["sources"]:
             used.setdefault(s, []).append(e)
     anatomy_ids = {c["source"] for st in load_anatomy()["steps"] for c in st["citations"]}
-    rows = []
+    groups = {}
     for sid in sorted(sources, key=lambda k: (sources[k]["publisher"].lower(), sources[k]["title"].lower())):
-        s = sources[sid]
-        cited = [f'<a href="palazzi/{e["id"]}.html">{esc(short(e["title"]))}</a>' for e in used.get(sid, [])]
+        s_ = sources[sid]
+        cited = [f'<a href="palazzo/{e["id"]}.html">{esc(short(e["title"]))}</a>'.replace("palazzo/", "palazzi/") for e in used.get(sid, [])]
         if sid in anatomy_ids:
             cited.append('<a href="anatomy.html">Anatomy</a>')
-        rows.append(
-            f'<tr id="{esc(sid)}"><td><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a></td>'
-            f'<td>{esc(s["publisher"])}</td><td>{esc(s["kind"])}</td><td>{esc(s["accessed"])}</td><td>{", ".join(cited) or "–"}</td></tr>')
+        groups.setdefault(s_["kind"], []).append(
+            f'<li id="{esc(sid)}"><a href="{esc(s_["url"])}" rel="noopener">{esc(s_["title"])}</a> '
+            f'<span class="muted">{esc(s_["publisher"])} · accessed {esc(s_["accessed"])} · cited by {", ".join(cited) or "–"}</span></li>')
+    accs = "".join(
+        f'<details class="acc"><summary><span>{esc(k.capitalize())}</span><small>{len(v)}</small></summary><ul class="src-list">{"".join(v)}</ul></details>'
+        for k, v in sorted(groups.items()))
     body = f"""
 <section class="section page-head">
   <div class="section-head">{eyebrow("Sources")}<h1>Where the facts <em>come from.</em></h1><p class="lede">{esc(meta["note"])}</p></div>
-  <div class="table-wrap reveal"><table>
-  <thead><tr><th>Source</th><th>Publisher</th><th>Kind</th><th>Accessed</th><th>Cited by</th></tr></thead>
-  <tbody>{"".join(rows)}</tbody></table></div>
+  <div class="reveal">{accs}</div>
 </section>
 """
     return page(f"Sources – {TITLE} field guide", body, current="sources")
@@ -490,6 +556,8 @@ def main():
         sys.exit(1)
     sources, meta = load_sources()
     mp = load_map()
+    for ph in load_photos()["photos"]:
+        PHOTOS.setdefault(ph["palazzo"], []).append(ph)
     entries.sort(key=lambda e: e["title"].lower())
 
     if DIST.exists():
@@ -500,7 +568,7 @@ def main():
         shutil.copy(f, DIST / "assets" / f.name)
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     fav = art.logo().replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ', 1).replace(
-        "<path ", '<path fill="none" stroke="#273a30" stroke-width="2" ', 1)
+        "<path ", '<path fill="none" stroke="#231a15" stroke-width="2" ', 1)
     (DIST / "assets" / "favicon.svg").write_text(fav, encoding="utf-8")
 
     (DIST / "index.html").write_text(build_index(entries, mp), encoding="utf-8")

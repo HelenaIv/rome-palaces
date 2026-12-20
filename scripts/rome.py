@@ -60,6 +60,10 @@ def load_map():
     return json.loads((CONTENT / "map.json").read_text(encoding="utf-8"))
 
 
+def load_photos():
+    return json.loads((CONTENT / "photos.json").read_text(encoding="utf-8"))
+
+
 def load_anatomy():
     return json.loads((CONTENT / "anatomy.json").read_text(encoding="utf-8"))
 
@@ -197,6 +201,16 @@ def validate():
     for sid in mp["palazzi"]:
         if sid not in seen_ids:
             errors.append(f"map.json: position for unknown entry '{sid}'")
+    pids = set()
+    for ph in load_photos()["photos"]:
+        for key in ("id", "palazzo", "file", "caption", "author", "license", "checked"):
+            if not ph.get(key):
+                errors.append(f"photos.json: '{ph.get('id')}' is missing '{key}'")
+        if ph.get("palazzo") not in seen_ids:
+            errors.append(f"photos.json: '{ph.get('id')}' points to unknown entry '{ph.get('palazzo')}'")
+        if ph.get("id") in pids:
+            errors.append(f"photos.json: duplicate id '{ph.get('id')}'")
+        pids.add(ph.get("id"))
     for step in load_anatomy()["steps"]:
         for cit in step["citations"]:
             if cit["source"] not in sources:

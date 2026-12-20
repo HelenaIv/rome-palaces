@@ -44,3 +44,4 @@ Required headings: `## Where you are`, `## Who built it and who changed it`, `##
 - `content/map.json`: `bounds`, `river`, `landmarks`, and `palazzi` positions as [lon, lat]. Every entry needs a position. Approximate and hand-placed.
 - `content/anatomy.json`: steps with text, certainty and citations; rendered as the layered anatomy diagram.
 - `scripts/art.py`: original SVG generators. `scripts/rome.py` also bans terms from other projects in content and scripts.
+- `content/photos.json`: photos with `palazzo`, Commons `file`, `caption`, `author`, `license`, `license_url`, `checked`. Only licence-checked files.
