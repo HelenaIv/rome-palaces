@@ -60,3 +60,8 @@ Barberini start 1625 or 1627 and Borromini's role; Altemps founding 1477 or afte
 ## Single-source facts to confirm
 
 The 1936 French lease of Palazzo Farnese (one travel database only), the Spada perspective dimensions (Wikipedia only), and the Pamphilj (Navona) 1644–1650 dates (Wikipedia marks them as needing a citation).
+
+
+## Photos update (2026-12-21)
+
+Commons was allowed in the network settings. `content/photos.json` now holds 48 licence-checked photos for all 8 palazzi (see `docs/PHOTOS.md`). Not yet done: looking at each photo, adding more for Altemps, field-checking captions.

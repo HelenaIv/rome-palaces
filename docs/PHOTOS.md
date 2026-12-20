@@ -1,20 +1,28 @@
 # Photos
 
-The owner wants many open-licensed photos. Rule: a photo goes into `content/photos.json` only after its licence text has been seen on its Commons file page. Authors and licences are shown on the site.
+All photos come from Wikimedia Commons and are hot-linked (`Special:FilePath`), so the repo stays small. Each one shows author, licence and a link to the Commons file page.
 
-## Why this is slow
+## Rules
 
-From the assistant's sandbox, commons.wikimedia.org and upload.wikimedia.org are blocked (fetch and shell). Licences were read only from search-engine excerpts. If the owner allows those two hosts in Settings > Capabilities, a later chat can read licences through the Commons API and finish the list quickly.
+- Only files with a free licence (CC0, public domain, CC BY, CC BY-SA). No NC, no ND, no unknown.
+- The licence is read from the Commons API (`extmetadata`) and recorded in `content/photos.json` with the date in `checked`.
+- Captions only repeat what the Commons title or description says. Nobody has looked at every photo yet, so check each one on the page; a wrong one is deleted from `photos.json`.
+- If an image fails to load, the page falls back to the original SVG drawing.
+- No photos from the Karnak project are reused.
 
-## Listed (licence seen)
+## Current set (2026-12-21)
 
-Spada: Daderot, public domain. Altemps: two Sailko photos (CC BY-SA 3.0) and Giovanni Maggi's plan (public domain). Barberini: two Sailko photos (CC BY 2.5). Doria Pamphilj: antmoose (Creative Commons Attribution, version not seen: confirm on the file page).
+48 photos, all licences read from the Commons API: Spada 7, Farnese 8, Barberini 7, Doria Pamphilj 7, Colonna 7, Pamphilj (Piazza Navona) 4, Consulta 5, Altemps 3 (Altemps could not be re-listed because of rate limits; its 3 stay).
 
-## Candidates not yet licence-checked
+## How to add more
 
-- Farnese: Palazzo Farnese Fassade.jpg and Palazzo Farnese Via dei Farnesi.jpg (Peter1936F); Palazzo Farnese Rome Italy.jpg (Brooklyn Museum archive photo).
-- Colonna: Palazzo colonna, galleria 01.jpg and 02.jpg (Sailko, 2016); Trevi - palazzo colonna e basilica santi apostoli 01.JPG (Lalupa).
-- Consulta: Palazzo della Consulta (Rome).jpg (Monticiano); Palazzo della Consulta, Rome, Italy.jpg (Julian Lupyan).
-- Pamphilj (Navona): Parione - piazza Navona - s Agnese in Agone e palazzo Pamphilij 1020584.JPG (Lalupa); Rio 2016 Brazilian Embassy Rome 04 2016 1956.jpg (Mariordo).
-- Doria Pamphilj: Palazzo doria pamphili, cortile d'onore 01.jpg and galleria degli specchi 01.jpg (Sailko, 2016).
-- Spada: Forced perspective gallery by Francesco Borromini.jpg.
+1. List a Commons category with the API (`generator=categorymembers`, `prop=imageinfo`, `iiprop=extmetadata|size|mime`).
+2. Keep JPEGs with a free licence; skip files with a `Restrictions` value unless the note is reflected in the caption.
+3. Add an entry to `content/photos.json` (`id`, `palazzo`, `file`, `caption`, `author`, `license`, `license_url`, `checked`), then run `python scripts/rome.py` and `python scripts/build.py`.
+
+## Notes
+
+- The Commons API rate-limits shared IPs (HTTP 429). Use a User-Agent with the repo URL, batch titles (`titles=A|B|C`), and wait 30 s or more between calls.
+- `thumb.wikimedia.org` was not reachable from the build sandbox, so photos were not viewed there; the live site loads them in the visitor's browser.
+- Julian Lupyan's CC0 photo of the Consulta carries an Italian cultural-heritage notice (`ita-mibac`) on Commons, so it is not used.
+- Not used because they show another palazzo: the "Doria Pamphilj" files in the Pamphilj (Navona) category.

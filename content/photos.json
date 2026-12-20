@@ -1,12 +1,485 @@
 {
-  "note": "Photos are hot-linked from Wikimedia Commons and shown with author, licence and a link to the file page. Only files whose licence text was seen on Commons are listed. Candidates still waiting for a licence check are in docs/PHOTOS.md.",
-  "photos": [
-    {"id": "spada-front", "palazzo": "spada", "file": "Palazzo Spada - Rome, Italy - DSC09756.jpg", "caption": "Palazzo Spada, Rome", "author": "Daderot", "license": "Public domain", "license_url": "", "checked": "Licence line on the Commons file page reads Public domain (seen 2026-12-21, search excerpt)"},
-    {"id": "altemps-court", "palazzo": "altemps", "file": "Palazzo altemps, cortile 04.JPG", "caption": "The courtyard of Palazzo Altemps", "author": "Sailko", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "checked": "Upload permission template lists GFDL and CC BY-SA 3.0 (seen 2026-12-21, search excerpt)"},
-    {"id": "altemps-loggia", "palazzo": "altemps", "file": "Palazzo altemps, loggetta 01.JPG", "caption": "The loggetta at Palazzo Altemps", "author": "Sailko", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "checked": "Upload permission template lists GFDL and CC BY-SA 3.0 (seen 2026-12-21, search excerpt)"},
-    {"id": "altemps-maggi", "palazzo": "altemps", "file": "Maggi 1625 Palazzo Altemps.png", "caption": "Giovanni Maggi, perspective plan of Rome (about 1625 to 1630), the area around Palazzo Altemps", "author": "Giovanni Maggi", "license": "Public domain (PD-1923)", "license_url": "", "checked": "Licensing section on the Commons file page reads PD-1923 (seen 2026-12-21, search excerpt)"},
-    {"id": "barberini-stair", "palazzo": "barberini", "file": "Palazzo Barberini (Rome), scala 04.JPG", "caption": "A staircase in Palazzo Barberini", "author": "Sailko", "license": "CC BY 2.5", "license_url": "https://creativecommons.org/licenses/by/2.5/", "checked": "Upload permission template lists GFDL and CC BY 2.5 (seen 2026-12-21, search excerpt)"},
-    {"id": "barberini-ceiling", "palazzo": "barberini", "file": "Palazzo Barberini (Rome), pietro da cortona ceiling.JPG", "caption": "The Pietro da Cortona ceiling in Palazzo Barberini, as titled on Commons", "author": "Sailko", "license": "CC BY 2.5", "license_url": "https://creativecommons.org/licenses/by/2.5/", "checked": "Upload permission template lists GFDL and CC BY 2.5 (seen 2026-12-21, search excerpt)"},
-    {"id": "doria-facade", "palazzo": "doria-pamphilj", "file": "Roma-palazzodoriapamphili.jpg", "caption": "A façade of Palazzo Doria Pamphilj", "author": "antmoose", "license": "Creative Commons Attribution", "license_url": "", "checked": "Commons page says Creative Commons attribution; the licence version was not visible in the excerpt, check the file page"}
-  ]
+ "note": "Photos are hot-linked from Wikimedia Commons and shown with author, licence and a link to the file page. Every licence was read from the Commons API; captions describe what the Commons file title or description says. Not every photo has been looked at by the author of this guide, so check each one on the page.",
+ "photos": [
+  {
+   "id": "spada-front",
+   "palazzo": "spada",
+   "file": "Palazzo Spada - Rome, Italy - DSC09756.jpg",
+   "caption": "Palazzo Spada, Rome",
+   "author": "Daderot",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "spada-court",
+   "palazzo": "spada",
+   "file": "Palazzo Spada Courtyard Facade Statues (93021).jpg",
+   "caption": "Courtyard façade of Palazzo Spada with statues",
+   "author": "Archaeaoris",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "spada-gallery",
+   "palazzo": "spada",
+   "file": "Forced perspective gallery by Francesco Borromini.jpg",
+   "caption": "Borromini’s forced-perspective gallery in Palazzo Spada",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "spada-gallery-2",
+   "palazzo": "spada",
+   "file": "Palazzo spada, prospettiva di borromini, 04.jpg",
+   "caption": "The perspective gallery, Palazzo Spada",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "spada-garden",
+   "palazzo": "spada",
+   "file": "Fachada jardín Spada.JPG",
+   "caption": "Palazzo Spada, façade on the garden side",
+   "author": "Miguel Hermoso Cuesta",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "spada-square",
+   "palazzo": "spada",
+   "file": "Regola - piazza Capodiferro e Palazzo Spada 1030595-6.JPG",
+   "caption": "Piazza Capodiferro and Palazzo Spada",
+   "author": "Lalupa",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "spada-front-2",
+   "palazzo": "spada",
+   "file": "Fachada Spada 01.JPG",
+   "caption": "Palazzo Spada, street façade",
+   "author": "Miguel Hermoso Cuesta",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-front",
+   "palazzo": "farnese",
+   "file": "Palazzo Farnese - Rome, Italy - DSC01671.jpg",
+   "caption": "Palazzo Farnese on Piazza Farnese",
+   "author": "Daderot",
+   "license": "CC0",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-facade",
+   "palazzo": "farnese",
+   "file": "Palazzo Farnese Fassade.jpg",
+   "caption": "Palazzo Farnese, façade",
+   "author": "Peter1936F",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-2",
+   "palazzo": "farnese",
+   "file": "Rom, der Palazzo Farnese.JPG",
+   "caption": "Palazzo Farnese seen across the piazza",
+   "author": "Dguendel",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-loggia",
+   "palazzo": "farnese",
+   "file": "Le Palais Farnèse à Rome (5974705410).jpg",
+   "caption": "The loggia and the Farnese coat of arms, Palazzo Farnese",
+   "author": "Jean-Pierre Dalbéra from Paris, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-rear",
+   "palazzo": "farnese",
+   "file": "Le Palais Farnèse à Rome (5974704792).jpg",
+   "caption": "The rear façade of Palazzo Farnese",
+   "author": "Jean-Pierre Dalbéra from Paris, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-garden",
+   "palazzo": "farnese",
+   "file": "Palazzo Farnese Gartenfassade.jpg",
+   "caption": "Palazzo Farnese, the side towards Via Giulia",
+   "author": "Peter1936F",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-mascherone",
+   "palazzo": "farnese",
+   "file": "Palazzo Farnese Via del Mascherone.jpg",
+   "caption": "Palazzo Farnese, side façade on Via del Mascherone",
+   "author": "Peter1936F",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "farnese-hall",
+   "palazzo": "farnese",
+   "file": "Palazzo Farnese - 2.jpg",
+   "caption": "Loggia and painted hall (Fasti Farnesiani), Palazzo Farnese",
+   "author": "Hugo DK",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-front",
+   "palazzo": "barberini",
+   "file": "Palazzo Barberini.jpg",
+   "caption": "Palazzo Barberini",
+   "author": "Council",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-stair-bernini",
+   "palazzo": "barberini",
+   "file": "Palazzo Barberini (Rome) - Bernini's staircase.jpg",
+   "caption": "Bernini’s staircase in Palazzo Barberini",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-stair",
+   "palazzo": "barberini",
+   "file": "Palazzo Barberini (Rome), scala 04.JPG",
+   "caption": "A staircase in Palazzo Barberini",
+   "author": "Sailko",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-ceiling",
+   "palazzo": "barberini",
+   "file": "Palazzo Barberini (Rome), pietro da cortona ceiling.JPG",
+   "caption": "The Pietro da Cortona ceiling in Palazzo Barberini, as titled on Commons",
+   "author": "Sailko",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-garden",
+   "palazzo": "barberini",
+   "file": "Gardens and palace, palazzo barberini (102163129).jpg",
+   "caption": "The palace and gardens of Palazzo Barberini",
+   "author": "Anthony Majanlahti from Rome, Italy",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-entrance",
+   "palazzo": "barberini",
+   "file": "Le Palais Barberini (Rome) (5969782827).jpg",
+   "caption": "The entrance of Palazzo Barberini",
+   "author": "Jean-Pierre Dalbéra from Paris, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "barberini-nolli",
+   "palazzo": "barberini",
+   "file": "Pal Barberini da Nolli5.jpg",
+   "caption": "Palazzo Barberini and its gardens on Nolli’s plan of Rome",
+   "author": "Lalupa",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "doria-facade",
+   "palazzo": "doria-pamphilj",
+   "file": "Roma-palazzodoriapamphili.jpg",
+   "caption": "Palazzo Doria Pamphilj, façade on the Via del Corso side",
+   "author": "antmoose",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "checked": "Licence read from the Commons API (CC BY 2.0), 2026-12-21"
+  },
+  {
+   "id": "doria-court",
+   "palazzo": "doria-pamphilj",
+   "file": "Palazzo doria pamphili, cortile d'onore 01.jpg",
+   "caption": "The courtyard of Palazzo Doria Pamphilj",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "doria-court-2",
+   "palazzo": "doria-pamphilj",
+   "file": "Cortile Doria Pamphili 02.jpg",
+   "caption": "Courtyard of Palazzo Doria Pamphilj",
+   "author": "Miguel Hermoso Cuesta",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "doria-corso",
+   "palazzo": "doria-pamphilj",
+   "file": "Pigna - via del Corso palazzo Doria Pamphili 1000418.JPG",
+   "caption": "Palazzo Doria Pamphilj, façade on Via del Corso",
+   "author": "Lalupa",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "doria-plebiscito",
+   "palazzo": "doria-pamphilj",
+   "file": "RomaPalDoriaPamphiliVPlebiscito.jpg",
+   "caption": "Palazzo Doria Pamphilj, façade on Via del Plebiscito",
+   "author": "MM",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "doria-front-2",
+   "palazzo": "doria-pamphilj",
+   "file": "Palazzo doria pamphilj (54075232).jpg",
+   "caption": "Palazzo Doria Pamphilj, façade",
+   "author": "Anthony Majanlahti from Rome, Italy",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "doria-court-3",
+   "palazzo": "doria-pamphilj",
+   "file": "Patio del palacio Doria Pamphilj, Roma, Italia, 2022-09-15, DD 36-38 HDR.jpg",
+   "caption": "Courtyard of Palazzo Doria Pamphilj",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-santi-apostoli",
+   "palazzo": "colonna",
+   "file": "Trevi - palazzo colonna e basilica santi apostoli 01.JPG",
+   "caption": "Palazzo Colonna beside the Basilica dei Santi Apostoli",
+   "author": "Lalupa",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-gallery",
+   "palazzo": "colonna",
+   "file": "Roma - Palazzo Colonna - 2024-09-26 22-03-29 005.jpg",
+   "caption": "The Galleria of Palazzo Colonna",
+   "author": "Parsifall",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-throne",
+   "palazzo": "colonna",
+   "file": "Roma - Palazzo Colonna - 2024-09-26 22-03-29 006.jpg",
+   "caption": "The Sala del Trono, Palazzo Colonna",
+   "author": "Parsifall",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-mirrors",
+   "palazzo": "colonna",
+   "file": "Roma - Palazzo Colonna - 2024-09-26 22-03-29 010.jpg",
+   "caption": "The Gabinetto degli Specchi, Palazzo Colonna",
+   "author": "Parsifall",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-yellow",
+   "palazzo": "colonna",
+   "file": "Roma - Palazzo Colonna - 2024-09-26 22-03-29 007.jpg",
+   "caption": "The Sala Gialla, Palazzo Colonna",
+   "author": "Parsifall",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-facade",
+   "palazzo": "colonna",
+   "file": "RomaPalColonnaPartFacciataPSSApostoli.jpg",
+   "caption": "Palazzo Colonna, detail of the façade on Piazza dei Santi Apostoli",
+   "author": "MM",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "colonna-garden",
+   "palazzo": "colonna",
+   "file": "Palazzo colonna, giardini 11.jpg",
+   "caption": "The gardens of Palazzo Colonna",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "navona-front",
+   "palazzo": "pamphilj-navona",
+   "file": "Parione - piazza Navona - s Agnese in Agone e palazzo Pamphilij 1020584.JPG",
+   "caption": "Palazzo Pamphilj on Piazza Navona, beside Sant’Agnese in Agone",
+   "author": "Lalupa",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "navona-front-2",
+   "palazzo": "pamphilj-navona",
+   "file": "Brazilian Embassy Rome 04 2016 6533.jpg",
+   "caption": "Palazzo Pamphilj on Piazza Navona, now the Brazilian Embassy",
+   "author": "Mariordo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "navona-front-3",
+   "palazzo": "pamphilj-navona",
+   "file": "Piazza Navona-Brazilian Embassy.JPG",
+   "caption": "Palazzo Pamphilj seen from Piazza Navona",
+   "author": "Enth'ust'eac",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "navona-front-4",
+   "palazzo": "pamphilj-navona",
+   "file": "Bra emb roma.jpg",
+   "caption": "Palazzo Pamphilj, the Brazilian Embassy in Rome",
+   "author": "Limongi at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "consulta-front",
+   "palazzo": "consulta",
+   "file": "Palazzo della Consulta (Rome).jpg",
+   "caption": "Palazzo della Consulta on Piazza del Quirinale",
+   "author": "Monticiano",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "consulta-2006",
+   "palazzo": "consulta",
+   "file": "Palazzo della Consulta Roma 2006.jpg",
+   "caption": "Palazzo della Consulta, seat of the Constitutional Court",
+   "author": "Jastrow",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "consulta-arp",
+   "palazzo": "consulta",
+   "file": "Constitutional.court.of.italy.in.rome.arp.jpg",
+   "caption": "The Constitutional Court of Italy in Palazzo della Consulta",
+   "author": "Adrian Pingstone (Arpingstone)",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "consulta-door",
+   "palazzo": "consulta",
+   "file": "Constitutional Court of Italy - Principal door.jpg",
+   "caption": "The main door of Palazzo della Consulta",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "consulta-2016",
+   "palazzo": "consulta",
+   "file": "2016 Palazzo della Consulta (Rome).jpg",
+   "caption": "Palazzo della Consulta, Rome",
+   "author": "Jordiferrer",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "altemps-court",
+   "palazzo": "altemps",
+   "file": "Palazzo altemps, cortile 04.JPG",
+   "caption": "The courtyard of Palazzo Altemps",
+   "author": "Sailko",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "altemps-loggia",
+   "palazzo": "altemps",
+   "file": "Palazzo altemps, loggetta 01.JPG",
+   "caption": "The loggetta at Palazzo Altemps",
+   "author": "Sailko",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  },
+  {
+   "id": "altemps-maggi",
+   "palazzo": "altemps",
+   "file": "Maggi 1625 Palazzo Altemps.png",
+   "caption": "Giovanni Maggi, perspective plan of Rome (about 1625 to 1630), the area around Palazzo Altemps",
+   "author": "Giovanni Maggi",
+   "license": "Public domain (PD-1923)",
+   "license_url": "",
+   "checked": "Licence read from the Commons API, 2026-12-21"
+  }
+ ]
 }
