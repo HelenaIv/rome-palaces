@@ -24,6 +24,9 @@ glance:
   - { label: "Later owner", value: "Cardinal Marco Sittico Altemps from 1568" }
   - { label: "Today", value: "Museo Nazionale Romano, history of collecting, opened to the public in December 1997" }
   - { label: "Access", value: "Open, ticketed. Closed Mondays per the Ministry of Culture page" }
+events:
+  - { year: 1477, alts: [1471], label: "Construction begun", claim: altemps-date, certainty: disputed, note: "Alternative: after 1471" }
+  - { year: 1568, alts: [], label: "Bought by Cardinal Altemps", claim: altemps-cardinal, certainty: established, note: "" }
 claims:
   - id: altemps-style
     text: "A travel-history site describes Palazzo Altemps as a Renaissance palace."

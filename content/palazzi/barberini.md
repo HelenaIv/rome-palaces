@@ -22,6 +22,9 @@ glance:
   - { label: "Built", value: "Begun 1625 or 1627, completed 1633" }
   - { label: "Today", value: "Barberini seat of the Galleria Nazionale d’Arte Antica" }
   - { label: "Access", value: "Open, ticketed. Hours need a field check" }
+events:
+  - { year: 1625, alts: [1627], label: "Construction begun", claim: barberini-start, certainty: disputed, note: "Alternative: 1627" }
+  - { year: 1633, alts: [], label: "Completed", claim: barberini-start, certainty: established, note: "" }
 claims:
   - id: barberini-architects
     text: "The museum describes Palazzo Barberini as the prototypical Baroque palace, designed by three of the leading architects of the 17th century: Carlo Maderno, Gian Lorenzo Bernini and Francesco Borromini."

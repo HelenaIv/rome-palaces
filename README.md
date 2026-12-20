@@ -33,3 +33,7 @@ Open `dist/index.html` in a browser to preview. `dist/` is not committed.
 ## Publishing
 
 Settings > Pages > Source: **GitHub Actions**, then push to `main`. The workflow validates, builds and deploys.
+
+## Design
+
+Styled after the owner's Karnak app (colours, type, components) with original SVG drawings made by `scripts/art.py`: no photos, no copied plans. See `docs/RECOVERY.md`.

@@ -24,6 +24,11 @@ glance:
   - { label: "Architects", value: "Gabriele Valvassori (façade), Paolo Ameli (Via del Plebiscito wing, staircase)" }
   - { label: "Today", value: "Private palace with a public art gallery" }
   - { label: "Access", value: "Open, ticketed. Hours disputed between sources" }
+events:
+  - { year: 1498, alts: [], label: "Oldest part begun", claim: doria-core, certainty: established, note: "" }
+  - { year: 1507, alts: [], label: "Oldest part finished", claim: doria-core, certainty: established, note: "" }
+  - { year: 1731, alts: [], label: "Façade renewal begun", claim: doria-valvassori, certainty: established, note: "" }
+  - { year: 1734, alts: [], label: "Works end", claim: doria-valvassori, certainty: established, note: "" }
 claims:
   - id: doria-block
     text: "The palace forms a large block between Piazza del Collegio Romano, Via del Corso and Via del Plebiscito."

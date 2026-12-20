@@ -22,6 +22,9 @@ glance:
   - { label: "Built", value: "Begun 1513–1517 (sources differ), completed 1589" }
   - { label: "Today", value: "French Embassy and the École française de Rome" }
   - { label: "Access", value: "Guided tours only, booked in advance" }
+events:
+  - { year: 1513, alts: [1514, 1517], label: "Construction begun", claim: farnese-start, certainty: disputed, note: "Alternatives: 1514, 1517" }
+  - { year: 1589, alts: [], label: "Completed", claim: farnese-architects, certainty: established, note: "" }
 claims:
   - id: farnese-style
     text: "Google Arts & Culture calls Palazzo Farnese one of the most important High Renaissance palaces in Rome."

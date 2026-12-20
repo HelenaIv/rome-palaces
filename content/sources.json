@@ -623,6 +623,42 @@
       "kind": "review-site",
       "accessed": "2026-12-21",
       "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "fiveable-palaces",
+      "title": "Italian Renaissance palaces (study guide)",
+      "publisher": "Fiveable",
+      "url": "https://fiveable.me/history-of-architecture/unit-5/italian-renaissance-palaces/study-guide/ErAclhCX8JQLSuYg",
+      "kind": "study-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "encyclopedia-palaces",
+      "title": "Palaces and Townhouses",
+      "publisher": "Encyclopedia.com",
+      "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/palaces-and-townhouses",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "smarthistory-rucellai",
+      "title": "Palazzo Rucellai",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/?p=1526",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-loggia",
+      "title": "Loggia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Loggia",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
     }
   ]
 }

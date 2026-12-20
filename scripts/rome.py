@@ -37,7 +37,7 @@ STATUS = {
 REQUIRED = [
     "id", "title", "access", "visit", "visitNote", "eras", "sortYear", "built",
     "styles", "families", "architects", "area", "status", "summary", "glance",
-    "claims", "questions", "caveats", "sources",
+    "events", "claims", "questions", "caveats", "sources",
 ]
 REQUIRED_HEADINGS = [
     "Where you are",
@@ -54,6 +54,14 @@ MARKER = re.compile(r"\{\{c:([a-z0-9-]+)\}\}")
 def load_sources():
     data = json.loads((CONTENT / "sources.json").read_text(encoding="utf-8"))
     return {s["id"]: s for s in data["sources"]}, data
+
+
+def load_map():
+    return json.loads((CONTENT / "map.json").read_text(encoding="utf-8"))
+
+
+def load_anatomy():
+    return json.loads((CONTENT / "anatomy.json").read_text(encoding="utf-8"))
 
 
 def split_front_matter(text, name):
@@ -151,6 +159,16 @@ def validate():
                     errors.append(f"{name}: claim {cid} has a citation without locator")
                 cited.add(cit.get("source"))
 
+
+        for ev in e["events"]:
+            if not isinstance(ev.get("year"), int):
+                errors.append(f"{name}: event year must be an integer")
+            if ev.get("claim") not in claim_ids:
+                errors.append(f"{name}: event '{ev.get('label')}' points at unknown claim '{ev.get('claim')}'")
+            if ev.get("certainty") not in CERTAINTY:
+                errors.append(f"{name}: event '{ev.get('label')}' has bad certainty")
+            if not all(isinstance(a, int) for a in ev.get("alts", [])):
+                errors.append(f"{name}: event alts must be integers")
         for sid in e["sources"]:
             if sid not in sources:
                 errors.append(f"{name}: lists unknown source '{sid}'")
@@ -171,6 +189,18 @@ def validate():
             if f"## {h}" not in body:
                 errors.append(f"{name}: body is missing the heading '## {h}'")
 
+
+    mp = load_map()
+    for e in entries:
+        if e.get("id") not in mp["palazzi"]:
+            errors.append(f"map.json: no position for '{e.get('id')}'")
+    for sid in mp["palazzi"]:
+        if sid not in seen_ids:
+            errors.append(f"map.json: position for unknown entry '{sid}'")
+    for step in load_anatomy()["steps"]:
+        for cit in step["citations"]:
+            if cit["source"] not in sources:
+                errors.append(f"anatomy.json: unknown source '{cit['source']}'")
     for path in list(CONTENT.rglob("*")) + list((ROOT / "scripts").glob("*.py")):
         if not path.is_file() or path.name == "rome.py":
             continue

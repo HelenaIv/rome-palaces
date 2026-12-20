@@ -11,3 +11,7 @@ Source: the owner's messages of 2026-12-20 and 2026-12-21.
 7. Nothing from the owner's other projects is used. Style and approach come from Karnak only.
 8. Facts that cannot be verified are marked as needing a field check.
 9. The assistant chooses the first list of palazzi; the owner reviews it.
+
+## Design requirement (2026-12-21)
+
+Owner feedback on the first version: "horrible design, zero illustrations, zero animations, schemes etc. USE KARNAK repo as a reference." The site must look and behave like the Karnak app: illustrations, animation, diagrams. Originals only, no reused photos or plans.

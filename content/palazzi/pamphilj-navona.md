@@ -22,6 +22,9 @@ glance:
   - { label: "Gallery", value: "Frescoes by Pietro da Cortona, 1651–1654, scenes from the story of Aeneas" }
   - { label: "Today", value: "Embassy of Brazil" }
   - { label: "Access", value: "Not open to the general public" }
+events:
+  - { year: 1644, alts: [], label: "Construction begun", claim: navona-dates, certainty: interpretation, note: "Single-source dates" }
+  - { year: 1650, alts: [], label: "Completed", claim: navona-dates, certainty: interpretation, note: "Single-source dates" }
 claims:
   - id: navona-address
     text: "The palace faces Piazza Navona, at number 14."

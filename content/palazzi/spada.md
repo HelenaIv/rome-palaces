@@ -23,6 +23,10 @@ glance:
   - { label: "Remodelled", value: "From 1632 by Cardinal Bernardino Spada; Borromini’s colonnade is dated 1653" }
   - { label: "Today", value: "Galleria Spada and the Italian Council of State" }
   - { label: "Access", value: "Gallery, courtyard and perspective open; state rooms closed" }
+events:
+  - { year: 1540, alts: [1548], label: "Construction begun", claim: spada-date, certainty: disputed, note: "Alternative: 1548" }
+  - { year: 1632, alts: [], label: "Bought by Cardinal Spada", claim: spada-purchase, certainty: established, note: "" }
+  - { year: 1653, alts: [], label: "Borromini’s perspective", claim: spada-perspective, certainty: established, note: "" }
 claims:
   - id: spada-where
     text: "Palazzo Spada stands near Palazzo Farnese and Campo de’ Fiori."

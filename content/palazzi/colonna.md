@@ -21,6 +21,9 @@ glance:
   - { label: "Theme", value: "The Battle of Lepanto (1571) and Marcantonio II Colonna" }
   - { label: "Today", value: "Still partly a family residence, with a public gallery" }
   - { label: "Access", value: "Limited days each week, entrance on Via della Pilotta 17" }
+events:
+  - { year: 1654, alts: [], label: "Gallery established", claim: colonna-gallery-origin, certainty: established, note: "" }
+  - { year: 1702, alts: [1700, 1703], label: "Gallery vaults finished", claim: colonna-dates, certainty: disputed, note: "Alternatives: 1700, 1703" }
 claims:
   - id: colonna-family
     text: "The palace has belonged to the Colonna family for over twenty generations; its first part dates from the 13th century, and it is built partly over the ruins of an ancient Roman serapeum."

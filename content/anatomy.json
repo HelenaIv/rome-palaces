@@ -1,0 +1,97 @@
+{
+ "note": "A general description of the Italian Renaissance palazzo, drawn from secondary sources, several of them about Florentine examples. Roman palaces vary, and none of these steps is a plan of a specific building.",
+ "steps": [
+  {
+   "id": "base",
+   "label": "A rusticated base",
+   "layers": [
+    "base"
+   ],
+   "text": "The ground floor is typically built of rough, heavily marked stone blocks, a technique called rustication, so the base looks solid and strong. The walls above are smoother and more refined.",
+   "certainty": "interpretation",
+   "citations": [
+    {
+     "source": "fiveable-palaces",
+     "locator": "Façade paragraph"
+    }
+   ]
+  },
+  {
+   "id": "nobile",
+   "label": "The piano nobile",
+   "layers": [
+    "nobile"
+   ],
+   "text": "The main floor, the piano nobile, gets the more refined detailing, often taller windows and a central balcony, because it held the family’s reception rooms and apartments.",
+   "certainty": "interpretation",
+   "citations": [
+    {
+     "source": "fiveable-palaces",
+     "locator": "Façade paragraph"
+    },
+    {
+     "source": "encyclopedia-palaces",
+     "locator": "Palazzo style paragraph"
+    },
+    {
+     "source": "smarthistory-rucellai",
+     "locator": "Floors paragraph"
+    }
+   ]
+  },
+  {
+   "id": "cornice",
+   "label": "The cornice",
+   "layers": [
+    "attic",
+    "cornice"
+   ],
+   "text": "An attic storey tops the block, and the whole façade is crowned by a prominent cornice that ties the floors together.",
+   "certainty": "interpretation",
+   "citations": [
+    {
+     "source": "fiveable-palaces",
+     "locator": "Façade paragraph"
+    }
+   ]
+  },
+  {
+   "id": "courtyard",
+   "label": "The courtyard",
+   "layers": [
+    "court"
+   ],
+   "text": "Behind the street front, the building is organised around a central courtyard (cortile), which was the focal point of the interior. In the classic form, four wings surround it.",
+   "certainty": "interpretation",
+   "citations": [
+    {
+     "source": "fiveable-palaces",
+     "locator": "Interior paragraph"
+    },
+    {
+     "source": "encyclopedia-palaces",
+     "locator": "Palazzo style paragraph"
+    }
+   ]
+  },
+  {
+   "id": "loggia",
+   "label": "The loggia",
+   "layers": [
+    "loggia"
+   ],
+   "text": "A loggia is a covered gallery open on one side, usually on an upper level. In the palazzo the loggias faced the courtyard rather than the street.",
+   "certainty": "interpretation",
+   "citations": [
+    {
+     "source": "wp-loggia",
+     "locator": "Introduction"
+    },
+    {
+     "source": "encyclopedia-palaces",
+     "locator": "Palazzo style paragraph"
+    }
+   ]
+  }
+ ]
+}

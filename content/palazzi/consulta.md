@@ -22,6 +22,9 @@ glance:
   - { label: "Built", value: "1732–1737 per the Court (Turismo Roma gives 1732–1734)" }
   - { label: "Today", value: "Seat of the Constitutional Court since 1955" }
   - { label: "Access", value: "Not open in general; booked visit programmes" }
+events:
+  - { year: 1732, alts: [], label: "Reconstruction begun", claim: consulta-dates, certainty: established, note: "" }
+  - { year: 1734, alts: [1737], label: "Completed", claim: consulta-dates, certainty: disputed, note: "Alternative: 1737" }
 claims:
   - id: consulta-fuga
     text: "The Palazzo della Consulta was built in 1732–1737 on the Quirinal Hill under Pope Clement XII Corsini, to a design by the Florentine architect Ferdinando Fuga."

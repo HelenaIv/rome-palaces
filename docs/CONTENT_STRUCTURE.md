@@ -37,3 +37,10 @@ Required headings: `## Where you are`, `## Who built it and who changed it`, `##
 ## Validation
 
 `python scripts/rome.py` checks required fields, enums, claim and source ids, citation coverage, required headings and that no text from unrelated projects has crept in.
+
+## Added in the redesign
+
+- `events:` block in each entry, before `claims:`. Each event: `year`, `alts` (alternative years), `label`, `claim` (an existing claim id), `certainty`, `note`. Drives the timelines. Validated by `scripts/rome.py`.
+- `content/map.json`: `bounds`, `river`, `landmarks`, and `palazzi` positions as [lon, lat]. Every entry needs a position. Approximate and hand-placed.
+- `content/anatomy.json`: steps with text, certainty and citations; rendered as the layered anatomy diagram.
+- `scripts/art.py`: original SVG generators. `scripts/rome.py` also bans terms from other projects in content and scripts.
