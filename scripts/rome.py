@@ -1,0 +1,190 @@
+"""Shared loading and validation for the Rome palazzi field guide.
+
+Content lives in content/palazzi/<id>.md (YAML front matter plus a markdown body)
+and content/sources.json. Body text cites claims with {{c:claim-id}} markers.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+ENTRIES = CONTENT / "palazzi"
+
+ACCESS = {"open": "Open to the public", "not-open": "Not open"}
+VISIT = [
+    "Regular opening",
+    "Booked guided tours",
+    "Limited days",
+    "Special programs only",
+    "No public visits",
+]
+CERTAINTY = {
+    "established": "Established",
+    "interpretation": "Interpretation",
+    "disputed": "Disputed",
+    "unknown": "Unknown",
+}
+STATUS = {
+    "needs_source_check": "Source check pending",
+    "needs_field_check": "Field check pending",
+    "source_checked": "Source checked",
+    "ready": "Ready",
+}
+REQUIRED = [
+    "id", "title", "access", "visit", "visitNote", "eras", "sortYear", "built",
+    "styles", "families", "architects", "area", "status", "summary", "glance",
+    "claims", "questions", "caveats", "sources",
+]
+REQUIRED_HEADINGS = [
+    "Where you are",
+    "Who built it and who changed it",
+    "What to look for",
+    "Visiting",
+]
+# The project is about Rome only. Nothing from unrelated projects may appear.
+BANNED_TERMS = ["crocoblock", "jetengine", "wordpress", "elementor", "crocobuilder"]
+
+MARKER = re.compile(r"\{\{c:([a-z0-9-]+)\}\}")
+
+
+def load_sources():
+    data = json.loads((CONTENT / "sources.json").read_text(encoding="utf-8"))
+    return {s["id"]: s for s in data["sources"]}, data
+
+
+def split_front_matter(text, name):
+    if not text.startswith("---\n"):
+        raise ValueError(f"{name}: missing front matter")
+    end = text.find("\n---\n", 4)
+    if end < 0:
+        raise ValueError(f"{name}: front matter not closed")
+    meta = yaml.safe_load(text[4:end])
+    body = text[end + 5:].lstrip("\n")
+    return meta, body
+
+
+def load_entries():
+    entries = []
+    for path in sorted(ENTRIES.glob("*.md")):
+        meta, body = split_front_matter(path.read_text(encoding="utf-8"), path.name)
+        meta["_file"] = path.name
+        meta["_body"] = body
+        entries.append(meta)
+    return entries
+
+
+def era_order(label):
+    m = re.match(r"(\d+)(?:st|nd|rd|th) century", label)
+    return int(m.group(1)) if m else 99
+
+
+def validate():
+    errors, warnings = [], []
+    sources, _ = load_sources()
+    entries = load_entries()
+    seen_ids = set()
+
+    for sid, s in sources.items():
+        for key in ("title", "publisher", "url", "kind", "accessed"):
+            if not s.get(key):
+                errors.append(f"sources.json: {sid} missing {key}")
+        if s.get("url") and not s["url"].startswith("https://"):
+            errors.append(f"sources.json: {sid} url is not https")
+
+    for e in entries:
+        name = e["_file"]
+        for key in REQUIRED:
+            if key not in e:
+                errors.append(f"{name}: missing field '{key}'")
+        if any(k not in e for k in REQUIRED):
+            continue
+        if e["id"] != Path(name).stem:
+            errors.append(f"{name}: id '{e['id']}' does not match the file name")
+        if e["id"] in seen_ids:
+            errors.append(f"{name}: duplicate id")
+        seen_ids.add(e["id"])
+        if e["access"] not in ACCESS:
+            errors.append(f"{name}: access must be one of {list(ACCESS)}")
+        if e["visit"] not in VISIT:
+            errors.append(f"{name}: visit must be one of {VISIT}")
+        if e["access"] == "not-open" and e["visit"] == "Regular opening":
+            errors.append(f"{name}: a not-open palazzo cannot have regular opening")
+        if not isinstance(e["sortYear"], int):
+            errors.append(f"{name}: sortYear must be an integer")
+        for s in e["status"]:
+            if s not in STATUS:
+                errors.append(f"{name}: unknown status '{s}'")
+        for era in e["eras"]:
+            if era_order(era) == 99:
+                errors.append(f"{name}: era '{era}' must look like '16th century'")
+        for fam in e["families"]:
+            if not (isinstance(fam, dict) and fam.get("name") and fam.get("role")):
+                errors.append(f"{name}: each family needs name and role")
+        for g in e["glance"]:
+            if not (isinstance(g, dict) and g.get("label") and g.get("value")):
+                errors.append(f"{name}: each glance item needs label and value")
+
+        claim_ids = set()
+        cited = set()
+        for c in e["claims"]:
+            cid = c.get("id")
+            if not cid or cid in claim_ids:
+                errors.append(f"{name}: missing or duplicate claim id '{cid}'")
+            claim_ids.add(cid)
+            if c.get("certainty") not in CERTAINTY:
+                errors.append(f"{name}: claim {cid} has bad certainty")
+            if not c.get("text"):
+                errors.append(f"{name}: claim {cid} has no text")
+            cites = c.get("citations") or []
+            if not cites:
+                errors.append(f"{name}: claim {cid} has no citation")
+            if c.get("certainty") == "disputed" and len(cites) < 2:
+                warnings.append(f"{name}: disputed claim {cid} cites fewer than two sources")
+            for cit in cites:
+                if cit.get("source") not in sources:
+                    errors.append(f"{name}: claim {cid} cites unknown source '{cit.get('source')}'")
+                if not cit.get("locator"):
+                    errors.append(f"{name}: claim {cid} has a citation without locator")
+                cited.add(cit.get("source"))
+
+        for sid in e["sources"]:
+            if sid not in sources:
+                errors.append(f"{name}: lists unknown source '{sid}'")
+        for sid in cited:
+            if sid not in e["sources"]:
+                errors.append(f"{name}: source '{sid}' is cited but not in its sources list")
+        for sid in e["sources"]:
+            if sid not in cited:
+                warnings.append(f"{name}: source '{sid}' is listed but no claim cites it")
+
+        body = e["_body"]
+        used = set(MARKER.findall(body))
+        for cid in used - claim_ids:
+            errors.append(f"{name}: body cites undefined claim '{cid}'")
+        for cid in claim_ids - used:
+            warnings.append(f"{name}: claim '{cid}' is not cited in the body (it still appears under Evidence)")
+        for h in REQUIRED_HEADINGS:
+            if f"## {h}" not in body:
+                errors.append(f"{name}: body is missing the heading '## {h}'")
+
+    for path in list(CONTENT.rglob("*")) + list((ROOT / "scripts").glob("*.py")):
+        if not path.is_file() or path.name == "rome.py":
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore").lower()
+        for term in BANNED_TERMS:
+            if term in text:
+                errors.append(f"{path.relative_to(ROOT)}: contains '{term}', which does not belong in this project")
+    return entries, errors, warnings
+
+
+if __name__ == "__main__":
+    _, errs, warns = validate()
+    for w in warns:
+        print("warning:", w)
+    for e in errs:
+        print("ERROR:", e)
+    sys.exit(1 if errs else 0)

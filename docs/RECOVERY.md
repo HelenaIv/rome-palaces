@@ -1,0 +1,50 @@
+# Recovery notes
+
+Read this first in any new chat. Last updated 2026-12-21.
+
+## What this is
+
+A static website, English only, guiding visitors through the palazzi of Rome. Built by `scripts/build.py` from markdown entries and published with GitHub Pages. Owner: Helena (GitHub: HelenaIv). Repo: https://github.com/HelenaIv/rome-palaces, local copy `C:\Users\Helena\Documents\GitHub\rome-palaces`.
+
+## Where the approach comes from
+
+The owner's Karnak field guide (`C:\Users\Helena\Documents\GitHub\karnak-field-guide`, https://github.com/HelenaIv/karnak-field-guide; the app is `karnak-app`). Use that project only as the model. Nothing from her other work belongs here, and she asked for that explicitly.
+
+Carried over from Karnak: evidence ladder, claims with certainty labels (established, interpretation, disputed, unknown) and citations with locators, entry statuses, "Where you are" and "What to look for" sections, open questions, caveats, source lists, ask rather than guess.
+
+## Owner decisions
+
+| Decision | Detail |
+| --- | --- |
+| Audience | Visitor guide for travelers |
+| Language | English only |
+| Categories | Two: open to the public, not open. A second label, visit type, says how |
+| Sorting | By era, style, family, architect, area and visit type, plus free-text search |
+| Format | Static website she can push and publish; notes live in this repo |
+| Unverifiable facts | Mark as needs field check |
+| Palazzo list | Chosen by the assistant first; the owner has not yet confirmed or changed it |
+
+Visit types: Regular opening, Booked guided tours, Limited days, Special programs only, No public visits. Booked tours and limited days count as **open**.
+
+## Current state (2026-12-21)
+
+- 8 entries written: Barberini, Doria Pamphilj, Altemps, Spada (open); Farnese (booked tours), Colonna (limited days); Pamphilj on Piazza Navona and della Consulta (not open).
+- 69 sources registered, all consulted through search-result excerpts only. No source has been read in full, so every entry is `needs_source_check` and `needs_field_check`.
+- Validator and build pass. The filter page was tested in a headless browser.
+- Not yet done: pushed to GitHub, Pages enabled, any field check, any original drawing.
+
+## Next steps
+
+1. Owner reviews the entry list in `docs/RESEARCH_BACKLOG.md` and confirms additions and removals.
+2. Owner enables Pages (Settings > Pages > Source: GitHub Actions) and pushes.
+3. Read the primary sources in full for each entry and move it to `source_checked`.
+4. Field check opening days, hours and booking rules.
+5. Write the next batch from the backlog.
+
+## Known disputes recorded in entries
+
+Barberini start 1625 or 1627 and Borromini's role; Altemps founding 1477 or after 1471 and the Soderini purchase 1511 or 1520; Spada start 1540 or 1548; Farnese start 1513, 1514 or 1517 and booking lead time; Colonna gallery completion 1700, 1702 or 1703 and open days; Doria Pamphilj hours; Pamphilj (Navona) gallery attribution and when the Brazilian embassy arrived; Consulta construction 1732–1734 or 1732–1737.
+
+## Single-source facts to confirm
+
+The 1936 French lease of Palazzo Farnese (one travel database only), the Spada perspective dimensions (Wikipedia only), and the Pamphilj (Navona) 1644–1650 dates (Wikipedia marks them as needing a citation).

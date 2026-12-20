@@ -1,0 +1,39 @@
+# Content structure
+
+Each entry is `content/palazzi/<id>.md`. The file name stem must equal `id`.
+
+## Front matter
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `id` | string | Lowercase, hyphenated |
+| `title` | string | Shown as the page heading |
+| `access` | `open` or `not-open` | The two top-level categories |
+| `visit` | one of the visit types | `not-open` cannot be "Regular opening" |
+| `visitNote` | string | One line, never a promise |
+| `eras` | list | Century labels like "17th century", used for sorting and filtering |
+| `sortYear` | integer | Year the building began, for chronological sort |
+| `built` | string | Human-readable dates, including disputes |
+| `styles` | list | Architectural styles |
+| `families` | list of `{name, role}` | Builders, owners, residents |
+| `architects` | list | Names only; caveats go in claims |
+| `area`, `address` | string | `address` is optional |
+| `status` | list | `needs_source_check`, `needs_field_check`, `source_checked`, `ready` |
+| `summary` | string | One sentence |
+| `glance` | list of `{label, value}` | Short facts for the summary panel |
+| `claims` | list | `id`, `text`, `certainty`, `citations: [{source, locator}]` |
+| `questions` | list | Open questions |
+| `caveats` | list | How the entry was built and what is weak |
+| `sources` | list | Every source cited by a claim |
+
+## Body
+
+Required headings: `## Where you are`, `## Who built it and who changed it`, `## What to look for`, `## Visiting`. Cite a claim with `{{c:claim-id}}` at the end of the sentence it supports. The build turns markers into numbered links to the Evidence list.
+
+## Sources
+
+`content/sources.json` holds `id`, `title`, `publisher`, `url`, `kind`, `accessed` and `consulted` for every source. Add the source there before citing it.
+
+## Validation
+
+`python scripts/rome.py` checks required fields, enums, claim and source ids, citation coverage, required headings and that no text from unrelated projects has crept in.
