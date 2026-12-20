@@ -53,7 +53,7 @@ def page(title, body, root="", current="", description=""):
 <meta name="theme-color" content="#231a15"><meta name="description" content="{desc}">
 <title>{esc(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/style.css?v={ASSET_V}">
 <script>document.documentElement.classList.add('js')</script>
@@ -69,8 +69,8 @@ def page(title, body, root="", current="", description=""):
 </main>
 <footer>
   <div class="footer-brand">ROME <span>Look at the door before you knock.</span></div>
-  <div><a href="{root}method.html">About this draft &amp; method</a><a href="{root}sources.html">Sources</a><span>English</span></div>
-  <p>Research draft · Drawings are original and decorative or explanatory, never a survey · Photographs from Wikimedia Commons, credited where shown · Opening times still to be checked on site.</p>
+  <div><a href="{root}method.html">About &amp; method</a><a href="{root}sources.html">Sources</a><span>English</span></div>
+  <p>Drawings are original · Opening times are not confirmed here, check the official site before you go.</p>
 </footer>
 <script src="{root}assets/app.js?v={ASSET_V}" defer></script>
 </body></html>
@@ -189,7 +189,7 @@ def build_index(entries, mp):
     gallery_html = ""
     if gal:
         gallery_html = (f'<section class="section dark" id="pictures"><div class="section-head reveal">{eyebrow("In pictures")}'
-                        f'<h2>Doors, courts <em>and ceilings.</em></h2><p class="lede">Open-licensed photographs from Wikimedia Commons, with credits on each entry page.</p></div>'
+                        f'<h2>Doors, courts <em>and ceilings.</em></h2></div>'
                         f'<div class="gallery reveal">{"".join(gal)}</div></section>')
 
     body = f"""
@@ -204,7 +204,7 @@ def build_index(entries, mp):
   </div>
   <div class="hero-photo">
     {art.hero_svg()}
-    <span class="hero-badge">AN ORIGINAL DRAWING / RESEARCH DRAFT</span>
+    <span class="hero-badge">AN ORIGINAL DRAWING</span>
     <p class="photo-note"><span>A palazzo in the manner of Rome’s 16th-century palaces, drawn for this guide</span><span>Decorative, not a real building</span></p>
   </div>
 </section>
@@ -356,8 +356,8 @@ def render_entry(e, entries, mp, sources):
     {eyebrow(ACCESS[e["access"]] + " · " + e["visit"])}
     <h1>{esc(e["title"])}</h1>
     <p class="intro">{esc(e["summary"])}</p>
-    <p class="note-box"><b>Research draft.</b> {esc(e["visitNote"])} Opening times, booking rules and access have not been confirmed on site.</p>
-    <p class="badges">{access_badge(e)}<span class="badge visit">{esc(e["visit"])}</span>{statuses}</p>
+    <p class="note-box"><b>Before you go.</b> {esc(e["visitNote"])} Opening times and booking rules are not confirmed here, check the official site.</p>
+    <p class="badges">{access_badge(e)}<span class="badge visit">{esc(e["visit"])}</span></p>
   </div>
   <figure class="entry-art">
     {hero_art}
@@ -468,7 +468,7 @@ def build_anatomy(sources):
     {eyebrow("Guided study · 5 steps")}
     <h1>How a palazzo is <em>put together.</em></h1>
     <p class="lede">Step through the drawing: base, main floor, cornice, courtyard, loggia. Each step adds one layer and says what to look for.</p>
-    <p class="note-box"><b>Research draft.</b> {esc(an["note"])}</p>
+    <p class="note-box">{esc(an["note"])}</p>
   </div>
   <div class="anat reveal">
     <figure class="figure anat-fig">{art.anatomy_svg()}<figcaption class="muted">Original explanatory drawing, not a survey or a facsimile.</figcaption></figure>
@@ -531,13 +531,11 @@ def build_method():
   </div>
 </section>
 <section class="section band">
-  <div class="section-head reveal">{eyebrow("Status of an entry")}<h2>What “draft” means here.</h2></div>
-  <div class="table-wrap reveal"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody>{stat}</tbody></table></div>
-  <div class="section-head reveal spaced">{eyebrow("Rules")}<h2>What the guide will not do.</h2></div>
+  <div class="section-head reveal">{eyebrow("Rules")}<h2>What the guide will not do.</h2></div>
   <ul class="rules reveal">
     <li>Choose between sources silently. When they disagree, the entry says so.</li>
     <li>Promise opening hours or access. Always confirm with the institution before you travel.</li>
-    <li>Reuse photographs or plans from other sites. Every drawing here is original and says whether it is decorative or explanatory.</li>
+    <li>Copy plans or drawings from other sites. Every drawing here is original; photographs come from Wikimedia Commons with their credits.</li>
     <li>Treat a single secondary source as settled. Such dates and attributions are flagged in the caveats.</li>
     <li>Place buildings precisely. The map is schematic and its positions are approximate.</li>
   </ul>
