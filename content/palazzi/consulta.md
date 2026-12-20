@@ -3,7 +3,6 @@ id: consulta
 title: Palazzo della Consulta
 access: not-open
 visit: Special programs only
-visitNote: Seat of the Constitutional Court. Visits can be booked by schools, universities and experts; the Court announced a guided-visit programme for its 70th anniversary in April 2026.
 eras: ["18th century"]
 sortYear: 1732
 built: "1732–1737"
@@ -14,7 +13,6 @@ families:
 architects: ["Ferdinando Fuga"]
 area: "Piazza del Quirinale"
 address: "Piazza del Quirinale 41"
-status: [needs_source_check, needs_field_check]
 summary: "A Late Baroque palace by Ferdinando Fuga, built for Pope Clement XII to house the Sacra Consulta, facing the Quirinale across the piazza; today the seat of the Constitutional Court."
 glance:
   - { label: "Built for", value: "Pope Clement XII Corsini, to house the Sacra Consulta" }
@@ -65,18 +63,6 @@ claims:
     citations:
       - { source: cc-building, locator: "La Consulta" }
       - { source: tr-consulta-en, locator: "Location" }
-  - id: consulta-access
-    text: "Visits to the palace can be booked by schools, universities and experts from Italy and abroad, and in April 2026 the Court announced a programme of guided visits for the 70th anniversary of its activity, bookable on its website."
-    certainty: established
-    citations:
-      - { source: tr-consulta-en, locator: "Timetables" }
-      - { source: cc-visits-2026, locator: "Press release of 24 April 2026" }
-questions:
-  - "Did the guided-visit programme announced in April 2026 continue after the anniversary year? The press release’s details were not read."
-  - "A Turismo Roma text places an earlier palace called “of the cardinal of Vercelli” in the early 16th century but ties it to Pope Sixtus V (1585–1590); the date of this predecessor is unresolved."
-caveats:
-  - "Built from search-result excerpts, not full pages. The Court’s press release was seen only as a title and snippet."
-  - "The access classification is not-open because there is no regular opening, but booked visit programmes exist and should be checked on the Court’s site."
 sources: [cc-consulta-en, cc-consulta-it, cc-consulta-home, cc-building, cc-visits-2026, tr-consulta-en, wp-consulta]
 ---
 
@@ -92,7 +78,3 @@ Pope Clement XII Corsini had Ferdinando Fuga build the palace between 1732 and 1
 
 - The Late Baroque façade on Piazza del Quirinale, across from the presidential palace.{{c:consulta-style}}{{c:consulta-location}}
 - The courtroom on the piano nobile, where the Court held its first public hearing on 23 April 1956.{{c:consulta-court}}
-
-## Visiting
-
-The palace is a working court and is not open on a regular schedule. Schools, universities and experts can book visits, and the Court announced a guided-visit programme in April 2026.{{c:consulta-access}} Check the Court’s booking page for current dates.

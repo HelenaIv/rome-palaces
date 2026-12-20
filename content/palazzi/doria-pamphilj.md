@@ -3,7 +3,6 @@ id: doria-pamphilj
 title: Palazzo Doria Pamphilj
 access: open
 visit: Regular opening
-visitNote: Ticketed gallery with entrance at Via del Corso 305. Sources disagree on hours.
 eras: ["16th century", "18th century"]
 sortYear: 1498
 built: "Core 1498–1507; Via del Corso façade 1731–1734"
@@ -16,7 +15,6 @@ families:
 architects: ["Donato Bramante (attributed)", "Gabriele Valvassori", "Paolo Ameli"]
 area: "Via del Corso"
 address: "Via del Corso 305"
-status: [needs_source_check, needs_field_check]
 summary: "A palace that covers a whole block on Via del Corso, still owned by the Doria Pamphilj family, with a 16th-century core and an 18th-century façade by Valvassori."
 glance:
   - { label: "Original core", value: "Cardinal Giovanni Fazio Santorio, 1498–1507; courtyard layout attributed to Bramante" }
@@ -81,24 +79,12 @@ claims:
     certainty: established
     citations:
       - { source: frommers-doria, locator: "Page text" }
-  - id: doria-access
-    text: "The gallery is entered at Via del Corso 305. One guide gives opening daily 9:00 to 19:00 without booking; another gives Monday to Thursday 9:00 to 19:00 and Friday to Sunday 10:00 to 20:00."
-    certainty: disputed
-    citations:
-      - { source: italyplanner-palaces, locator: "Doria Pamphilj section" }
-      - { source: romeing-palazzi, locator: "Galleria Doria Pamphilj listing" }
-questions:
-  - "Is the Bramante attribution for the courtyard accepted in current scholarship, or is it a traditional attribution only?"
-  - "What are the current opening hours? Two guides disagree."
-caveats:
-  - "Built from search-result excerpts, not full pages. The Regione Lazio PDF excerpt is cut off, so the year of the Aldobrandini purchase is not stated here."
-  - "Style labels are an editorial summary of the periods named in the sources (a 16th-century core, an 18th-century façade). A scholarly source for the style of the façade is still to be added."
 sources: [rl-doria, tr-doria-en, tr-doria-it, doaj-doria, avoc-doria, frommers-doria, italyplanner-palaces, romeing-palazzi]
 ---
 
 ## Where you are
 
-The palace occupies a large block between Via del Corso, Piazza del Collegio Romano and Via del Plebiscito.{{c:doria-block}} The gallery is entered at Via del Corso 305.{{c:doria-access}}
+The palace occupies a large block between Via del Corso, Piazza del Collegio Romano and Via del Plebiscito.{{c:doria-block}} The gallery is entered at Via del Corso 305.
 
 ## Who built it and who changed it
 
@@ -108,7 +94,3 @@ The oldest part was built between 1498 and 1507 for Cardinal Giovanni Fazio Sant
 
 - The Via del Corso façade, with its close run of windows in Borromini-style frames.{{c:doria-facade}}
 - The wing on the Corso, a hall of mirrors with a vault by Aureliano Milani, built to glorify the Pamphilj family.{{c:doria-mirrors}}
-
-## Visiting
-
-A ticketed gallery in a private palace, with an audio guide narrated by the current heir.{{c:doria-audio}} The two guides consulted give different opening hours, so confirm them on the gallery’s own site.{{c:doria-access}}

@@ -3,7 +3,6 @@ id: pamphilj-navona
 title: Palazzo Pamphilj (Piazza Navona)
 access: not-open
 visit: Special programs only
-visitNote: The palace is the Brazilian Embassy. One secondary guide reports guided tours booked through the embassy.
 eras: ["17th century"]
 sortYear: 1644
 built: "1644–1650"
@@ -14,7 +13,6 @@ families:
 architects: ["Girolamo Rainaldi", "Carlo Rainaldi", "Francesco Borromini (consulted; gallery attributed)", "Pietro da Cortona (gallery frescoes)"]
 area: "Piazza Navona"
 address: "Piazza Navona 14"
-status: [needs_source_check, needs_field_check]
 summary: "The palace of Pope Innocent X’s family on Piazza Navona, designed by Girolamo Rainaldi, with a gallery frescoed by Pietro da Cortona; it houses the Brazilian Embassy."
 glance:
   - { label: "Built for", value: "Giovanni Battista Pamphilj, elected Pope Innocent X in 1644" }
@@ -85,18 +83,6 @@ claims:
       - { source: wp-pamphilj, locator: "Introduction" }
       - { source: lonely-pamphilj, locator: "Page text" }
       - { source: summerinitaly-pamphilj, locator: "Page text" }
-  - id: navona-access
-    text: "The palace is an embassy and not a museum; one secondary guide reports 40-minute guided tours, in Italian and Portuguese only, booked through the embassy’s website; walking tours of Piazza Navona sometimes stop to look at the façade."
-    certainty: established
-    citations:
-      - { source: aaa-pamphilj, locator: "The Basics" }
-questions:
-  - "Did the Brazilian state lease the palace from 1920 and buy it in 1960, or do the two dates describe the same event differently?"
-  - "Is the gallery’s design Borromini’s, Rainaldi’s, or a joint result?"
-  - "Are embassy tours still offered, and on what terms?"
-caveats:
-  - "Built from search-result excerpts, not full pages. Wikipedia carries a citation-needed note on the 1644–1650 dates, so a second source is still wanted."
-  - "The tours are reported by a single secondary guide and need a check with the embassy before the access classification is final."
 sources: [tr-pamphilj-en, tr-pamphilj-it, tr-pamphilj-de, wp-pamphilj, ahs-pamphilj, lonely-pamphilj, summerinitaly-pamphilj, aaa-pamphilj]
 ---
 
@@ -113,7 +99,3 @@ Giovanni Battista Pamphilj became Pope Innocent X in 1644 and had this Baroque p
 - The gallery’s vault frescoes by Pietro da Cortona, scenes from the story of Aeneas.{{c:navona-gallery}}
 - The gallery’s doorframes, which combine motifs used by Borromini and by Cortona, so that the gallery is credited to different designers depending on the source.{{c:navona-gallery-attribution}}
 - The Salone Palestrina, used for parties and concerts.{{c:navona-salone}}
-
-## Visiting
-
-The palace is an embassy, so it is not open to the general public. One guide reports occasional booked tours through the embassy, which needs to be confirmed.{{c:navona-access}}

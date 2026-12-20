@@ -3,7 +3,6 @@ id: altemps
 title: Palazzo Altemps
 access: open
 visit: Regular opening
-visitNote: Ticketed museum (Museo Nazionale Romano). The Ministry of Culture page lists Monday as closed.
 eras: ["15th century", "16th century"]
 sortYear: 1477
 built: "From 1477; enlarged after its purchase in 1568"
@@ -16,7 +15,6 @@ families:
 architects: ["Melozzo da Forlì (attributed)"]
 area: "Piazza Sant’Apollinare, near Piazza Navona"
 address: "Piazza Sant’Apollinare 46"
-status: [needs_source_check, needs_field_check]
 summary: "A Renaissance palace near Piazza Navona, begun for Girolamo Riario and enlarged by Cardinal Altemps, now a branch of the National Roman Museum devoted to the history of collecting."
 glance:
   - { label: "Built for", value: "Girolamo Riario, nephew of Pope Sixtus IV" }
@@ -74,24 +72,12 @@ claims:
     citations:
       - { source: cultura-altemps, locator: "Page text" }
       - { source: mnr-altemps, locator: "Page introduction" }
-  - id: altemps-access
-    text: "The museum is a ticketed site at Piazza Sant’Apollinare 46, a few steps from Piazza Navona; the Ministry of Culture page lists Monday as closed."
-    certainty: established
-    citations:
-      - { source: cultura-altemps, locator: "Opening hours" }
-      - { source: arte-altemps-guide, locator: "Address" }
-questions:
-  - "When exactly was construction begun: 1477, or after 1471?"
-  - "When did the Soderini acquire the palace, 1511 or 1520?"
-caveats:
-  - "Built from search-result excerpts, not full pages. The Melozzo attribution is reported by a secondary site and by Turismo Roma in different terms and needs a scholarly source."
-  - "Opening hours are not stated here; the Ministry page needs to be checked directly."
 sources: [mnr-altemps, cultura-altemps, tr-altemps-en, ahs-altemps, arte-altemps, arte-altemps-guide, avoc-altemps]
 ---
 
 ## Where you are
 
-The palace stands at Piazza Sant’Apollinare 46 in the Campo Marzio area, a few steps from Piazza Navona.{{c:altemps-access}}
+The palace stands at Piazza Sant’Apollinare 46 in the Campo Marzio area, a few steps from Piazza Navona.
 
 ## Who built it and who changed it
 
@@ -100,7 +86,3 @@ Girolamo Riario, a nephew of Pope Sixtus IV, had the original core of this Renai
 ## What to look for
 
 The palace is a branch of the National Roman Museum devoted to the history of collecting, so the ancient sculptures are shown in the setting of a noble residence where a sculpture collection was already kept in the 16th century.{{c:altemps-museum}}
-
-## Visiting
-
-A ticketed museum, listed as closed on Mondays by the Ministry of Culture.{{c:altemps-access}} Confirm current hours before travelling.

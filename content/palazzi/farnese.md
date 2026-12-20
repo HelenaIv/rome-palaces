@@ -3,7 +3,6 @@ id: farnese
 title: Palazzo Farnese
 access: open
 visit: Booked guided tours
-visitNote: Entry only by guided tour booked in advance; the French Embassy is based here. Tour days and booking lead time differ between sources.
 eras: ["16th century"]
 sortYear: 1513
 built: "Begun 1513, 1514 or 1517 (sources differ); completed 1589"
@@ -14,7 +13,6 @@ families:
 architects: ["Antonio da Sangallo the Younger", "Michelangelo", "Jacopo Barozzi da Vignola", "Giacomo della Porta"]
 area: "Piazza Farnese"
 address: "Piazza Farnese 67"
-status: [needs_source_check, needs_field_check]
 summary: "The palace of Alessandro Farnese, the future Paul III, built by four architects in the 16th century and decorated with Carracci’s gallery; today the French Embassy, visited on booked tours."
 glance:
   - { label: "Built for", value: "Alessandro Farnese (1468–1549), the future Pope Paul III" }
@@ -72,23 +70,6 @@ claims:
     citations:
       - { source: tr-farnese-places-en, locator: "Page text" }
       - { source: sygic-farnese, locator: "Page text" }
-  - id: farnese-access
-    text: "Entry is only by guided tour, in Italian, French or English, with tickets bought on the official website up to five days before."
-    certainty: established
-    citations:
-      - { source: tr-farnese-en, locator: "Visiting section" }
-  - id: farnese-access-conflict
-    text: "Other guides say tours run on Monday, Wednesday and Friday, must be booked at least a week ahead, require photo ID and exclude children under 10; photography and filming are not allowed during the tour."
-    certainty: disputed
-    citations:
-      - { source: aaa-farnese, locator: "The Basics" }
-      - { source: lonely-farnese, locator: "Page text" }
-questions:
-  - "Was the palace begun in 1513, 1514 or 1517?"
-  - "What is the current booking lead time and tour schedule? Sources disagree."
-caveats:
-  - "Built from search-result excerpts, not full pages. The 1936 lease comes from a travel database and should be checked against an official French or Italian source."
-  - "Booking details change; the tour days and lead time here are not confirmed."
 sources: [tr-farnese-en, tr-farnese-fr, tr-farnese-it, tr-farnese-places-en, arte-farnese, artsandculture-farnese, wmf-farnese, lonely-farnese, lonely-farnese-poi, aaa-farnese, sygic-farnese]
 ---
 
@@ -105,7 +86,3 @@ Alessandro Farnese, the future Pope Paul III, commissioned the palace, one of th
 - The Carracci gallery on the piano nobile, painted by Annibale Carracci with Agostino Carracci, Domenichino and Lanfranco.{{c:farnese-gallery}}
 - The Sala dei Fasti, decorated by Francesco Salviati and Taddeo Zuccari.{{c:farnese-fasti}}
 - The courtyard’s upper level of columns, a Michelangelo contribution.{{c:farnese-michelangelo}}
-
-## Visiting
-
-Entry is only on a guided tour, booked on the official website in advance.{{c:farnese-access}} Guides disagree on tour days and on how far ahead to book, and they note a photo ID requirement, an age limit and a ban on photography during the tour.{{c:farnese-access-conflict}} Check the official booking page before planning around it.

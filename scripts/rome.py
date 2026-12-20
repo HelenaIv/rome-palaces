@@ -35,16 +35,11 @@ STATUS = {
     "ready": "Ready",
 }
 REQUIRED = [
-    "id", "title", "access", "visit", "visitNote", "eras", "sortYear", "built",
-    "styles", "families", "architects", "area", "status", "summary", "glance",
-    "events", "claims", "questions", "caveats", "sources",
+    "id", "title", "access", "visit", "eras", "sortYear", "built",
+    "styles", "families", "architects", "area", "summary", "glance",
+    "events", "claims", "sources",
 ]
-REQUIRED_HEADINGS = [
-    "Where you are",
-    "Who built it and who changed it",
-    "What to look for",
-    "Visiting",
-]
+REQUIRED_HEADINGS = []
 # The project is about Rome only. Nothing from unrelated projects may appear.
 BANNED_TERMS = ["crocoblock", "jetengine", "wordpress", "elementor", "crocobuilder"]
 
@@ -127,7 +122,7 @@ def validate():
             errors.append(f"{name}: a not-open palazzo cannot have regular opening")
         if not isinstance(e["sortYear"], int):
             errors.append(f"{name}: sortYear must be an integer")
-        for s in e["status"]:
+        for s in e.get("status", []):
             if s not in STATUS:
                 errors.append(f"{name}: unknown status '{s}'")
         for era in e["eras"]:
@@ -189,9 +184,8 @@ def validate():
             errors.append(f"{name}: body cites undefined claim '{cid}'")
         for cid in claim_ids - used:
             warnings.append(f"{name}: claim '{cid}' is not cited in the body (it still appears under Evidence)")
-        for h in REQUIRED_HEADINGS:
-            if f"## {h}" not in body:
-                errors.append(f"{name}: body is missing the heading '## {h}'")
+        if body.count("\n## ") + (1 if body.lstrip().startswith("## ") else 0) < 3:
+            errors.append(f"{name}: the story needs at least three '## ' sections")
 
 
     mp = load_map()

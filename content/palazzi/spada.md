@@ -3,7 +3,6 @@ id: spada
 title: Palazzo Spada
 access: open
 visit: Regular opening
-visitNote: Only the Galleria Spada, the courtyard and the Borromini perspective are visited. The state rooms are closed because the Council of State sits here.
 eras: ["16th century", "17th century"]
 sortYear: 1540
 built: "Begun 1540 or 1548; remodelled from 1632"
@@ -15,7 +14,6 @@ families:
   - { name: "Italian State", role: "owner since 1926" }
 architects: ["Bartolomeo Baronino", "Giulio Mazzoni (stucco)", "Francesco Borromini"]
 area: "Piazza Capodiferro, near Campo de’ Fiori"
-status: [needs_source_check, needs_field_check]
 summary: "A Renaissance palace with a stucco façade, bought by Cardinal Bernardino Spada in 1632, who added Borromini’s forced-perspective colonnade; it is shared by an art gallery and the Council of State."
 glance:
   - { label: "Built for", value: "Cardinal Girolamo Capodiferro (1502–1559)" }
@@ -83,17 +81,6 @@ claims:
     citations:
       - { source: wp-galleria-spada, locator: "History" }
       - { source: gspada-collection, locator: "Page text" }
-  - id: spada-access
-    text: "Visitors can see the courtyard, the corridor, Borromini’s perspective and the four gallery rooms; the state rooms are closed."
-    certainty: established
-    citations:
-      - { source: frommers-spada, locator: "Page text" }
-questions:
-  - "Which date for the start of the palace is right, 1540 or 1548?"
-  - "Which mathematician helped Borromini with the perspective? The source consulted does not name him."
-caveats:
-  - "Built from search-result excerpts, not full pages. The dimensions of the perspective come from Wikipedia and should be checked against the gallery’s own material."
-  - "Opening hours and ticket rules are not stated here."
 sources: [hellotickets-palaces, tr-spada-en, tr-spada-it, gspada-collection, gspada-guide, wp-spada, wp-galleria-spada, frommers-spada]
 ---
 
@@ -110,7 +97,3 @@ Cardinal Girolamo Capodiferro had the palace built on buildings his family alrea
 - The façade’s stucco figures of Roman heroes and emperors, and the courtyard’s gods and mythological scenes.{{c:spada-facade}}
 - Borromini’s colonnade in the Secret Garden, which looks 37 m long but is 8 m, with a statue only 60 cm high at the far end.{{c:spada-illusion}}
 - The four gallery rooms on the piano nobile, hung with the Spada collection of 16th- and 17th-century paintings.{{c:spada-gallery}}
-
-## Visiting
-
-The gallery, courtyard and perspective can be visited, while the state rooms stay closed.{{c:spada-access}} Confirm hours and ticket rules on the gallery’s own site.

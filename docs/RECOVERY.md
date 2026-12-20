@@ -65,3 +65,8 @@ The 1936 French lease of Palazzo Farnese (one travel database only), the Spada p
 ## Photos update (2026-12-21)
 
 Commons was allowed in the network settings. `content/photos.json` now holds 48 licence-checked photos for all 8 palazzi (see `docs/PHOTOS.md`). Not yet done: looking at each photo, adding more for Altemps, field-checking captions.
+
+
+## Direction from the owner (2026-12-21), overrides earlier rules
+
+This is a storytelling guide, not a research paper. Tell the story of each palazzo: why it was built, what happened there, its beauty and its people. Do NOT add opening hours, "draft", "field check", caveats, open questions or status chips. Visitors use Google Maps for practical details. Facts still link to sources (in accordions, never prominent). Photos must be good, so look at them before use; unlicensed photos are not used, but any free-to-use source (Unsplash, Pexels, Pixabay, Flickr CC, museum public-domain art) is fine. Barberini (`content/palazzi/barberini.md`) is the model entry; the other seven still need to be rewritten in that style.

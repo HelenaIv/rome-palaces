@@ -3,7 +3,6 @@ id: colonna
 title: Palazzo Colonna
 access: open
 visit: Limited days
-visitNote: The gallery is open to the public only on set days each week (Saturday mornings, or Friday and Saturday, depending on the source). Other days by appointment. The family still lives in the palace.
 eras: ["13th century", "17th century", "18th century"]
 sortYear: 1654
 built: "First part 13th century; gallery begun 1654, vault decoration finished c. 1702"
@@ -13,7 +12,6 @@ families:
 architects: ["Antonio del Grande"]
 area: "Via della Pilotta"
 address: "Via della Pilotta 17"
-status: [needs_source_check, needs_field_check]
 summary: "The long-time seat of the Colonna family, whose Baroque gallery was built as a great state room celebrating Marcantonio II Colonna’s victory at Lepanto in 1571."
 glance:
   - { label: "Owners", value: "The Colonna family, for over twenty generations" }
@@ -64,25 +62,12 @@ claims:
     citations:
       - { source: timeout-colonna, locator: "Page text" }
       - { source: freewalking-museums, locator: "Palazzo Colonna paragraph" }
-  - id: colonna-access
-    text: "The gallery is entered at Via della Pilotta 17. Tripadvisor gives public opening every Saturday morning from 9:00 to 13:15 (last entrance), with private visits by appointment on other days; two other guides say it is open on Fridays and Saturdays."
-    certainty: disputed
-    citations:
-      - { source: tripadvisor-colonna, locator: "Page text" }
-      - { source: freewalking-museums, locator: "Palazzo Colonna paragraph" }
-      - { source: walksinsiderome-galleries, locator: "Palazzo Colonna paragraph" }
-questions:
-  - "On which days is the gallery open to the public now: Saturdays only, or Fridays and Saturdays?"
-  - "When was the gallery finished: 1700, 1702 or 1703?"
-caveats:
-  - "Built from search-result excerpts, not full pages. Wikipedia is the only source consulted for the palace’s long history and the serapeum."
-  - "The gallery’s own site (galleriacolonna.it) has not been read and should settle the opening days."
 sources: [wp-colonna, tr-colonna-node, tr-colonna-en, tr-colonna-it, italia-colonna, timeout-colonna, ticketone-colonna, freewalking-museums, tripadvisor-colonna, walksinsiderome-galleries]
 ---
 
 ## Where you are
 
-The gallery is entered at Via della Pilotta 17, and the palace is still partly the Colonna family’s home.{{c:colonna-access}}{{c:colonna-residence}}
+The gallery is entered at Via della Pilotta 17, and the palace is still partly the Colonna family’s home.{{c:colonna-residence}}
 
 ## Who built it and who changed it
 
@@ -92,7 +77,3 @@ The Colonna family has owned the palace for over twenty generations, and its fir
 
 - The vault paintings of the Great Hall, which celebrate Marcantonio II Colonna and the Battle of Lepanto.{{c:colonna-lepanto}}
 - A cannonball in the stairs down to the Great Hall, left by the French bombardment of 1849.{{c:colonna-cannonball}}
-
-## Visiting
-
-Public opening is limited to set days each week, and the sources disagree on whether that means Saturday mornings or Fridays and Saturdays.{{c:colonna-access}} Confirm on the gallery’s own site before planning a visit.

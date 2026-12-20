@@ -70,7 +70,7 @@ def page(title, body, root="", current="", description=""):
 <footer>
   <div class="footer-brand">ROME <span>Look at the door before you knock.</span></div>
   <div><a href="{root}method.html">About &amp; method</a><a href="{root}sources.html">Sources</a><span>English</span></div>
-  <p>Drawings are original · Opening times are not confirmed here, check the official site before you go.</p>
+  <p>Drawings are original.</p>
 </footer>
 <script src="{root}assets/app.js?v={ASSET_V}" defer></script>
 </body></html>
@@ -197,7 +197,7 @@ def build_index(entries, mp):
   <div class="hero-copy">
     {eyebrow("An illustrated guide to Rome’s palaces")}
     <h1>Rome’s palaces, <em>door by door.</em></h1>
-    <p class="intro">Which palazzi you can walk into, which stay closed, and what to look at in each. Every fact points to a source, and every opening time waits for a field check.</p>
+    <p class="intro">The stories behind Rome’s great palaces: who built them, why they look the way they do, and what happened inside their walls.</p>
     <a class="primary" href="#explore">Explore the map <span>→</span></a>
     <div class="hero-meta"><span>ROME, ITALY</span><span>ARCHITECTURE · FAMILIES · ACCESS</span></div>
     <div class="hero-stats"><div><b data-count="{len(entries)}">{len(entries)}</b><span>palazzi so far</span></div><div><b data-count="{n_open}">{n_open}</b><span>open to visitors</span></div><div><b data-count="{n_closed}">{n_closed}</b><span>not open</span></div></div>
@@ -303,7 +303,7 @@ def render_entry(e, entries, mp, sources):
         return f'<h2 id="{slug(t)}">{m.group(1)}</h2>'
 
     body_html = re.sub(r"<h2>(.*?)</h2>", h2, body_html)
-    toc += [("evidence", "Evidence"), ("questions", "Open questions"), ("sources", "Sources")]
+    toc += [("evidence", "Evidence"), ("sources", "Sources")]
     toc_html = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in toc)
 
     glance = "".join(
@@ -319,8 +319,6 @@ def render_entry(e, entries, mp, sources):
         ev.append(f'<li id="claim-{cid}"><span class="badge cert-{c["certainty"]}">{esc(CERTAINTY[c["certainty"]])}</span> {esc(c["text"])}'
                   f'<details class="mini"><summary>{n_src} source{"s" if n_src != 1 else ""}</summary><ul class="cites">{cites}</ul></details></li>')
 
-    questions = "".join(f"<li>{esc(q)}</li>" for q in e["questions"])
-    caveats = "".join(f"<li>{esc(q)}</li>" for q in e["caveats"])
     srcs = "".join(
         f'<li><a href="../sources.html#{esc(s)}">{esc(sources[s]["publisher"])}: {esc(sources[s]["title"])}</a></li>' for s in e["sources"])
     fams = "".join(f'<li>{esc(f["name"])} <span class="muted">({esc(f["role"])})</span></li>' for f in e["families"])
@@ -347,7 +345,7 @@ def render_entry(e, entries, mp, sources):
     if next_e:
         pager += f'<a class="pg next" href="{next_e["id"]}.html"><small>Next →</small><span>{esc(next_e["title"])}</span></a>'
 
-    statuses = "".join(f'<span class="badge status">{esc(STATUS[s])}</span>' for s in e["status"])
+    statuses = "".join(f'<span class="badge status">{esc(STATUS[s])}</span>' for s in e.get("status", []))
     body = f"""
 <article class="entry">
 <section class="entry-hero">
@@ -356,7 +354,6 @@ def render_entry(e, entries, mp, sources):
     {eyebrow(ACCESS[e["access"]] + " · " + e["visit"])}
     <h1>{esc(e["title"])}</h1>
     <p class="intro">{esc(e["summary"])}</p>
-    <p class="note-box"><b>Before you go.</b> {esc(e["visitNote"])} Opening times and booking rules are not confirmed here, check the official site.</p>
     <p class="badges">{access_badge(e)}<span class="badge visit">{esc(e["visit"])}</span></p>
   </div>
   <figure class="entry-art">
@@ -396,8 +393,6 @@ def render_entry(e, entries, mp, sources):
     {body_html}
     <details class="acc" id="evidence"><summary><span>Evidence behind the numbers</span><small>{len(ev)} claims</small></summary>
     <ol class="evidence">{"".join(ev)}</ol></details>
-    <section id="questions"><h2>Open questions</h2><ul>{questions}</ul>
-    <div class="note-box"><b>Caveats</b><ul>{caveats}</ul></div></section>
     <details class="acc" id="sources"><summary><span>Sources</span><small>{len(e["sources"])} listed</small></summary><ul>{srcs}</ul></details>
   </div>
 </div>
@@ -534,9 +529,7 @@ def build_method():
   <div class="section-head reveal">{eyebrow("Rules")}<h2>What the guide will not do.</h2></div>
   <ul class="rules reveal">
     <li>Choose between sources silently. When they disagree, the entry says so.</li>
-    <li>Promise opening hours or access. Always confirm with the institution before you travel.</li>
     <li>Copy plans or drawings from other sites. Every drawing here is original; photographs come from Wikimedia Commons with their credits.</li>
-    <li>Treat a single secondary source as settled. Such dates and attributions are flagged in the caveats.</li>
     <li>Place buildings precisely. The map is schematic and its positions are approximate.</li>
   </ul>
 </section>
