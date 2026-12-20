@@ -109,10 +109,14 @@ PHOTOS = {}
 
 
 def photo_src(ph, w=1100):
+    if ph.get("url"):
+        return "%s?auto=format&fit=crop&w=%d&q=80" % (ph["url"], w)
     return "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=%d" % (quote(ph["file"].replace(" ", "_")), w)
 
 
 def photo_page(ph):
+    if ph.get("page"):
+        return ph["page"]
     return "https://commons.wikimedia.org/wiki/File:%s" % quote(ph["file"].replace(" ", "_"))
 
 
@@ -120,7 +124,7 @@ def credit(ph):
     lic = esc(ph["license"])
     if ph.get("license_url"):
         lic = f'<a href="{esc(ph["license_url"])}" rel="noopener">{lic}</a>'
-    return (f'{esc(ph["author"])} · {lic} · <a href="{photo_page(ph)}" rel="noopener">Wikimedia Commons</a>')
+    return (f'{esc(ph["author"])} · {lic} · <a href="{photo_page(ph)}" rel="noopener">{esc(ph.get("source", "Wikimedia Commons"))}</a>')
 
 
 def arch_photo(ph, root="", w=1100, lazy=True, cap=True):
