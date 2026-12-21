@@ -3,94 +3,107 @@ id: doria-pamphilj
 title: Palazzo Doria Pamphilj
 access: open
 visit: Regular opening
-eras: ["16th century", "18th century"]
-sortYear: 1498
-built: "Core 1498–1507; Via del Corso façade 1731–1734"
-styles: ["Renaissance", "Baroque"]
+eras: ["17th century", "18th century"]
+sortYear: 1654
+built: "Enlarged from 1654; state rooms redone in 1767"
+styles: ["Baroque"]
 families:
-  - { name: "Santorio", role: "built for (original core)" }
-  - { name: "Aldobrandini", role: "later owner" }
-  - { name: "Pamphilj", role: "owner, rebuilt in the 18th century" }
-  - { name: "Doria Pamphilj", role: "current owners" }
-architects: ["Donato Bramante (attributed)", "Gabriele Valvassori", "Paolo Ameli"]
+  - { name: "Aldobrandini", role: "earlier owners" }
+  - { name: "Pamphilj", role: "enlarged it from 1654" }
+  - { name: "Doria", role: "heirs from 1671" }
+architects: ["Antonio del Grande", "Gabriele Valvassori", "Francesco Nicoletti"]
 area: "Via del Corso"
 address: "Via del Corso 305"
-summary: "A palace that covers a whole block on Via del Corso, still owned by the Doria Pamphilj family, with a 16th-century core and an 18th-century façade by Valvassori."
+summary: "A palace that fills a block of Via del Corso, still lived in by the Doria Pamphilj family, and hung with Velázquez’s portrait of Innocent X, Caravaggio’s early paintings and four gilded galleries."
 glance:
-  - { label: "Original core", value: "Cardinal Giovanni Fazio Santorio, 1498–1507; courtyard layout attributed to Bramante" }
-  - { label: "Main rebuilding", value: "1731–1734 for Prince Camillo Pamphilj Aldobrandini the younger" }
-  - { label: "Architects", value: "Gabriele Valvassori (façade), Paolo Ameli (Via del Plebiscito wing, staircase)" }
-  - { label: "Today", value: "Private palace with a public art gallery" }
-  - { label: "Access", value: "Open, ticketed. Hours disputed between sources" }
+  - { label: "Built up by", value: "Camillo Pamphilj, nephew of Pope Innocent X, from 1654" }
+  - { label: "Famous for", value: "Velázquez’s Portrait of Innocent X, hung beside Bernini’s bust of the same pope" }
+  - { label: "Inside", value: "Four gilded galleries around a courtyard, with Caravaggio, Titian, Raphael and Claude" }
+  - { label: "Family", value: "Pamphilj, Doria, Landi and Aldobrandini, united under one name in the 18th century" }
+  - { label: "Still", value: "Privately owned and lived in by the family" }
 events:
-  - { year: 1498, alts: [], label: "Oldest part begun", claim: doria-core, certainty: established, note: "" }
-  - { year: 1507, alts: [], label: "Oldest part finished", claim: doria-core, certainty: established, note: "" }
-  - { year: 1731, alts: [], label: "Façade renewal begun", claim: doria-valvassori, certainty: established, note: "" }
-  - { year: 1734, alts: [], label: "Works end", claim: doria-valvassori, certainty: established, note: "" }
+  - { year: 1654, alts: [], label: "Camillo begins enlarging it", claim: doria-origin, certainty: established, note: "" }
+  - { year: 1763, alts: [], label: "Names united", claim: doria-names, certainty: established, note: "" }
 claims:
-  - id: doria-block
-    text: "The palace forms a large block between Piazza del Collegio Romano, Via del Corso and Via del Plebiscito."
+  - id: doria-origin
+    text: "Camillo Pamphilj, nephew of Pope Innocent X, married the widowed Olimpia Borghese, born an Aldobrandini, who brought the Palazzo Aldobrandini into the Pamphilj family. From 1654 Camillo enlarged it considerably, buying and demolishing neighbouring houses and a convent."
     certainty: established
     citations:
-      - { source: rl-doria, locator: "Introduction" }
-  - id: doria-core
-    text: "The oldest part of the palace was built between 1498 and 1507 for Cardinal Giovanni Fazio Santorio, tutor of Pope Julius II, around a quadrangular courtyard whose layout is attributed to Bramante and which still opens on Via del Corso."
-    certainty: interpretation
-    citations:
-      - { source: rl-doria, locator: "Historical outline" }
-  - id: doria-aldobrandini
-    text: "Cardinal Pietro Aldobrandini later bought the complex."
+      - { source: wp-palazzo-doria, locator: "Origins and families" }
+      - { source: wp-galleria-doria, locator: "Palazzo origins" }
+  - id: doria-architects
+    text: "Antonio Del Grande directed the work and Gabriele Valvassori designed the façade on Via del Corso, next to the church of Santa Maria in Via Lata; Camillo died in 1666 and building went on under his sons."
     certainty: established
     citations:
-      - { source: rl-doria, locator: "Historical outline" }
-  - id: doria-valvassori
-    text: "Prince Camillo Pamphilj Aldobrandini the younger promoted large works between 1731 and 1734 and called Gabriele Valvassori to renew the façade on Via del Corso."
+      - { source: wp-palazzo-doria, locator: "Origins and families" }
+  - id: doria-names
+    text: "Camillo’s daughter Anna married Giovanni Andrea III Doria Landi in 1671; the Roman Pamphilj line ended in 1760 and in 1763 Andrea IV combined the names into Doria-Pamphilj-Landi."
     certainty: established
     citations:
-      - { source: rl-doria, locator: "Historical outline" }
-      - { source: tr-doria-en, locator: "Page text" }
-  - id: doria-ameli
-    text: "The wing on Via del Plebiscito (1739–44) and the noble staircase (1748–49) are by Paolo Ameli."
+      - { source: wp-palazzo-doria, locator: "Origins and families" }
+      - { source: wp-galleria-doria, locator: "Palazzo origins" }
+  - id: doria-1767
+    text: "The palace was renovated in 1767 for the marriage of Andrea IV to Leopoldina Maria of Savoy, under the architect Francesco Nicoletti, and its state-room ceilings were frescoed that year."
     certainty: established
     citations:
-      - { source: tr-doria-en, locator: "Page text" }
-  - id: doria-facade
-    text: "The Via del Corso façade has a dense succession of windows in imaginative frames in the manner of Borromini, and Turismo Roma calls it one of the most innovative and original buildings of early 18th-century Rome."
-    certainty: interpretation
-    citations:
-      - { source: tr-doria-it, locator: "Page text" }
-  - id: doria-mirrors
-    text: "The wing on the Corso is a true hall of mirrors used to glorify the Pamphilj family, with a vault painted by Aureliano Milani with mythological frescoes of the fall of the Titans and the story of Hercules; the other three wings, decorated with Chinese and grotesque patterns, served as neutral exhibition spaces."
+      - { source: wp-palazzo-doria, locator: "Key dates" }
+  - id: doria-collection
+    text: "The collection was assembled from the 16th century by the Doria, Pamphilj, Landi and Aldobrandini families and includes works from Innocent X’s palace on Piazza Navona."
     certainty: established
     citations:
-      - { source: doaj-doria, locator: "Abstract" }
-  - id: doria-family
-    text: "The Pamphilj family, through marriage into the Doria family, is now known as Doria-Pamphilj."
+      - { source: wp-galleria-doria, locator: "Formation" }
+  - id: doria-velazquez
+    text: "Velázquez’s Portrait of Innocent X (about 1650) is considered the collection’s masterpiece, and since 1927 it has hung in a small room together with Bernini’s bust of the same pope."
     certainty: established
     citations:
-      - { source: avoc-doria, locator: "Page text" }
-  - id: doria-private
-    text: "The palace is still privately owned by the Doria Pamphilj family while its art collection is open to the public."
+      - { source: wp-palazzo-doria, locator: "Highlights" }
+      - { source: wp-galleria-doria, locator: "Velázquez and Caravaggio" }
+  - id: doria-caravaggio
+    text: "Caravaggio’s Penitent Magdalene and Rest on the Flight into Egypt are in the Saletta del Seicento, and his Saint John the Baptist is in the fourth gallery."
     certainty: established
     citations:
-      - { source: frommers-doria, locator: "Page text" }
-  - id: doria-audio
-    text: "The ticket includes an audio guide narrated by the current heir, Prince Jonathan Doria Pamphilj."
+      - { source: wp-galleria-doria, locator: "Velázquez and Caravaggio" }
+  - id: doria-others
+    text: "Raphael’s double portrait and Titian’s Salome hang in the Saletta del Cinquecento, Claude Lorrain’s landscapes and Poussin’s Birth of Adonis in the Sala del Poussin, Lotto’s Saint Jerome and Guido Reni’s Madonna in the third gallery, and Filippo Lippi’s Annunciation in the Green Salon."
     certainty: established
     citations:
-      - { source: frommers-doria, locator: "Page text" }
-sources: [rl-doria, tr-doria-en, tr-doria-it, doaj-doria, avoc-doria, frommers-doria, italyplanner-palaces, romeing-palazzi]
+      - { source: wp-palazzo-doria, locator: "Highlights" }
+      - { source: wp-galleria-doria, locator: "Galleries" }
+  - id: doria-galleries
+    text: "The main collection fills the state rooms, the family chapel and four gilded galleries around a courtyard; the second is the Galleria degli Specchi, where the Velázquez and Bernini portraits hang with antique statues. Carlo Fontana designed the chapel, whose ivory crucifix was carved by Ercole Ferrata."
+    certainty: established
+    citations:
+      - { source: wp-galleria-doria, locator: "Galleries" }
+      - { source: wp-palazzo-doria, locator: "Hall of Mirrors" }
+  - id: doria-living
+    text: "The palace is still privately owned. Princess Orietta Pogson Doria Pamphilj first opened the collection to the public and, with Commander Frank Pogson, restored the collection and palace; after her death in 2000 her adopted children Jonathan Doria Pamphilj and Gesine Pogson Doria Pamphilj took over, and they still live there."
+    certainty: established
+    citations:
+      - { source: wp-galleria-doria, locator: "Opening and restoration" }
+      - { source: wp-palazzo-doria, locator: "Still lived in?" }
+sources: [wp-palazzo-doria, wp-galleria-doria]
 ---
 
-## Where you are
+## A pope’s nephew buys his way into a block of the Corso
 
-The palace occupies a large block between Via del Corso, Piazza del Collegio Romano and Via del Plebiscito.{{c:doria-block}} The gallery is entered at Via del Corso 305.
+The palace began as the Palazzo Aldobrandini. It entered the Pamphilj family when Camillo Pamphilj, the nephew of Pope Innocent X, married Olimpia Borghese, a widow born an Aldobrandini, and from 1654 Camillo set about enlarging it, buying up the neighbouring houses and a convent and pulling them down.{{c:doria-origin}} Antonio Del Grande directed the building and Gabriele Valvassori drew the long façade on Via del Corso, next to the church of Santa Maria in Via Lata.{{c:doria-architects}}
 
-## Who built it and who changed it
+### How three names became one
 
-The oldest part was built between 1498 and 1507 for Cardinal Giovanni Fazio Santorio, around a courtyard whose layout is attributed to Bramante.{{c:doria-core}} Cardinal Pietro Aldobrandini later bought the complex,{{c:doria-aldobrandini}} and between 1731 and 1734 Prince Camillo Pamphilj Aldobrandini the younger had Gabriele Valvassori renew the façade on Via del Corso.{{c:doria-valvassori}} The wing on Via del Plebiscito and the noble staircase followed, both by Paolo Ameli.{{c:doria-ameli}} The Pamphilj family, now Doria-Pamphilj through marriage, still owns the palace.{{c:doria-family}}{{c:doria-private}}
+Camillo’s daughter Anna married Giovanni Andrea III Doria Landi in 1671. When the Roman Pamphilj line died out in 1760 the inheritance passed to the Doria, and in 1763 Andrea IV joined the names into Doria-Pamphilj-Landi.{{c:doria-names}} In 1767 he renovated the palace for his marriage to Leopoldina Maria of Savoy, and the state-room ceilings were frescoed that year.{{c:doria-1767}}
 
-## What to look for
+## A collection four families deep
 
-- The Via del Corso façade, with its close run of windows in Borromini-style frames.{{c:doria-facade}}
-- The wing on the Corso, a hall of mirrors with a vault by Aureliano Milani, built to glorify the Pamphilj family.{{c:doria-mirrors}}
+The pictures were put together from the 16th century onward by the Doria, Pamphilj, Landi and Aldobrandini, and include things from Innocent X’s palace on Piazza Navona.{{c:doria-collection}} They hang in four gilded galleries around a courtyard, with the family chapel and the state rooms. The second gallery, the Galleria degli Specchi, holds the pope’s portraits.{{c:doria-galleries}}
+
+### The pope and his portrait
+
+Velázquez’s Portrait of Innocent X, painted around 1650, is the masterpiece of the collection. Since 1927 it has hung in a small room with Bernini’s bust of the same pope.{{c:doria-velazquez}}
+
+### Caravaggio and the rest
+
+Two early Caravaggios, the Penitent Magdalene and the Rest on the Flight into Egypt, hang in the Saletta del Seicento, with his Saint John the Baptist in the fourth gallery.{{c:doria-caravaggio}} Elsewhere are Raphael’s double portrait, Titian’s Salome, Claude’s landscapes, Poussin’s Birth of Adonis, Lotto’s Saint Jerome and Filippo Lippi’s Annunciation.{{c:doria-others}}
+
+## A palace that is still a home
+
+Unlike most palaces in this guide, this one has not been taken over by a ministry or a museum. It belongs to the family. Princess Orietta Pogson Doria Pamphilj first opened the collection to the public and restored it with her husband, and after she died in 2000 her adopted children Jonathan and Gesine took over, and they still live in the palace.{{c:doria-living}}

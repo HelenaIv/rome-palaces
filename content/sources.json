@@ -740,6 +740,78 @@
    "kind": "magazine",
    "accessed": "2026-12-21",
    "consulted": "page text"
+  },
+  {
+   "id": "wp-farnese",
+   "title": "Palazzo Farnese",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Farnese",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-farnese-gallery",
+   "title": "Farnese Gallery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Farnese_Gallery",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-palazzo-doria",
+   "title": "Palazzo Doria Pamphilj",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Doria_Pamphilj",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-galleria-doria",
+   "title": "Galleria Doria Pamphilj",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galleria_Doria_Pamphilj",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-altemps",
+   "title": "Palazzo Altemps",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Altemps",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "mnr-altemps-palace",
+   "title": "The Palace",
+   "publisher": "Museo Nazionale Romano",
+   "url": "https://museonazionaleromano.beniculturali.it/en/?p=3684",
+   "kind": "museum",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "lp-colonna",
+   "title": "Palazzo Colonna",
+   "publisher": "Lonely Planet",
+   "url": "https://www.lonelyplanet.com/points-of-interest/palazzo-colonna/389845",
+   "kind": "guide",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "tr-altemps-node",
+   "title": "Palazzo Altemps",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/node/1459",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
   }
  ]
 }

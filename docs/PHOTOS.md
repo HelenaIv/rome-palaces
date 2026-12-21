@@ -12,7 +12,7 @@ All photos come from Wikimedia Commons and are hot-linked (`Special:FilePath`), 
 
 ## Current set (2026-12-21)
 
-48 photos, all licences read from the Commons API: Spada 7, Farnese 8, Barberini 7, Doria Pamphilj 7, Colonna 7, Pamphilj (Piazza Navona) 4, Consulta 5, Altemps 3 (Altemps could not be re-listed because of rate limits; its 3 stay).
+65 photos, all licences read from the Commons API: Spada 7, Farnese 8, Barberini 7, Doria Pamphilj 7, Colonna 7, Pamphilj (Piazza Navona) 4, Consulta 5, Altemps 3 (Altemps could not be re-listed because of rate limits; its 3 stay).
 
 ## How to add more
 

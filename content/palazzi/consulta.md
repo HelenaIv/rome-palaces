@@ -13,68 +13,75 @@ families:
 architects: ["Ferdinando Fuga"]
 area: "Piazza del Quirinale"
 address: "Piazza del Quirinale 41"
-summary: "A Late Baroque palace by Ferdinando Fuga, built for Pope Clement XII to house the Sacra Consulta, facing the Quirinale across the piazza; today the seat of the Constitutional Court."
+summary: "A Late Baroque palace by Ferdinando Fuga facing the Quirinal Palace, built for a pope’s tribunal and later a royal residence and a ministry, now the seat of Italy’s Constitutional Court."
 glance:
-  - { label: "Built for", value: "Pope Clement XII Corsini, to house the Sacra Consulta" }
-  - { label: "Architect", value: "Ferdinando Fuga" }
-  - { label: "Built", value: "1732–1737 per the Court (Turismo Roma gives 1732–1734)" }
-  - { label: "Today", value: "Seat of the Constitutional Court since 1955" }
-  - { label: "Access", value: "Not open in general; booked visit programmes" }
+  - { label: "Built for", value: "Pope Clement XII Corsini, to house the papal tribunal called the Sacra Consulta" }
+  - { label: "Architect", value: "Ferdinando Fuga, from Florence" }
+  - { label: "Built", value: "1732–1737, on ground that held a palazzetto and Roman baths" }
+  - { label: "Changed hands", value: "Prefecture, republic, royal home, foreign ministry, colonial ministry" }
+  - { label: "Today", value: "The Constitutional Court of Italy, since 1955" }
 events:
-  - { year: 1732, alts: [], label: "Reconstruction begun", claim: consulta-dates, certainty: established, note: "" }
-  - { year: 1734, alts: [1737], label: "Completed", claim: consulta-dates, certainty: disputed, note: "Alternative: 1737" }
+  - { year: 1732, alts: [], label: "Work begins", claim: consulta-built, certainty: established, note: "" }
+  - { year: 1737, alts: [], label: "Palace completed", claim: consulta-built, certainty: established, note: "" }
 claims:
-  - id: consulta-fuga
-    text: "The Palazzo della Consulta was built in 1732–1737 on the Quirinal Hill under Pope Clement XII Corsini, to a design by the Florentine architect Ferdinando Fuga."
+  - id: consulta-built
+    text: "Pope Clement XII Corsini commissioned the palace, called the Fabbrica della Sagra Consulta, on the Quirinal Hill, built in 1732–1737 to a design by the Florentine architect Ferdinando Fuga."
     certainty: established
     citations:
-      - { source: cc-consulta-en, locator: "The palazzo" }
-      - { source: cc-consulta-home, locator: "Il palazzo" }
-  - id: consulta-dates
-    text: "Turismo Roma says Fuga’s reconstruction was carried out quickly between 1732 and 1734, while the Constitutional Court gives 1732–1737 for the construction."
-    certainty: disputed
-    citations:
-      - { source: tr-consulta-en, locator: "Page text" }
-      - { source: cc-consulta-en, locator: "The palazzo" }
+      - { source: cc-consulta-en, locator: "Construction and origins" }
+      - { source: wp-consulta, locator: "Page introduction" }
   - id: consulta-purpose
-    text: "Fuga built a public building to house the congregation of the Sacra Consulta and the Segnatura dei Brevi, together with the Cavalleggeri, the pope’s mounted guards, and the Corazze, the foot soldiers who escorted his carriage."
+    text: "It was a public building meant to house the congregation of the Sacra Consulta, the papal council of state and tribunal, and the Segnatura dei Brevi, together with two corps of the papal guard."
     certainty: established
     citations:
-      - { source: cc-consulta-en, locator: "The palazzo" }
-  - id: consulta-style
-    text: "Wikipedia describes the palace as a Late Baroque building."
-    certainty: interpretation
-    citations:
-      - { source: wp-consulta, locator: "Introduction" }
-  - id: consulta-history
-    text: "During the Napoleonic period the palace housed the Prefettura del Tevere, and in 1848 it was the seat of the government of the second Roman Republic; with the annexation of Rome in 1870 it became state property."
+      - { source: cc-consulta-en, locator: "Construction and origins" }
+      - { source: wp-consulta, locator: "Page introduction" }
+  - id: consulta-site
+    text: "Building it meant demolishing an earlier palazzetto and the Roman ruins of the Baths of Constantine. Because the ground was unstable and prone to water infiltration, Fuga used large underground pillars and thick walls tied together with chains."
     certainty: established
     citations:
-      - { source: cc-consulta-it, locator: "Il palazzo" }
-      - { source: cc-consulta-en, locator: "The palazzo" }
+      - { source: cc-consulta-en, locator: "Construction and origins" }
+  - id: consulta-facade
+    text: "The façade has two storeys over a low mezzanine, rusticated at the lower level and with pilasters only on the central three bays and the corners. A large Corsini coat of arms stands on the roofline, and a King of Italy later put his own arms at the entrance."
+    certainty: established
+    citations:
+      - { source: wp-consulta, locator: "Façade" }
+  - id: consulta-uses
+    text: "The palace was the Prefecture of Rome from 1798 to 1814, the seat of the Roman Republic’s government in 1848–1849, a residence of Prince Umberto and Margherita of Savoy from 1871 to 1874, the Ministry of Foreign Affairs until 1922 and the Ministry of Colonies from 1924 to 1953."
+    certainty: established
+    citations:
+      - { source: wp-consulta, locator: "Page introduction" }
+      - { source: cc-consulta-en, locator: "Later uses" }
+  - id: consulta-frescoes
+    text: "Its interiors have had several fresco schemes: early 18th-century paintings by Antonio Bicchierai and Giovanni Domenico Piastrini that survive in part, a redecoration of 1787 by Bernardino Nocchi for Cardinal Romoaldo Braschi-Onesti, and Savoy-era frescoes by Domenico Bruschi, Cecrope Barilli and Annibale Brugnoli."
+    certainty: established
+    citations:
+      - { source: wp-consulta, locator: "Interiors" }
   - id: consulta-court
-    text: "The palace was assigned to the Constitutional Court in 1955, and the Court’s first public hearing was held on 23 April 1956 in the courtroom on the piano nobile; a 1958 law made it the Court’s permanent seat."
+    text: "The palace became the seat of the Constitutional Court in 1955, made permanent by a law of 1958, and the Court’s first public hearing took place on 23 April 1956 in a room on the piano nobile."
     certainty: established
     citations:
-      - { source: cc-consulta-it, locator: "Il palazzo" }
-  - id: consulta-location
-    text: "The palace stands on Piazza del Quirinale, on Rome’s highest hill, opposite the Palazzo del Quirinale."
-    certainty: established
-    citations:
-      - { source: cc-building, locator: "La Consulta" }
-      - { source: tr-consulta-en, locator: "Location" }
-sources: [cc-consulta-en, cc-consulta-it, cc-consulta-home, cc-building, cc-visits-2026, tr-consulta-en, wp-consulta]
+      - { source: cc-consulta-en, locator: "Later uses" }
+      - { source: wp-consulta, locator: "Page introduction" }
+sources: [cc-consulta-en, wp-consulta]
 ---
 
-## Where you are
+## A pope’s tribunal on the Quirinal
 
-The palace stands at Piazza del Quirinale 41, on Rome’s highest hill, opposite the Palazzo del Quirinale.{{c:consulta-location}}
+Pope Clement XII Corsini wanted a proper home for the Sacra Consulta, the papal council of state and tribunal, and in 1732 work began on the Quirinal Hill to a design by the Florentine Ferdinando Fuga.{{c:consulta-built}} The building was to hold the Consulta, the Segnatura dei Brevi and two corps of the papal guard, a public building on the square opposite the Quirinal Palace.{{c:consulta-purpose}}
 
-## Who built it and who changed it
+### Building on bad ground
 
-Pope Clement XII Corsini had Ferdinando Fuga build the palace between 1732 and 1737.{{c:consulta-fuga}} Turismo Roma gives a shorter span of 1732 to 1734.{{c:consulta-dates}} It was built to house the Sacra Consulta, the Segnatura dei Brevi and two papal guard corps.{{c:consulta-purpose}} It later held the Prefettura del Tevere under Napoleon and the government of the second Roman Republic in 1848, and it became state property in 1870.{{c:consulta-history}} The Constitutional Court has had its seat there since 1955.{{c:consulta-court}}
+To clear the site Fuga’s crew demolished an earlier palazzetto and the Roman ruins of the Baths of Constantine. The hillside was unstable and wet, so he sank large underground pillars and tied the thick walls together with iron chains.{{c:consulta-site}}
 
-## What to look for
+### The façade
 
-- The Late Baroque façade on Piazza del Quirinale, across from the presidential palace.{{c:consulta-style}}{{c:consulta-location}}
-- The courtroom on the piano nobile, where the Court held its first public hearing on 23 April 1956.{{c:consulta-court}}
+Two storeys of windows rise over a rusticated ground floor and a low mezzanine, with pilasters only on the central three bays and at the corners, and a big Corsini coat of arms sits on the roofline. A King of Italy later added his own arms at the entrance.{{c:consulta-facade}}
+
+## Many lives in one building
+
+After the popes the palace kept changing masters. It was the Prefecture of Rome under Napoleon, the seat of the Roman Republic’s government in 1848–1849, and the home of Prince Umberto and Margherita of Savoy before it became the Ministry of Foreign Affairs in 1874 and later the Ministry of Colonies.{{c:consulta-uses}} The rooms were repainted for each of them, from the 18th-century frescoes through Nocchi’s redecoration of 1787 to the Savoy-era schemes.{{c:consulta-frescoes}}
+
+## The Constitutional Court
+
+Since 1955 the palace has been the seat of the Constitutional Court. Its first public hearing took place on 23 April 1956 in a room on the piano nobile.{{c:consulta-court}}

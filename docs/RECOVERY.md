@@ -70,3 +70,10 @@ Commons was allowed in the network settings. `content/photos.json` now holds 48 
 ## Direction from the owner (2026-12-21), overrides earlier rules
 
 This is a storytelling guide, not a research paper. Tell the story of each palazzo: why it was built, what happened there, its beauty and its people. Do NOT add opening hours, "draft", "field check", caveats, open questions or status chips. Visitors use Google Maps for practical details. Facts still link to sources (in accordions, never prominent). Photos must be good, so look at them before use; unlicensed photos are not used, but any free-to-use source (Unsplash, Pexels, Pixabay, Flickr CC, museum public-domain art) is fine. Barberini (`content/palazzi/barberini.md`) is the model entry; the other seven still need to be rewritten in that style.
+
+## Update 2026-12-21 (stories and photos)
+
+- All eight entries are now written as stories: why the palace was built, who owned it, what happened, what is inside. No hours, no draft wording, no caveats. Barberini was the model; Spada, Farnese, Colonna, Doria Pamphilj, Pamphilj (Navona), Consulta and Altemps follow it. Facts are still cited in the "Evidence behind the numbers" and "Sources" accordions.
+- Photos were chosen by looking at contact sheets in the built-in browser (Commons categories, Unsplash for Barberini). `content/photos.json` holds 65 entries; Commons licences were read from the API. Photos are hot-linked, never reused from Karnak.
+- Timeline: only construction-era events are listed so every dot sits inside 1450–1800 (`scripts/art.py`).
+- Still open: the other palazzi from `docs/RESEARCH_BACKLOG.md`, map coordinates (only Spada and Farnese checked), more photos of the art inside (Barberini gallery, Doria Pamphilj, Colonna).

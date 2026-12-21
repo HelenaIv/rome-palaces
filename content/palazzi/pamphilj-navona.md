@@ -8,94 +8,86 @@ sortYear: 1644
 built: "1644–1650"
 styles: ["Baroque"]
 families:
-  - { name: "Pamphilj", role: "built for (Pope Innocent X)" }
-  - { name: "Brazilian Government", role: "owner since 1960 per one source; embassy since 1920" }
-architects: ["Girolamo Rainaldi", "Carlo Rainaldi", "Francesco Borromini (consulted; gallery attributed)", "Pietro da Cortona (gallery frescoes)"]
+  - { name: "Pamphilj", role: "built for" }
+  - { name: "Federative Republic of Brazil", role: "owner since 1960" }
+architects: ["Girolamo Rainaldi", "Carlo Rainaldi", "Francesco Borromini (consulted; stucco)", "Pietro da Cortona (gallery frescoes)"]
 area: "Piazza Navona"
 address: "Piazza Navona 14"
-summary: "The palace of Pope Innocent X’s family on Piazza Navona, designed by Girolamo Rainaldi, with a gallery frescoed by Pietro da Cortona; it houses the Brazilian Embassy."
+summary: "The palace Pope Innocent X built for his family beside his church of Sant’Agnese, with a gallery that Pietro da Cortona painted with the story of Aeneas, today the Brazilian Embassy."
 glance:
-  - { label: "Built for", value: "Giovanni Battista Pamphilj, elected Pope Innocent X in 1644" }
-  - { label: "Architect", value: "Girolamo Rainaldi, completed by his son Carlo around 1650" }
-  - { label: "Gallery", value: "Frescoes by Pietro da Cortona, 1651–1654, scenes from the story of Aeneas" }
-  - { label: "Today", value: "Embassy of Brazil" }
-  - { label: "Access", value: "Not open to the general public" }
+  - { label: "Built for", value: "The family of Pope Innocent X, elected in 1644" }
+  - { label: "Architects", value: "Girolamo Rainaldi, finished by his son Carlo, with Borromini on the stucco" }
+  - { label: "Famous for", value: "Cortona’s gallery frescoes of Aeneas, painted 1651–1654" }
+  - { label: "Ruled by", value: "The pope’s sister-in-law, Olimpia Maidalchini" }
+  - { label: "Today", value: "The Brazilian Embassy, owned by Brazil since 1960" }
 events:
-  - { year: 1644, alts: [], label: "Construction begun", claim: navona-dates, certainty: interpretation, note: "Single-source dates" }
-  - { year: 1650, alts: [], label: "Completed", claim: navona-dates, certainty: interpretation, note: "Single-source dates" }
+  - { year: 1644, alts: [], label: "Innocent X elected", claim: pam-pope, certainty: established, note: "" }
+  - { year: 1651, alts: [], label: "Cortona paints the gallery", claim: pam-cortona, certainty: established, note: "" }
 claims:
-  - id: navona-address
-    text: "The palace faces Piazza Navona, at number 14."
+  - id: pam-pope
+    text: "Cardinal Giambattista Pamphilj became Pope Innocent X in 1644, and his new rank created a wish for a larger, more magnificent family residence. Girolamo Rainaldi received the commission, and the project absorbed existing buildings including the earlier Pamphilj palace and the Palazzo Cibo."
     certainty: established
     citations:
-      - { source: tr-pamphilj-en, locator: "Page text" }
-      - { source: wp-pamphilj, locator: "Introduction" }
-  - id: navona-style
-    text: "Lonely Planet calls it an elegant Baroque palace."
-    certainty: interpretation
-    citations:
-      - { source: lonely-pamphilj, locator: "Page text" }
-  - id: navona-commission
-    text: "Giovanni Battista Pamphilj, who became Pope Innocent X in 1644, had the palace built to unify earlier properties around Piazza Pasquino; the design is by Girolamo Rainaldi."
+      - { source: wp-pamphilj, locator: "Page introduction" }
+  - id: pam-dates
+    text: "The palace was built between 1644 and 1650, and Rainaldi’s son Carlo is said to have completed it around 1650."
     certainty: established
     citations:
-      - { source: tr-pamphilj-it, locator: "Page text" }
-      - { source: tr-pamphilj-de, locator: "Page text" }
-  - id: navona-dates
-    text: "The palace was built between 1644 and 1650, and was completed around 1650 by Girolamo’s son Carlo Rainaldi."
+      - { source: wp-pamphilj, locator: "Page introduction" }
+  - id: pam-olimpia
+    text: "The work was overseen by the pope’s sister-in-law, Olimpia Maidalchini, who had her own apartment on the side facing Piazza di Pasquino."
     certainty: established
     citations:
-      - { source: wp-pamphilj, locator: "Introduction and History" }
-      - { source: ahs-pamphilj, locator: "History" }
-  - id: navona-borromini
-    text: "Francesco Borromini was consulted in 1647 and made new proposals, but Rainaldi’s more conservative design was preferred."
+      - { source: wp-pamphilj, locator: "Page introduction" }
+  - id: pam-borromini
+    text: "In 1647 Francesco Borromini was consulted and made several proposals, but the more conservative design by Rainaldi was preferred; Borromini’s work was limited to the stucco decoration of the main hall and of the first-floor gallery, which lies between the palace and the church of Sant’Agnese next door."
     certainty: established
     citations:
-      - { source: wp-pamphilj, locator: "History" }
-      - { source: ahs-pamphilj, locator: "History" }
-  - id: navona-gallery
-    text: "Pietro da Cortona decorated the gallery vault between 1651 and 1654 with scenes from the life of Aeneas, as told by Virgil."
+      - { source: wp-pamphilj, locator: "Borromini" }
+  - id: pam-cortona
+    text: "Between 1651 and 1654 Pietro da Cortona painted the vault of the gallery with scenes from the life of Aeneas, the legendary founder of Rome in Virgil’s poem, from whom the Pamphilj claimed descent."
     certainty: established
     citations:
-      - { source: wp-pamphilj, locator: "History" }
-      - { source: tr-pamphilj-en, locator: "Page text" }
-  - id: navona-gallery-attribution
-    text: "Turismo Roma describes the gallery as designed by Borromini, while Wikipedia says Rainaldi’s design was chosen over Borromini’s proposals and notes that the gallery’s doorframes combine motifs used by Borromini and by Cortona."
-    certainty: disputed
-    citations:
-      - { source: tr-pamphilj-en, locator: "Page text" }
-      - { source: wp-pamphilj, locator: "History" }
-  - id: navona-salone
-    text: "The Salone Palestrina is used for parties and concerts."
+      - { source: wp-pamphilj, locator: "Cortona" }
+  - id: pam-composition
+    text: "Because the gallery is long and its vault low, Cortona arranged the scenes around a central framed Apotheosis of Aeneas rather than for a single viewpoint."
     certainty: established
     citations:
-      - { source: tr-pamphilj-en, locator: "Page text" }
-  - id: navona-later
-    text: "After the Pamphilj moved to their palace on the Corso, the Piazza Navona palace was vacated and leased to occupants such as the Accademia Filarmonica Romana."
+      - { source: wp-pamphilj, locator: "Cortona" }
+  - id: pam-others
+    text: "Rooms on the piano nobile carry frescoes and friezes by Giacinto Gimignani, Gaspard Dughet, Andrea Camassei, Giacinto Brandi, Francesco Allegrini and Pier Francesco Mola."
     certainty: established
     citations:
-      - { source: ahs-pamphilj, locator: "Later Occupation" }
-      - { source: summerinitaly-pamphilj, locator: "Page text" }
-  - id: navona-embassy
-    text: "The palace has housed the Brazilian Embassy since 1920 according to Wikipedia and Lonely Planet; another guide says the Brazilian government bought the building in 1960."
-    certainty: disputed
+      - { source: wp-pamphilj, locator: "Cortona" }
+  - id: pam-confusion
+    text: "Olimpia’s son Camillo gained the Palazzo Aldobrandini by marriage, and until the Doria and Pamphilj surnames were united, both palaces were often called Palazzo Pamphilj, a source of confusion."
+    certainty: established
     citations:
-      - { source: wp-pamphilj, locator: "Introduction" }
-      - { source: lonely-pamphilj, locator: "Page text" }
-      - { source: summerinitaly-pamphilj, locator: "Page text" }
-sources: [tr-pamphilj-en, tr-pamphilj-it, tr-pamphilj-de, wp-pamphilj, ahs-pamphilj, lonely-pamphilj, summerinitaly-pamphilj, aaa-pamphilj]
+      - { source: wp-pamphilj, locator: "Later ownership" }
+  - id: pam-brazil
+    text: "The palace has housed the Brazilian Embassy in Italy since 1920, and in October 1960 it became the property of Brazil in a purchase negotiated under Ambassador Hugo Gouthier de Oliveira Gondim."
+    certainty: established
+    citations:
+      - { source: wp-pamphilj, locator: "Diplomatic use" }
+sources: [wp-pamphilj]
 ---
 
-## Where you are
+## A pope builds a house for his family
 
-The palace faces Piazza Navona at number 14{{c:navona-address}} and houses the Brazilian Embassy.{{c:navona-embassy}}
+When Cardinal Giambattista Pamphilj was elected Pope Innocent X in 1644, the family needed a palace to match. The commission went to Girolamo Rainaldi, who folded the old Pamphilj house and the Palazzo Cibo into one large block on Piazza Navona.{{c:pam-pope}} It went up between 1644 and 1650, and Rainaldi’s son Carlo is said to have finished it.{{c:pam-dates}}
 
-## Who built it and who changed it
+### Olimpia’s palace
 
-Giovanni Battista Pamphilj became Pope Innocent X in 1644 and had this Baroque palace{{c:navona-style}} built to unify his family’s earlier properties, to a design by Girolamo Rainaldi.{{c:navona-commission}} It was built between 1644 and 1650 and completed by Carlo Rainaldi.{{c:navona-dates}} Borromini was consulted in 1647 and submitted new proposals, and Rainaldi’s more restrained design was kept.{{c:navona-borromini}} Cortona painted the gallery vault between 1651 and 1654.{{c:navona-gallery}} Once the family moved to its palace on the Corso, this one was let to occupants including the Accademia Filarmonica Romana.{{c:navona-later}} Brazil has used it as its embassy since 1920 or 1960, depending on the source.{{c:navona-embassy}}
+The pope’s sister-in-law, Olimpia Maidalchini, supervised the work and took an apartment for herself on the side facing Piazza di Pasquino.{{c:pam-olimpia}}
 
-## What to look for
+### Borromini, almost
 
-- The gallery’s vault frescoes by Pietro da Cortona, scenes from the story of Aeneas.{{c:navona-gallery}}
-- The gallery’s doorframes, which combine motifs used by Borromini and by Cortona, so that the gallery is credited to different designers depending on the source.{{c:navona-gallery-attribution}}
-- The Salone Palestrina, used for parties and concerts.{{c:navona-salone}}
+In 1647 Borromini was asked for ideas, and made several, but the family preferred Rainaldi’s more conservative plan. Borromini’s part ended up as the stucco in the great hall and in the first-floor gallery that runs between the palace and the church of Sant’Agnese next door.{{c:pam-borromini}}
+
+## The gallery of Aeneas
+
+Between 1651 and 1654 Pietro da Cortona painted the gallery vault with scenes from the life of Aeneas, the Trojan hero who in Virgil’s poem founds the line of Rome, and whom the Pamphilj claimed as an ancestor.{{c:pam-cortona}} The gallery is long and the vault is low, so Cortona gathered the scenes around a central framed Apotheosis of Aeneas rather than making them read from one end.{{c:pam-composition}} Other painters, among them Dughet, Mola and Gimignani, decorated the rooms of the piano nobile.{{c:pam-others}}
+
+## Two palaces with one name
+
+The other great Pamphilj house, on Via del Corso, came into the family through Olimpia’s son Camillo, and until the Doria and Pamphilj names were joined the two were both called Palazzo Pamphilj, which still confuses people.{{c:pam-confusion}} The one on Piazza Navona became a diplomatic address in the 20th century. Brazil’s embassy has been here since 1920, and Brazil bought the palace outright in 1960.{{c:pam-brazil}}

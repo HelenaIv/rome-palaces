@@ -273,7 +273,7 @@ def map_svg(entries, mp, root="", selected=None, mini=False):
 
 def timeline_svg(entries):
     rows = sorted(entries, key=lambda e: min([ev["year"] for ev in e["events"]] + [a for ev in e["events"] for a in ev["alts"]]))
-    y0, y1 = 1450, 1760
+    y0, y1 = 1450, 1800
     L, R = 250, 960
     top = 56
     rh = 62
