@@ -26,3 +26,8 @@ All photos come from Wikimedia Commons and are hot-linked (`Special:FilePath`), 
 - `thumb.wikimedia.org` was not reachable from the build sandbox, so photos were not viewed there; the live site loads them in the visitor's browser.
 - Julian Lupyan's CC0 photo of the Consulta carries an Italian cultural-heritage notice (`ita-mibac`) on Commons, so it is not used.
 - Not used because they show another palazzo: the "Doria Pamphilj" files in the Pamphilj (Navona) category.
+
+
+## Artwork images (kind: artwork)
+
+Photos of paintings and sculptures discussed in the stories. Same fields as other photos, plus `"kind": "artwork"`. They are placed in the text with `{{img:<id>}}`. Only files with a free licence and no reproduction restriction are used (skip any Commons file marked `ita-mibac`).

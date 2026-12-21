@@ -13,7 +13,7 @@ import markdown
 
 import art
 from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VISIT, era_order,
-                  load_anatomy, load_map, load_photos, load_sources, validate)
+                  load_anatomy, load_map, load_schemas, load_photos, load_sources, validate)
 
 DIST = ROOT / "dist"
 SITE = ROOT / "site"
@@ -106,6 +106,7 @@ def chip_group(key, label, items, open_=True):
 from urllib.parse import quote
 
 PHOTOS = {}
+ARTWORKS = {}
 
 
 def photo_src(ph, w=1100):
@@ -135,6 +136,15 @@ def arch_photo(ph, root="", w=1100, lazy=True, cap=True, zoom=False):
         return (f'<figure class="arch-photo zoomable" data-full="{photo_src(ph, 2000)}">'
                 f'<div class="arch" role="button" tabindex="0" aria-label="Open photo larger: {esc(ph["caption"])}">{img}</div>{c}</figure>')
     return f'<figure class="arch-photo"><div class="arch">{img}</div>{c}</figure>'
+
+
+def artwork_fig(aid):
+    ph = ARTWORKS[aid]
+    img = (f'<img src="{photo_src(ph, 900)}" alt="{esc(ph["caption"])}" loading="lazy" decoding="async" '
+           f'onerror="this.closest(\'figure\').classList.add(\'broken\')">')
+    return (f'<figure class="artwork zoomable" data-full="{photo_src(ph, 2000)}">'
+            f'<div class="frame" role="button" tabindex="0" aria-label="Open larger: {esc(ph["caption"])}">{img}</div>'
+            f'<figcaption><span>{esc(ph["caption"])}</span><small>{credit(ph)}</small></figcaption></figure>')
 
 
 def card_visual(e, n):
@@ -297,11 +307,24 @@ def render_entry(e, entries, mp, sources):
         n = order.index(cid) + 1
         return f'<sup class="cite"><a href="#claim-{cid}" title="Evidence {n}">{n}</a></sup>'
 
+    schema_html = ""
+    sp = load_schemas()["schemas"].get(e["id"])
+    if sp:
+        items = "".join(
+            f'<li{"" if k.get("n") else " class=plain"}>{("<b>" + str(k["n"]) + "</b>") if k.get("n") else "<b>·</b>"}'
+            f'<span>{esc(k["text"])} <a class="ev" href="#claim-{k["claim"]}">evidence</a></span></li>'
+            for k in sp["key"])
+        schema_html = (f'<section class="schema reveal"><h2>{esc(sp["title"])}</h2>'
+                       f'<div class="schema-grid"><figure class="figure">{art.schema_svg(sp, sp["title"])}'
+                       f'<figcaption class="muted">{esc(load_schemas()["note"])}</figcaption></figure>'
+                       f'<ol class="schema-key">{items}</ol></div></section>')
+
     body_md = MARKER.sub(repl, e["_body"])
     for c in e["claims"]:
         if c["id"] not in order:
             order.append(c["id"])
     body_html = markdown.markdown(body_md, extensions=["extra"])
+    body_html = re.sub(r"<p>\{\{img:([a-z0-9-]+)\}\}</p>", lambda m: artwork_fig(m.group(1)), body_html)
     toc = []
 
     def h2(m):
@@ -371,6 +394,7 @@ def render_entry(e, entries, mp, sources):
 <section class="glance reveal">{glance}</section>
 {photos_html}
 
+{schema_html}
 <section class="where reveal">
   <div class="where-map">
     <h2>Where it is</h2>
@@ -555,7 +579,10 @@ def main():
     sources, meta = load_sources()
     mp = load_map()
     for ph in load_photos()["photos"]:
-        PHOTOS.setdefault(ph["palazzo"], []).append(ph)
+        if ph.get("kind") == "artwork":
+            ARTWORKS[ph["id"]] = ph
+        else:
+            PHOTOS.setdefault(ph["palazzo"], []).append(ph)
     entries.sort(key=lambda e: e["title"].lower())
 
     if DIST.exists():

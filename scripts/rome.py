@@ -63,6 +63,11 @@ def load_anatomy():
     return json.loads((CONTENT / "anatomy.json").read_text(encoding="utf-8"))
 
 
+def load_schemas():
+    path = CONTENT / "schemas.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"note": "", "schemas": {}}
+
+
 def split_front_matter(text, name):
     if not text.startswith("---\n"):
         raise ValueError(f"{name}: missing front matter")
@@ -102,6 +107,7 @@ def validate():
         if s.get("url") and not s["url"].startswith("https://"):
             errors.append(f"sources.json: {sid} url is not https")
 
+    artwork_ids = {ph.get("id") for ph in load_photos()["photos"] if ph.get("kind") == "artwork"}
     for e in entries:
         name = e["_file"]
         for key in REQUIRED:
@@ -184,6 +190,9 @@ def validate():
             errors.append(f"{name}: body cites undefined claim '{cid}'")
         for cid in claim_ids - used:
             warnings.append(f"{name}: claim '{cid}' is not cited in the body (it still appears under Evidence)")
+        for iid in re.findall(r"\{\{img:([a-z0-9-]+)\}\}", body):
+            if iid not in artwork_ids:
+                errors.append(f"{name}: body uses unknown image '{iid}'")
         if body.count("\n## ") + (1 if body.lstrip().startswith("## ") else 0) < 3:
             errors.append(f"{name}: the story needs at least three '## ' sections")
 
@@ -207,6 +216,18 @@ def validate():
         if ph.get("id") in pids:
             errors.append(f"photos.json: duplicate id '{ph.get('id')}'")
         pids.add(ph.get("id"))
+    entry_claims = {e.get("id"): {c.get("id") for c in e.get("claims", [])} for e in entries}
+    for sid, sp in load_schemas()["schemas"].items():
+        if sid not in seen_ids:
+            errors.append(f"schemas.json: unknown entry '{sid}'")
+            continue
+        for k in sp.get("key", []):
+            if k.get("claim") not in entry_claims[sid]:
+                errors.append(f"schemas.json: {sid} key cites unknown claim '{k.get('claim')}'")
+        nums = {s["n"] for s in sp["shapes"] if s.get("n")}
+        for k in sp.get("key", []):
+            if k.get("n") and k["n"] not in nums:
+                errors.append(f"schemas.json: {sid} key item {k['n']} has no numbered shape")
     for step in load_anatomy()["steps"]:
         for cit in step["citations"]:
             if cit["source"] not in sources:

@@ -183,7 +183,7 @@
 
   /* lightbox: photos on entry pages open large, with the credit line */
   (function () {
-    var figs = $$('.arch-photo.zoomable');
+    var figs = $$('.zoomable');
     if (!figs.length) return;
     var items = [], seen = {};
     figs.forEach(function (f) {
@@ -226,7 +226,7 @@
       if (last && last.focus) last.focus();
     }
     figs.forEach(function (f) {
-      var a = f.querySelector('.arch');
+      var a = f.querySelector('.arch, .frame');
       a.addEventListener('click', function () { open(f._idx); });
       a.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(f._idx); } });
     });

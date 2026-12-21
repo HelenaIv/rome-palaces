@@ -77,3 +77,10 @@ This is a storytelling guide, not a research paper. Tell the story of each palaz
 - Photos were chosen by looking at contact sheets in the built-in browser (Commons categories, Unsplash for Barberini). `content/photos.json` holds 65 entries; Commons licences were read from the API. Photos are hot-linked, never reused from Karnak.
 - Timeline: only construction-era events are listed so every dot sits inside 1450–1800 (`scripts/art.py`).
 - Still open: the other palazzi from `docs/RESEARCH_BACKLOG.md`, map coordinates (only Spada and Farnese checked), more photos of the art inside (Barberini gallery, Doria Pamphilj, Colonna).
+
+## Update 2026-12-21 (artwork images, schemas, Galleria Corsini)
+
+- Masterpieces named in the stories now appear as images inside the text. In `content/photos.json` they have `"kind": "artwork"`; in an entry body a line on its own, `{{img:art-<name>}}`, renders the figure (`artwork_fig` in `scripts/build.py`). The validator rejects unknown image ids. Artwork figures open in the same lightbox as the photos.
+- 13 artwork images so far: Barberini (Fornarina, Narcissus, Henry VIII, Beatrice Cenci, Et in Arcadia ego, Cortona's ceiling), Doria Pamphilj (Velázquez, Magdalene, Flight into Egypt), Colonna (Beaneater), Farnese (Bacchus and Ariadne), Altemps (Ludovisi throne, Ares, Dying Gaul). Caravaggio's Judith is skipped on purpose: every Commons file carries the Italian ministry reproduction restriction.
+- Schemas: `content/schemas.json` holds one simplified, not-to-scale diagram per entry (shapes + a numbered key). `art.schema_svg` draws it and `build.py` shows it above "Where it is". Every key line cites a claim of that entry; the validator checks the claim ids. Positions are indicative, only the features in the key are sourced.
+- Galleria Corsini: the Barberini story now says the national gallery has a second seat in Palazzo Corsini (Via della Lungara 10, Trastevere); sources `wp-gnaa`, `wp-palazzo-corsini`, `cultura-gnaa-corsini`, `tr-corsini-it`. Palazzo Corsini does not have its own entry yet.

@@ -1,0 +1,709 @@
+{
+ "note": "Simplified diagrams, not to scale. Positions are indicative; only the features in the key are taken from the sources.",
+ "schemas": {
+  "barberini": {
+   "title": "Plan of the H",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 120,
+     "y": 70,
+     "w": 200,
+     "h": 330,
+     "k": "palace",
+     "label": "Side wing",
+     "sub": "apartments for the pope’s nephews",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 680,
+     "y": 70,
+     "w": 200,
+     "h": 330,
+     "k": "palace",
+     "label": "Side wing",
+     "sub": "apartments for the pope’s nephews",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 320,
+     "y": 160,
+     "w": 360,
+     "h": 150,
+     "k": "gallery",
+     "label": "Great hall",
+     "sub": "Cortona’s ceiling",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 360,
+     "y": 200,
+     "w": 64,
+     "h": 126,
+     "k": "stair",
+     "label": "",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    },
+    {
+     "t": "ellipse",
+     "cx": 640,
+     "cy": 235,
+     "rx": 30,
+     "ry": 58,
+     "k": "stair",
+     "label": "",
+     "n": 3
+    },
+    {
+     "t": "rect",
+     "x": 320,
+     "y": 310,
+     "w": 360,
+     "h": 90,
+     "k": "court",
+     "label": "Portico between the arms",
+     "sub": "",
+     "n": 4,
+     "dash": false
+    },
+    {
+     "t": "text",
+     "x": 500,
+     "y": 438,
+     "s": "↓ toward the Vatican and St Peter’s",
+     "a": "middle"
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "The great hall, with Pietro da Cortona’s ceiling, painted 1633–1639",
+     "claim": "barberini-fresco-dates"
+    },
+    {
+     "n": 2,
+     "text": "Bernini’s wide square staircase, on the left of the hall",
+     "claim": "barberini-stairs"
+    },
+    {
+     "n": 3,
+     "text": "Borromini’s smaller oval staircase, on the right",
+     "claim": "barberini-stairs"
+    },
+    {
+     "n": 4,
+     "text": "A portico between the two arms of the H, looking toward the Vatican",
+     "claim": "barberini-plan"
+    }
+   ]
+  },
+  "spada": {
+   "title": "Street, courtyard and garden",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 160,
+     "y": 70,
+     "w": 680,
+     "h": 150,
+     "k": "garden",
+     "label": "Secret garden",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "poly",
+     "pts": [
+      [
+       380,
+       205
+      ],
+      [
+       620,
+       205
+      ],
+      [
+       565,
+       100
+      ],
+      [
+       435,
+       100
+      ]
+     ],
+     "k": "colonnade",
+     "label": "",
+     "n": 3,
+     "lx": null,
+     "ly": null
+    },
+    {
+     "t": "dot",
+     "cx": 500,
+     "cy": 98,
+     "r": 5
+    },
+    {
+     "t": "rect",
+     "x": 160,
+     "y": 220,
+     "w": 680,
+     "h": 200,
+     "k": "palace",
+     "label": "Palace",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 380,
+     "y": 262,
+     "w": 240,
+     "h": 120,
+     "k": "court",
+     "label": "Courtyard",
+     "sub": "Olympian gods in stucco",
+     "n": 2,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 160,
+     "y": 410,
+     "w": 680,
+     "h": 14,
+     "k": "stucco",
+     "label": "",
+     "sub": "",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 80,
+     "y": 430,
+     "w": 840,
+     "h": 60,
+     "k": "street",
+     "label": "Street",
+     "sub": "",
+     "n": null,
+     "dash": false
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "The stucco façade, with figures of Roman heroes and emperors",
+     "claim": "spada-figures"
+    },
+    {
+     "n": 2,
+     "text": "The courtyard, with stucco gods and mythological scenes",
+     "claim": "spada-figures"
+    },
+    {
+     "n": 3,
+     "text": "Borromini’s perspective in the Secret Garden: diminishing columns and a rising floor make it look 37 m long though it is 8 m, and the statue at the far end is only 60 cm high",
+     "claim": "spada-illusion"
+    },
+    {
+     "text": "The Galleria Spada fills four rooms on the piano nobile, upstairs",
+     "claim": "spada-gallery"
+    }
+   ]
+  },
+  "farnese": {
+   "title": "Piazza, courtyard and Tiber front",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 180,
+     "y": 34,
+     "w": 640,
+     "h": 62,
+     "k": "garden",
+     "label": "Garden façade and portico toward the Tiber",
+     "sub": "",
+     "n": 3,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 180,
+     "y": 110,
+     "w": 640,
+     "h": 300,
+     "k": "palace",
+     "label": "",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 200,
+     "y": 124,
+     "w": 600,
+     "h": 46,
+     "k": "gallery",
+     "label": "Carracci gallery, piano nobile",
+     "sub": "",
+     "n": 4,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 360,
+     "y": 195,
+     "w": 280,
+     "h": 135,
+     "k": "court",
+     "label": "Courtyard",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 180,
+     "y": 400,
+     "w": 640,
+     "h": 12,
+     "k": "stucco",
+     "label": "",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 80,
+     "y": 425,
+     "w": 840,
+     "h": 75,
+     "k": "street",
+     "label": "Piazza Farnese",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "circle",
+     "cx": 330,
+     "cy": 470,
+     "r": 18,
+     "k": "fountain",
+     "n": 1
+    },
+    {
+     "t": "circle",
+     "cx": 670,
+     "cy": 470,
+     "r": 18,
+     "k": "fountain",
+     "n": 1
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "Two granite basins from the Baths of Caracalla, turned into fountains in the piazza",
+     "claim": "farnese-fountains"
+    },
+    {
+     "n": 2,
+     "text": "Sangallo’s façade, with Michelangelo’s deep cornice on the top storey",
+     "claim": "farnese-michelangelo"
+    },
+    {
+     "n": 3,
+     "text": "The porticoed garden façade toward the Tiber, completed in 1589",
+     "claim": "farnese-later-architects"
+    },
+    {
+     "n": 4,
+     "text": "The barrel-vaulted gallery that Annibale Carracci decorated, on the piano nobile (position indicative)",
+     "claim": "farnese-carracci"
+    }
+   ]
+  },
+  "colonna": {
+   "title": "Church, palace and garden",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 250,
+     "y": 36,
+     "w": 640,
+     "h": 40,
+     "k": "hill",
+     "label": "Quirinal Hill",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 20,
+     "y": 150,
+     "w": 210,
+     "h": 200,
+     "k": "church",
+     "label": "Santi Apostoli",
+     "sub": "",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 250,
+     "y": 100,
+     "w": 640,
+     "h": 330,
+     "k": "palace",
+     "label": "Palace complex",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 380,
+     "y": 190,
+     "w": 380,
+     "h": 150,
+     "k": "garden",
+     "label": "Central garden",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "The palace stands beside the church of Santi Apostoli, at the foot of the Quirinal",
+     "claim": "colonna-site"
+    },
+    {
+     "n": 2,
+     "text": "Filippo Colonna began unifying the complex around a central garden",
+     "claim": "colonna-unify"
+    },
+    {
+     "text": "The Great Gallery, founded in 1654 and inaugurated in 1700",
+     "claim": "colonna-dates"
+    },
+    {
+     "text": "A French cannonball of 1849 is still lodged in the stairs to the Great Hall",
+     "claim": "colonna-cannonball"
+    }
+   ]
+  },
+  "doria-pamphilj": {
+   "title": "Block on Via del Corso",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 260,
+     "y": 70,
+     "w": 640,
+     "h": 350,
+     "k": "palace",
+     "label": "Palace",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 400,
+     "y": 140,
+     "w": 360,
+     "h": 215,
+     "k": "gallery",
+     "label": "Four gilded galleries",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 440,
+     "y": 180,
+     "w": 280,
+     "h": 135,
+     "k": "court",
+     "label": "Courtyard",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 260,
+     "y": 410,
+     "w": 640,
+     "h": 14,
+     "k": "stucco",
+     "label": "",
+     "sub": "",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 80,
+     "y": 430,
+     "w": 840,
+     "h": 60,
+     "k": "street",
+     "label": "Via del Corso",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 20,
+     "y": 300,
+     "w": 220,
+     "h": 110,
+     "k": "church",
+     "label": "Via Lata church",
+     "sub": "",
+     "n": 3,
+     "dash": false
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "Valvassori’s long façade on Via del Corso",
+     "claim": "doria-architects"
+    },
+    {
+     "n": 2,
+     "text": "Four gilded galleries around a courtyard hold the collection",
+     "claim": "doria-galleries"
+    },
+    {
+     "n": 3,
+     "text": "The façade runs next to the church of Santa Maria in Via Lata",
+     "claim": "doria-architects"
+    }
+   ]
+  },
+  "pamphilj-navona": {
+   "title": "Palace, gallery and church",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 120,
+     "y": 110,
+     "w": 480,
+     "h": 300,
+     "k": "palace",
+     "label": "Palace",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 120,
+     "y": 110,
+     "w": 110,
+     "h": 300,
+     "k": "palace2",
+     "label": "Olimpia’s apartment",
+     "sub": "",
+     "n": 3,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 600,
+     "y": 215,
+     "w": 30,
+     "h": 110,
+     "k": "gallery",
+     "label": "",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 630,
+     "y": 130,
+     "w": 300,
+     "h": 270,
+     "k": "church",
+     "label": "Sant’Agnese in Agone",
+     "sub": "",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 80,
+     "y": 425,
+     "w": 840,
+     "h": 70,
+     "k": "street",
+     "label": "Piazza Navona",
+     "sub": "",
+     "n": null,
+     "dash": false
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "The church of Sant’Agnese in Agone stands next to the palace",
+     "claim": "pam-borromini"
+    },
+    {
+     "n": 2,
+     "text": "The first-floor gallery between palace and church: Borromini made its stucco decoration and Cortona painted the vault with the life of Aeneas, 1651–1654",
+     "claim": "pam-cortona"
+    },
+    {
+     "n": 3,
+     "text": "Olimpia Maidalchini’s apartment, on the side facing Piazza di Pasquino (position indicative)",
+     "claim": "pam-olimpia"
+    }
+   ]
+  },
+  "consulta": {
+   "title": "The palace and its piazza",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 120,
+     "y": 40,
+     "w": 760,
+     "h": 80,
+     "k": "hill",
+     "label": "Quirinal Hill",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 220,
+     "y": 130,
+     "w": 560,
+     "h": 260,
+     "k": "palace",
+     "label": "Palazzo della Consulta",
+     "sub": "",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 220,
+     "y": 382,
+     "w": 560,
+     "h": 14,
+     "k": "stucco",
+     "label": "",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "Fuga’s palace, built 1732–1737 for the papal tribunal, on unstable ground held by large underground pillars and thick walls tied with chains",
+     "claim": "consulta-site"
+    },
+    {
+     "n": 2,
+     "text": "A large Corsini coat of arms stands on the roofline",
+     "claim": "consulta-facade"
+    },
+    {
+     "text": "Two storeys over a low mezzanine; pilasters on the central three bays and corners only",
+     "claim": "consulta-facade"
+    }
+   ]
+  },
+  "altemps": {
+   "title": "Courtyard palace",
+   "shapes": [
+    {
+     "t": "rect",
+     "x": 150,
+     "y": 90,
+     "w": 700,
+     "h": 330,
+     "k": "palace",
+     "label": "Palace",
+     "sub": "",
+     "n": null,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 340,
+     "y": 170,
+     "w": 320,
+     "h": 170,
+     "k": "court",
+     "label": "Courtyard on three floors",
+     "sub": "",
+     "n": 1,
+     "dash": false
+    },
+    {
+     "t": "rect",
+     "x": 760,
+     "y": 92,
+     "w": 70,
+     "h": 66,
+     "k": "tower",
+     "label": "",
+     "sub": "",
+     "n": 2,
+     "dash": false
+    }
+   ],
+   "key": [
+    {
+     "n": 1,
+     "text": "The courtyard rises over three floors, with four Roman statues in its north arches",
+     "claim": "altemps-courtyard"
+    },
+    {
+     "n": 2,
+     "text": "The altana, a rooftop belvedere tower by Martino and Onorio Longhi (position indicative)",
+     "claim": "altemps-longhi"
+    },
+    {
+     "text": "The frescoed loggia and, nearby, the Room of Painted Perspectives",
+     "claim": "altemps-loggia"
+    },
+    {
+     "text": "The church of Sant’Aniceto, built in the 17th century for a pope’s relics",
+     "claim": "altemps-aniceto"
+    }
+   ]
+  }
+ }
+}

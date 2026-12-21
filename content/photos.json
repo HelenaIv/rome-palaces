@@ -662,6 +662,160 @@
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "checked": "Licence read from the Commons API and the photo looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-barberini-fornarina",
+   "palazzo": "barberini",
+   "kind": "artwork",
+   "file": "Raffaello Sanzio - La Fornarina (ca. 1519-1520).jpg",
+   "caption": "Raphael, La Fornarina, about 1520",
+   "author": "Raphael",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-barberini-narcissus",
+   "palazzo": "barberini",
+   "kind": "artwork",
+   "file": "Narcissus-Caravaggio (1594-96).jpg",
+   "caption": "Caravaggio, Narcissus",
+   "author": "Caravaggio",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-barberini-henry",
+   "palazzo": "barberini",
+   "kind": "artwork",
+   "file": "Hans Holbein the Younger (attributed), Portrait of Henry VIII, c. 1537. Oil on panel. Palazzo Barberini, Galleria Nazionale d’Arte Antica, Rome.jpg",
+   "caption": "Hans Holbein the Younger (attributed), Portrait of Henry VIII",
+   "author": "Hans Holbein the Younger (attributed)",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-barberini-cenci",
+   "palazzo": "barberini",
+   "kind": "artwork",
+   "file": "01 Portret Beatrice Cenci.jpg",
+   "caption": "The portrait of Beatrice Cenci, long attributed to Guido Reni",
+   "author": "Attributed to Ginevra Cantofoli, formerly to Guido Reni",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-barberini-arcadia",
+   "palazzo": "barberini",
+   "kind": "artwork",
+   "file": "Et-in-Arcadia-ego.jpg",
+   "caption": "Guercino, Et in Arcadia ego",
+   "author": "Guercino",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-barberini-providence",
+   "palazzo": "barberini",
+   "kind": "artwork",
+   "file": "Allegory of Divine Providence and Barberini Power (Cortona) in Palazzo Barberini (Roma).jpg",
+   "caption": "Pietro da Cortona, The Triumph of Divine Providence, ceiling of the great hall",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-doria-velazquez",
+   "palazzo": "doria-pamphilj",
+   "kind": "artwork",
+   "file": "Portrait of Pope Innocent X (by Diego Velázquez) - Doria Pamphilj Gallery, Rome.jpg",
+   "caption": "Velázquez, Portrait of Innocent X, about 1650",
+   "author": "Diego Velázquez",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-doria-magdalene",
+   "palazzo": "doria-pamphilj",
+   "kind": "artwork",
+   "file": "Penitent Magdalene-Caravaggio (1594-6).jpg",
+   "caption": "Caravaggio, Penitent Magdalene",
+   "author": "Caravaggio",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-doria-flight",
+   "palazzo": "doria-pamphilj",
+   "kind": "artwork",
+   "file": "Rest on the Flight into Egypt-Caravaggio (c.1597).jpg",
+   "caption": "Caravaggio, Rest on the Flight into Egypt",
+   "author": "Caravaggio",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-colonna-beaneater",
+   "palazzo": "colonna",
+   "kind": "artwork",
+   "file": "Annibale Carracci - The Beaneater - WGA04408.jpg",
+   "caption": "Annibale Carracci, The Beaneater",
+   "author": "Annibale Carracci",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-farnese-bacchus",
+   "palazzo": "farnese",
+   "kind": "artwork",
+   "file": "Annibale Carracci - Triumph of Bacchus and Ariadne - WGA04457.jpg",
+   "caption": "Annibale Carracci, The Triumph of Bacchus and Ariadne, from the Farnese Gallery ceiling",
+   "author": "Annibale Carracci",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-altemps-throne",
+   "palazzo": "altemps",
+   "kind": "artwork",
+   "file": "Ludovisi throne Altemps Inv8570.jpg",
+   "caption": "The Ludovisi Throne",
+   "author": "Photographer unknown",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-altemps-ares",
+   "palazzo": "altemps",
+   "kind": "artwork",
+   "file": "Ares Ludovisi Altemps Inv8602 n2.jpg",
+   "caption": "The Ludovisi Ares",
+   "author": "Photographer unknown",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
+  },
+  {
+   "id": "art-altemps-gaul",
+   "palazzo": "altemps",
+   "kind": "artwork",
+   "file": "Roma, Galata suicida 2.jpg",
+   "caption": "The Suicide of a Gaul, from the Ludovisi collection",
+   "author": "Gaux",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "checked": "Painting or sculpture reproduction; licence read from the Commons API and the image looked at in the browser, 2026-12-21"
   }
  ]
 }

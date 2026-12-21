@@ -121,6 +121,8 @@ In the piazza outside, two big granite basins from the Baths of Caracalla were t
 
 In 1597 Cardinal Odoardo Farnese hired the Bolognese painter Annibale Carracci and his workshop to decorate a long barrel-vaulted gallery on the piano nobile, and the work took until 1608.{{c:farnese-carracci}} The vault holds thirteen scenes of the loves of the gods around a great procession of Bacchus and Ariadne, built on Raphael’s Loggia of Psyche and Michelangelo’s Sistine ceiling.{{c:farnese-loves}}
 
+{{img:art-farnese-bacchus}}
+
 ### What it means
 
 A 17th-century biographer, Bellori, read it as human love governed by heavenly love. Thomas Hoving thought it was playful, and a tribute to the antique sculpture the Farnese kept in these rooms.{{c:farnese-reading}} A footnote tells a sad story about the end of the job: Odoardo is said to have paid Annibale 500 gold scudi on a saucer, and the painter, hurt by how little it was, never recovered.{{c:farnese-saucer}} The gallery went on to shape painting in Rome for a century, feeding both Roman High Baroque and Classicism.{{c:farnese-influence}}

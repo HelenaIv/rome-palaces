@@ -161,7 +161,19 @@ claims:
     certainty: established
     citations:
       - { source: wp-barberini, locator: "Collection" }
-sources: [ias-barberini, wp-barberini, timeout-barberini, tr-barberini-en, bc-barberini, burlington-urban, tr-barberini-it, tr-barberini-it-node, uw-divine-nepotism, wp-providence, tr-gnaa-fr, mic-barberini, tr-gnaa-it, tr-gnaa-en, lp-barberini, tr-barberini-de]
+  - id: barberini-corsini
+    text: "The Galleria Nazionale d’Arte Antica is a single museum with two seats, Palazzo Barberini and the Galleria Corsini in Palazzo Corsini on Via della Lungara, which together hold more than 5,000 works dating from the 13th to the 18th century."
+    certainty: established
+    citations:
+      - { source: cultura-gnaa-corsini, locator: "Description" }
+      - { source: wp-gnaa, locator: "Introduction" }
+  - id: barberini-corsini-origin
+    text: "The state collection began in 1883, when the Corsini collection, then in Palazzo Corsini, passed to the state; the Barberini palace was added when the state bought it in 1949."
+    certainty: established
+    citations:
+      - { source: cultura-gnaa-corsini, locator: "Description" }
+      - { source: wp-palazzo-corsini, locator: "State purchase" }
+sources: [cultura-gnaa-corsini, wp-gnaa, wp-palazzo-corsini, ias-barberini, wp-barberini, timeout-barberini, tr-barberini-en, bc-barberini, burlington-urban, tr-barberini-it, tr-barberini-it-node, uw-divine-nepotism, wp-providence, tr-gnaa-fr, mic-barberini, tr-gnaa-it, tr-gnaa-en, lp-barberini, tr-barberini-de]
 ---
 
 ## A pope moves his family up the hill
@@ -182,6 +194,8 @@ The Barberini had already hired Cortona to decorate the palace, and in 1632 he w
 
 Painted cornices frame an open sky, and the whole vault plays with forced perspective.{{c:barberini-fresco-illusion}} At one end Divine Providence shines like a sun. Putti and flying maidens hold up the papal keys and tiara over a swarm of golden bees, the bees from the Barberini arms, while a woman with twelve stars offers them the Crown of Immortality.{{c:barberini-fresco-content}} Time with his scythe seems to swallow a child’s arm, and labourers at a forge break out of the painted frame into the room.{{c:barberini-fresco-time}} Some scholars see in it an argument that the Barberini election, rumoured to have been rigged, was the work of Providence.{{c:barberini-fresco-meaning}}
 
+{{img:art-barberini-providence}}
+
 ## From papal palace to national gallery
 
 The family’s fortunes turned after Urban’s death. During the Wars of Castro Pope Innocent X confiscated the palace, and it went back to the Barberini only in 1653.{{c:barberini-castro}} The collection did not survive intact: in the 18th century, partly through quarrels among the heirs, it began to be sold off, and very little of the original remains.{{c:barberini-dispersal}} Family members still lived in an 18th-century style apartment here until 1955.{{c:barberini-home}}
@@ -190,9 +204,30 @@ In 1949 the Italian state bought the palace from the heirs, and in 1953 it opene
 
 ## Inside the gallery
 
-The collection runs from the 13th to the 18th century.{{c:barberini-collection}} A few rooms are worth knowing before you walk in:
+The collection runs from the 13th to the 18th century.{{c:barberini-collection}} It is one half of the Galleria Nazionale d’Arte Antica, which has a second seat across the Tiber in Trastevere, the Galleria Corsini in Palazzo Corsini on Via della Lungara. Together the two hold more than 5,000 works.{{c:barberini-corsini}} The national collection itself started in 1883, when the Corsini collection passed to the state, and the Barberini palace joined it after the state bought it in 1949.{{c:barberini-corsini-origin}}
 
-- **Raphael, La Fornarina.** The best-known painting in the building, painted around 1520 and said to show a baker’s daughter, though one guide thinks that is probably wrong and another calls the sitter his mistress.{{c:barberini-fornarina}}
-- **Caravaggio.** Judith cutting off Holofernes’ head, Narcissus staring at his reflection, and St Francis in meditation.{{c:barberini-caravaggio}}
-- **Holbein, Henry VIII.** A portrait of the English king from about 1540, next to Guido Reni’s Beatrice Cenci, Guercino’s Et in Arcadia ego and a portrait of Urban VIII by Bernini.{{c:barberini-others}}
-- **Sculpture and old frescoes.** Antonio Corradini’s Vestal Virgin Tuccia, and detached frescoes by Polidoro da Caravaggio and Maturino da Firenze.{{c:barberini-sculpture}}
+### Raphael, La Fornarina
+
+The best-known painting in the building, painted around 1520 and said to show a baker’s daughter, though one guide thinks that is probably wrong and another calls the sitter his mistress.{{c:barberini-fornarina}}
+
+{{img:art-barberini-fornarina}}
+
+### Caravaggio
+
+Judith cutting off Holofernes’ head, Narcissus staring at his reflection, and St Francis in meditation.{{c:barberini-caravaggio}}
+
+{{img:art-barberini-narcissus}}
+
+### Holbein’s Henry VIII and the portraits around it
+
+A portrait of the English king from about 1540, next to Guido Reni’s Beatrice Cenci, Guercino’s Et in Arcadia ego and a portrait of Urban VIII by Bernini.{{c:barberini-others}}
+
+{{img:art-barberini-henry}}
+
+{{img:art-barberini-cenci}}
+
+{{img:art-barberini-arcadia}}
+
+### Sculpture and old frescoes
+
+Antonio Corradini’s Vestal Virgin Tuccia, and detached frescoes by Polidoro da Caravaggio and Maturino da Firenze.{{c:barberini-sculpture}}

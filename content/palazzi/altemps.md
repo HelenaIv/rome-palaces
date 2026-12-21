@@ -135,4 +135,12 @@ The palace also has a theatre, in use since the 16th century and dedicated to Go
 
 ## The sculpture museum
 
-The Italian state bought the palace in 1982 and after fifteen years of restoration opened it in 1997 as part of the Museo Nazionale Romano.{{c:altemps-museum}} Its rooms now hold sculptures from the Boncompagni-Ludovisi and Mattei collections, among them the Ludovisi Ares, the Ludovisi Throne and the Suicide of a Gaul, with an Egyptian collection alongside.{{c:altemps-sculpture}}
+The Italian state bought the palace in 1982 and after fifteen years of restoration opened it in 1997 as part of the Museo Nazionale Romano.{{c:altemps-museum}}
+
+{{img:art-altemps-throne}}
+
+{{img:art-altemps-ares}}
+
+{{img:art-altemps-gaul}}
+
+Its rooms now hold sculptures from the Boncompagni-Ludovisi and Mattei collections, among them the Ludovisi Ares, the Ludovisi Throne and the Suicide of a Gaul, with an Egyptian collection alongside.{{c:altemps-sculpture}}

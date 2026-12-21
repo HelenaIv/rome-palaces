@@ -126,4 +126,8 @@ On the stairs down to the Great Hall a cannonball is still lodged in the marble.
 
 ## The collection
 
-The pictures were gathered after 1650 by the same cardinal and nephew, into one of Rome’s largest private collections, with Bronzino, Tintoretto, Guercino, Guido Reni and Annibale Carracci’s peasant, The Beaneater, among the best known.{{c:colonna-collection}} In 1953 the gallery became a film set, for the last scene of Roman Holiday.{{c:colonna-film}} The Colonna themselves have not left: descendants of Filippo II still live in the palace.{{c:colonna-today}}
+The pictures were gathered after 1650 by the same cardinal and nephew, into one of Rome’s largest private collections, with Bronzino, Tintoretto, Guercino, Guido Reni and Annibale Carracci’s peasant, The Beaneater, among the best known.{{c:colonna-collection}}
+
+{{img:art-colonna-beaneater}}
+
+In 1953 the gallery became a film set, for the last scene of Roman Holiday.{{c:colonna-film}} The Colonna themselves have not left: descendants of Filippo II still live in the palace.{{c:colonna-today}}

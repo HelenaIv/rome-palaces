@@ -812,6 +812,42 @@
    "kind": "tourism-authority",
    "accessed": "2026-12-21",
    "consulted": "page summary"
+  },
+  {
+   "id": "wp-gnaa",
+   "title": "Galleria Nazionale d’Arte Antica",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galleria_Nazionale_d%27Arte_Antica",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-palazzo-corsini",
+   "title": "Palazzo Corsini (Rome)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Corsini,_Rome",
+   "kind": "reference",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "cultura-gnaa-corsini",
+   "title": "Gallerie nazionali di Arte Antica – Galleria Corsini",
+   "publisher": "Ministero della Cultura",
+   "url": "https://cultura.gov.it/luogo/gallerie-nazionali-di-arte-antica-galleria-corsini",
+   "kind": "museum",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
+  },
+  {
+   "id": "tr-corsini-it",
+   "title": "Galleria Nazionale d’Arte Antica in Palazzo Corsini",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/it/luoghi/galleria-nazionale-darte-antica-palazzo-corsini",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-21",
+   "consulted": "page summary"
   }
  ]
 }

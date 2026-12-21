@@ -447,3 +447,82 @@ def ladder_svg():
                  f'<circle cx="30" cy="{y+29}" r="9" style="fill:{CERT[key]}"/>'
                  f'<text class="rung-t" x="56" y="{y+25}">{name}</text><text class="rung-s" x="56" y="{y+45}">{text}</text></g>')
     return f'<svg class="ladder" viewBox="0 0 580 340" role="img" aria-label="The four certainty labels used for claims">{"".join(p)}</svg>'
+
+
+# ---------------------------------------------------------------- palace schemas
+
+SCHEMA_FILL = {
+    "palace": ("#e2d4ba", "#9a7b55"), "palace2": ("#d9c6a3", "#9a7b55"), "gallery": ("#f3dcc3", "#c0562c"),
+    "court": ("#fbf6ea", "#9a7b55"), "garden": ("#cfd9b8", "#6f8a4f"), "stair": ("#f0c9b4", "#c0562c"),
+    "church": ("#dfd0dc", "#7a2f4a"), "street": ("#efe7d6", "#c9b891"), "stucco": ("#c0562c", "#c0562c"),
+    "colonnade": ("#f3dcc3", "#c0562c"), "tower": ("#cdb48c", "#6d5230"), "hill": ("#d8cfae", "#b8a878"),
+    "fountain": ("#cbdde0", "#4d7a86"),
+}
+
+
+def _badge(x, y, n):
+    return (f'<g class="sch-badge"><circle cx="{x}" cy="{y}" r="17"/>'
+            f'<text x="{x}" y="{y+6}" text-anchor="middle">{n}</text></g>')
+
+
+def schema_svg(spec, title):
+    """A simplified, not-to-scale diagram built from a spec in content/schemas.json."""
+    out = []
+    badges = []
+    for s in spec["shapes"]:
+        t = s["t"]
+        if t == "text":
+            out.append(f'<text class="sch-note" x="{s["x"]}" y="{s["y"]}" text-anchor="{s.get("a","middle")}">{esc(s["s"])}</text>')
+            continue
+        k = s.get("k", "palace")
+        fill, stroke = SCHEMA_FILL.get(k, SCHEMA_FILL["palace"])
+        label, sub, n = s.get("label", ""), s.get("sub", ""), s.get("n")
+        container = False
+        if t == "rect":
+            x, y, w, h = s["x"], s["y"], s["w"], s["h"]
+            out.append(f'<rect class="sch-shape sch-{k}" x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{stroke}"/>')
+            cx, cy = x + w / 2, y + h / 2
+            bx, by = x + 18, y + 18
+            tall = h > w * 1.6
+            container = (k in ("palace", "garden", "hill", "church") and h >= 100 and not tall and label)
+        elif t == "ellipse":
+            cx, cy = s["cx"], s["cy"]
+            out.append(f'<ellipse class="sch-shape sch-{k}" cx="{cx}" cy="{cy}" rx="{s["rx"]}" ry="{s["ry"]}" fill="{fill}" stroke="{stroke}"/>')
+            bx, by = cx, cy - s["ry"] - 4
+            tall = False
+            container = False
+        elif t == "circle":
+            cx, cy = s["cx"], s["cy"]
+            out.append(f'<circle class="sch-shape sch-{k}" cx="{cx}" cy="{cy}" r="{s["r"]}" fill="{fill}" stroke="{stroke}"/>')
+            bx, by = cx, cy
+            tall = False
+        elif t == "poly":
+            pts = s["pts"]
+            out.append(f'<polygon class="sch-shape sch-{k}" points="{" ".join(f"{a},{b}" for a, b in pts)}" fill="{fill}" stroke="{stroke}"/>')
+            cx = s.get("lx") or sum(a for a, _ in pts) / len(pts)
+            cy = s.get("ly") or sum(b for _, b in pts) / len(pts)
+            bx, by = cx, cy
+            tall = False
+        elif t == "dot":
+            out.append(f'<circle cx="{s["cx"]}" cy="{s["cy"]}" r="{s["r"]}" fill="{INK}"/>')
+            continue
+        else:
+            continue
+        if label and t == "rect" and container:
+            out.append(f'<text class="sch-label" x="{x+22}" y="{y+40}" text-anchor="start">{esc(label)}</text>')
+            if sub:
+                out.append(f'<text class="sch-sub" x="{x+22}" y="{y+64}" text-anchor="start">{esc(sub)}</text>')
+            bx, by = x + w - 22, y
+        elif label and t != "circle":
+            if tall:
+                out.append(f'<text class="sch-label" transform="rotate(-90 {cx} {cy})" x="{cx}" y="{cy}" text-anchor="middle">{esc(label)}</text>')
+            else:
+                dy = -6 if sub else 6
+                out.append(f'<text class="sch-label" x="{cx}" y="{cy+dy}" text-anchor="middle">{esc(label)}</text>')
+                if sub:
+                    out.append(f'<text class="sch-sub" x="{cx}" y="{cy+16}" text-anchor="middle">{esc(sub)}</text>')
+        if n:
+            badges.append(_badge(bx if t != "rect" else bx, by, n))
+    return (f'<svg class="schema-svg" viewBox="0 0 1000 520" role="img" aria-label="{esc(title)}: simplified diagram, not to scale">'
+            f'<rect width="1000" height="520" fill="#fbf6ea"/>{"".join(out)}{"".join(badges)}'
+            f'</svg>')

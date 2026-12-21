@@ -100,9 +100,17 @@ The pictures were put together from the 16th century onward by the Doria, Pamphi
 
 Velázquez’s Portrait of Innocent X, painted around 1650, is the masterpiece of the collection. Since 1927 it has hung in a small room with Bernini’s bust of the same pope.{{c:doria-velazquez}}
 
+{{img:art-doria-velazquez}}
+
 ### Caravaggio and the rest
 
-Two early Caravaggios, the Penitent Magdalene and the Rest on the Flight into Egypt, hang in the Saletta del Seicento, with his Saint John the Baptist in the fourth gallery.{{c:doria-caravaggio}} Elsewhere are Raphael’s double portrait, Titian’s Salome, Claude’s landscapes, Poussin’s Birth of Adonis, Lotto’s Saint Jerome and Filippo Lippi’s Annunciation.{{c:doria-others}}
+Two early Caravaggios, the Penitent Magdalene and the Rest on the Flight into Egypt, hang in the Saletta del Seicento, with his Saint John the Baptist in the fourth gallery.{{c:doria-caravaggio}}
+
+{{img:art-doria-magdalene}}
+
+{{img:art-doria-flight}}
+
+Elsewhere are Raphael’s double portrait, Titian’s Salome, Claude’s landscapes, Poussin’s Birth of Adonis, Lotto’s Saint Jerome and Filippo Lippi’s Annunciation.{{c:doria-others}}
 
 ## A palace that is still a home
 
