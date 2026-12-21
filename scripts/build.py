@@ -17,17 +17,25 @@ from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VISIT, era_order,
 
 DIST = ROOT / "dist"
 SITE = ROOT / "site"
-TITLE = "Rome palazzi"
+TITLE = "Palazzi of Rome"
 
 NAV = [
-    ("index.html#explore", "Explore places", "explore"),
-    ("index.html#browse", "Browse", "browse"),
+    ("index.html#browse", "Palazzi", "browse"),
+    ("index.html#explore", "Map", "explore"),
     ("index.html#timeline", "Timeline", "timeline"),
     ("anatomy.html", "Anatomy", "anatomy"),
     ("families.html", "Who built what", "families"),
     ("sources.html", "Sources", "sources"),
     ("method.html", "Method", "method"),
 ]
+
+ICONS = {
+    "home": '<path d="M4 11l8-6 8 6v8H4z"/><path d="M10 19v-5h4v5"/>',
+    "palazzi": '<rect x="4" y="5" width="16" height="14" rx="1"/><path d="M9 19v-6h6v6M4 9h16"/>',
+    "map": '<path d="M9 5l-5 2v12l5-2 6 2 5-2V5l-5 2z"/><path d="M9 5v12M15 7v12"/>',
+    "timeline": '<path d="M4 7h10M4 12h16M4 17h7"/><circle cx="17" cy="7" r="2"/><circle cx="14" cy="17" r="2"/>',
+    "more": '<circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/>',
+}
 
 
 def esc(s):
@@ -47,31 +55,41 @@ def page(title, body, root="", current="", description=""):
         '<a href="%s%s"%s>%s</a>' % (root, href, ' aria-current="page"' if key == current else "", label)
         for href, label, key in NAV
     )
-    desc = esc(description or "An illustrated guide to the palazzi of Rome: which ones you can enter, which stay closed, and what each is built from.")
+    desc = esc(description or "Rome’s great palaces, one by one: who built them, why they look the way they do, and what happened inside.")
+
+    def tab(href, label, icon, key=""):
+        cur = ' aria-current="page"' if key and key == current else ""
+        return (f'<a href="{root}{href}"{cur}><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg><span>{label}</span></a>')
+
+    tabbar = (tab("index.html", "Home", "home", "home") + tab("index.html#browse", "Palazzi", "palazzi")
+              + tab("index.html#explore", "Map", "map") + tab("index.html#timeline", "Timeline", "timeline")
+              + '<button type="button" id="more-btn" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true">'
+              + ICONS["more"] + '</svg><span>More</span></button>')
     return f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#231a15"><meta name="description" content="{desc}">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e6ae3a"><meta name="description" content="{desc}">
 <title>{esc(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/style.css?v={ASSET_V}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <a href="{root}index.html" class="brand" aria-label="Rome palazzi field guide, home">{art.logo()}<span>ROME<small>PALAZZI FIELD GUIDE</small></span></a>
-  <nav id="main-nav" aria-label="Main navigation">{links}</nav>
-  <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mt-open" d="M3 6h18M3 12h18M3 18h18"/><path class="mt-close" d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <a href="{root}index.html" class="brand" aria-label="Palazzi of Rome, home">{art.logo()}<span class="brand-name">Palazzi<small>of Rome</small></span></a>
+  <nav id="main-nav" class="main-nav" aria-label="Main navigation"><button type="button" class="nav-close" aria-label="Close menu">&times;</button>{links}</nav>
 </header>
 <main id="main" tabindex="-1">
 {body}
 </main>
-<footer>
-  <div class="footer-brand">ROME <span>Look at the door before you knock.</span></div>
-  <div><a href="{root}method.html">About &amp; method</a><a href="{root}sources.html">Sources</a><span>English</span></div>
-  <p>Drawings are original.</p>
+<footer class="site-footer">
+  <div class="plaque small"><span>Palazzi of Rome</span></div>
+  <p>Stories, plans and photographs of the great houses of Rome.</p>
+  <div class="foot-links"><a href="{root}method.html">How it works</a><a href="{root}sources.html">Sources</a><a href="{root}families.html">Who built what</a></div>
 </footer>
+<nav class="tabbar" aria-label="Quick navigation">{tabbar}</nav>
+<div class="scrim" hidden></div>
 <script src="{root}assets/app.js?v={ASSET_V}" defer></script>
 </body></html>
 """
@@ -133,9 +151,9 @@ def arch_photo(ph, root="", w=1100, lazy=True, cap=True, zoom=False):
            f'{"loading=\"lazy\" " if lazy else ""}decoding="async" onerror="this.closest(\'figure\').classList.add(\'broken\')">')
     c = (f'<figcaption><span>{esc(ph["caption"])}</span><small>{credit(ph)}</small></figcaption>' if cap else "")
     if zoom:
-        return (f'<figure class="arch-photo zoomable" data-full="{photo_src(ph, 2000)}">'
-                f'<div class="arch" role="button" tabindex="0" aria-label="Open photo larger: {esc(ph["caption"])}">{img}</div>{c}</figure>')
-    return f'<figure class="arch-photo"><div class="arch">{img}</div>{c}</figure>'
+        return (f'<figure class="pic-photo zoomable" data-full="{photo_src(ph, 2000)}">'
+                f'<div class="pic" role="button" tabindex="0" aria-label="Open photo larger: {esc(ph["caption"])}">{img}</div>{c}</figure>')
+    return f'<figure class="pic-photo"><div class="pic">{img}</div>{c}</figure>'
 
 
 def artwork_fig(aid):
@@ -147,28 +165,36 @@ def artwork_fig(aid):
             f'<figcaption><span>{esc(ph["caption"])}</span><small>{credit(ph)}</small></figcaption></figure>')
 
 
+def place(e):
+    return e["area"].split(",")[0]
+
+
+def tags(e):
+    cls = "open" if e["access"] == "open" else "closed"
+    return f'<span class="tag {cls}">{esc(ACCESS[e["access"]])}</span><span class="tag">{esc(e["visit"])}</span>'
+
+
 def card_visual(e, n):
     phs = PHOTOS.get(e["id"])
-    if phs:
-        return (f'<span class="arch"><img src="{photo_src(phs[0], 700)}" alt="" loading="lazy" decoding="async" '
-                f'onerror="this.parentNode.remove()"></span>' + art.motif(e["styles"][0], n))
-    return art.motif(e["styles"][0], n)
+    img = (f'<img src="{photo_src(phs[0], 800)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">' if phs else "")
+    return img + art.motif(e["styles"][0], n)
 
 
 def card(e, n):
     search = " ".join([e["title"], e["area"], e["summary"]] + e["styles"] + e["eras"] + e["architects"]
                       + [f["name"] for f in e["families"]]).lower()
+    cls = "open" if e["access"] == "open" else "closed"
     return (
-        f'<article class="card reveal" data-id="{e["id"]}" data-access="{e["access"]}" data-visit="{esc(e["visit"])}" '
+        f'<article class="card" data-id="{e["id"]}" data-access="{e["access"]}" data-visit="{esc(e["visit"])}" '
         f'data-eras="{esc("|".join(e["eras"]))}" data-styles="{esc("|".join(e["styles"]))}" '
         f'data-families="{esc("|".join(f["name"] for f in e["families"]))}" data-architects="{esc("|".join(e["architects"]))}" '
         f'data-area="{esc(e["area"])}" data-year="{e["sortYear"]}" data-name="{esc(e["title"])}" data-search="{esc(search)}">'
-        f'<a class="card-image" href="palazzi/{e["id"]}.html" aria-label="{esc(e["title"])}">{card_visual(e, n)}'
-        f'<span class="num {"open" if e["access"] == "open" else "closed"}">{n}</span></a>'
-        f'<div class="card-body"><span class="kicker">{esc(ACCESS[e["access"]])} · {esc(e["visit"])}</span>'
+        f'<a class="card-photo" href="palazzi/{e["id"]}.html" aria-label="{esc(e["title"])}">{card_visual(e, n)}'
+        f'<span class="num {cls}">{n}</span><span class="plaque tiny"><span>{esc(place(e))}</span></span></a>'
+        f'<div class="card-body"><p class="tags">{tags(e)}</p>'
         f'<h3><a href="palazzi/{e["id"]}.html">{esc(e["title"])}</a></h3>'
-        f'<p>{esc(e["summary"])}</p>'
-        f'<p class="meta">{esc(e["built"])}</p><p class="meta">{esc(", ".join(e["styles"]))} · {esc(e["area"])}</p></div></article>'
+        f'<p class="sum">{esc(e["summary"])}</p>'
+        f'<p class="meta">{esc(e["built"])}</p><p class="meta">{esc(", ".join(e["styles"]))}</p></div></article>'
     )
 
 
@@ -191,106 +217,103 @@ def build_index(entries, mp):
     visits = [v for v in VISIT if any(e["visit"] == v for e in entries)]
 
     filters = (
-        chip_group("access", "Access", [("open", "Open to the public"), ("not-open", "Not open")])
-        + chip_group("visit", "Visit type", [(v, v) for v in visits])
+        chip_group("visit", "How you get in", [(v, v) for v in visits])
         + chip_group("era", "Era", [(v, v) for v in eras])
         + chip_group("style", "Style", [(v, v) for v in styles])
         + chip_group("family", "Family or owner", [(v, v) for v in fams], open_=False)
         + chip_group("architect", "Architect", [(v, v) for v in archs], open_=False)
     )
     cards = "".join(card(e, nums[e["id"]]) for e in entries)
-    gal = []
-    for e in entries:
-        for ph in PHOTOS.get(e["id"], [])[:1]:
-            gal.append(f'<a class="gal-item" href="palazzi/{e["id"]}.html">{arch_photo(ph, w=800, cap=False)}<span>{esc(short(e["title"]))}</span></a>')
-    gallery_html = ""
-    if gal:
-        gallery_html = (f'<section class="section dark" id="pictures"><div class="section-head reveal">{eyebrow("In pictures")}'
-                        f'<h2>Doors, courts <em>and ceilings.</em></h2></div>'
-                        f'<div class="gallery reveal">{"".join(gal)}</div></section>')
+    n = len(entries)
 
     body = f"""
 <section class="hero">
-  <div class="hero-copy">
-    {eyebrow("An illustrated guide to Rome’s palaces")}
-    <h1>Rome’s palaces, <em>door by door.</em></h1>
-    <p class="intro">The stories behind Rome’s great palaces: who built them, why they look the way they do, and what happened inside their walls.</p>
-    <a class="primary" href="#explore">Explore the map <span>→</span></a>
-    <div class="hero-meta"><span>ROME, ITALY</span><span>ARCHITECTURE · FAMILIES · ACCESS</span></div>
-    <div class="hero-stats"><div><b data-count="{len(entries)}">{len(entries)}</b><span>palazzi so far</span></div><div><b data-count="{n_open}">{n_open}</b><span>open to visitors</span></div><div><b data-count="{n_closed}">{n_closed}</b><span>not open</span></div></div>
+  <div class="hero-wall">
+    <div class="hero-in">
+      <h1 class="plaque xl"><span>Palazzi</span><span>of Rome</span></h1>
+      <p class="intro">The great houses of Rome, one by one: who built them, why they look the way they do, and what happened inside their walls.</p>
+      <div class="hero-cta"><a class="btn solid" href="#browse">Browse palazzi</a><a class="btn line" href="#explore">See the map</a></div>
+      <ul class="counts"><li><b data-count="{n}">{n}</b> palazzi</li><li class="o"><b data-count="{n_open}">{n_open}</b> open to visit</li><li class="c"><b data-count="{n_closed}">{n_closed}</b> closed to visitors</li></ul>
+    </div>
   </div>
-  <div class="hero-photo">
-    {art.hero_svg()}
-    <span class="hero-badge">AN ORIGINAL DRAWING</span>
-    <p class="photo-note"><span>A palazzo in the manner of Rome’s 16th-century palaces, drawn for this guide</span><span>Decorative, not a real building</span></p>
-  </div>
+  <div class="hero-scene">{art.hero_svg()}</div>
 </section>
-<div class="arcade" aria-hidden="true"></div>
-<div class="intro-strip"><p>Palazzi are sorted into two groups, open to the public and not open, and can be filtered by era, style, family and architect. Details stay marked until someone has checked them on site.</p><a href="method.html">About the method ↗</a></div>
 
-<section class="section" id="explore">
-  <div class="section-head reveal">
-    {eyebrow("Explore Rome")}
-    <h2>Find your way around.</h2>
-    <p class="lede">The historic centre on one map. Select a numbered marker to open its entry. Green markers are open to the public, red ones are not.</p>
+<section class="section" id="browse">
+  <div class="sec-head">
+    {eyebrow("The palazzi")}
+    <h2>Choose a door</h2>
+    <p class="lede">Some of Rome’s palaces welcome visitors and some stay behind their gates. Pick a group, then narrow it by era, style, family or architect.</p>
   </div>
-  <div class="explore reveal">
+  <div class="toolbar">
+    <div class="tabs" role="group" aria-label="Show palazzi">
+      <button type="button" class="tab on" data-access="all" aria-pressed="true">All <small>{n}</small></button>
+      <button type="button" class="tab" data-access="open" aria-pressed="false">Open <small>{n_open}</small></button>
+      <button type="button" class="tab" data-access="not-open" aria-pressed="false">Closed <small>{n_closed}</small></button>
+    </div>
+    <div class="tool-row">
+      <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search palazzi" autocomplete="off"></label>
+      <button type="button" id="filter-btn" class="btn line sm" aria-expanded="false" aria-controls="filters">Filters<span id="fcount" class="fcount" hidden></span></button>
+    </div>
+  </div>
+  <div id="filters" class="filters" hidden>
+    <div class="sheet-head"><b>Filters</b><button type="button" class="sheet-x" id="filter-close" aria-label="Close filters">&times;</button></div>
+    <div class="sheet-body">
+      <label class="field">Sort by<select id="sort"><option value="name">Name</option><option value="year">Year begun, oldest first</option><option value="year-desc">Year begun, newest first</option><option value="access">Open first</option></select></label>
+      {filters}
+    </div>
+    <div class="sheet-foot"><button type="button" id="reset" class="btn line sm">Clear all</button><button type="button" id="filter-done" class="btn solid sm">Show <span id="fshow">{n}</span> palazzi</button></div>
+  </div>
+  <p id="count" class="count" aria-live="polite">{n} of {n} palazzi</p>
+  <div class="card-grid" id="results">{cards}</div>
+  <p id="empty" class="empty" hidden>No palazzi match these filters yet. The guide has {n} entries so far and more are on the way.</p>
+</section>
+
+<section class="section tint" id="explore">
+  <div class="sec-head">
+    {eyebrow("The map")}
+    <h2>Where they stand</h2>
+    <p class="lede">The historic centre on one map. Tap a numbered marker to open its story. Green is open to visitors, red is closed.</p>
+  </div>
+  <div class="explore">
     <div class="map-wrap">
       <div class="map-tools" role="group" aria-label="Show on map">
-        <button type="button" class="seg on" data-map="all">All</button><button type="button" class="seg" data-map="open">Open</button><button type="button" class="seg" data-map="not-open">Not open</button>
+        <button type="button" class="seg on" data-map="all">All</button><button type="button" class="seg" data-map="open">Open</button><button type="button" class="seg" data-map="not-open">Closed</button>
       </div>
       {art.map_svg(entries, mp)}
       <p class="map-note">{esc(mp["note"])}</p>
     </div>
-    <div class="zones">{group("Open to the public", "open", "open")}{group("Not open", "not-open", "closed")}</div>
+    <div class="zones">{group("Open to visitors", "open", "open")}{group("Closed to visitors", "not-open", "closed")}</div>
   </div>
-</section>
-
-{gallery_html}
-<section class="section band" id="browse">
-  <div class="section-head reveal">
-    {eyebrow("Browse the palazzi")}
-    <h2>Sort them <em>your way.</em></h2>
-    <p class="lede">Filter by era, style, family or architect, or search for a name. Choosing several values in one group shows palazzi that match any of them.</p>
-  </div>
-  <div class="controls reveal">
-    <div class="row">
-      <label class="field">Search<input id="q" type="search" placeholder="Name, family, architect, area"></label>
-      <label class="field">Sort by<select id="sort"><option value="name">Name</option><option value="year">Year begun, oldest first</option><option value="year-desc">Year begun, newest first</option><option value="access">Access</option></select></label>
-      <button type="button" id="reset" class="ghost">Reset filters</button>
-    </div>
-    {filters}
-  </div>
-  <p id="count" class="count" aria-live="polite">{len(entries)} of {len(entries)} palazzi</p>
-  <div class="card-grid" id="results">{cards}</div>
-  <p id="empty" class="empty" hidden>No palazzi match these filters yet. The guide has {len(entries)} entries so far, and more are queued in the research backlog.</p>
 </section>
 
 <section class="section" id="timeline">
-  <div class="section-head reveal">
-    {eyebrow("When they were built")}
-    <h2>Five centuries, <em>and a few disputes.</em></h2>
-    <p class="lede">Solid dots are dates the sources agree on, orange dots mark dates they give differently, and hollow circles show the alternatives. Hover a dot for the event.</p>
+  <div class="sec-head">
+    {eyebrow("The timeline")}
+    <h2>Five centuries of building</h2>
+    <p class="lede">Each bar covers the dates the sources give. Dots mark events, orange ones are dated differently by different sources, and a hollow dot is the alternative date.</p>
   </div>
-  <figure class="figure reveal">{art.timeline_svg(entries)}
-    <figcaption class="legend"><span><i style="background:{art.CERT["established"]}"></i>Established</span><span><i style="background:{art.CERT["interpretation"]}"></i>Single-source</span><span><i style="background:{art.CERT["disputed"]}"></i>Disputed</span><span><i class="hollow"></i>Alternative date</span></figcaption>
-  </figure>
+  <div class="tl-wrap">{art.timeline_html(entries)}
+    <p class="legend"><span><i class="c-established"></i>Agreed date</span><span><i class="c-interpretation"></i>One source</span><span><i class="c-disputed"></i>Disputed</span><span><i class="alt"></i>Alternative date</span></p>
+  </div>
 </section>
 
-<section class="section band callouts">
-  <a class="callout reveal" href="anatomy.html">
-    {eyebrow("How a palazzo is put together")}
+<section class="section learn">
+  <a class="callout red" href="anatomy.html">
+    {eyebrow("Learn to read a façade")}
     <h3>Base, main floor, cornice, courtyard</h3>
-    <p>Why the stone gets smoother as it rises, where the family lived and what the courtyard is for. With step-by-step drawings. →</p>
+    <p>Why the stone gets smoother as it rises, where the family lived and what the courtyard is for.</p>
+    <span class="go">Step through the drawing →</span>
   </a>
-  <a class="callout reveal" href="families.html">
+  <a class="callout green" href="families.html">
     {eyebrow("Families and architects")}
     <h3>Who built what, and who bought it next</h3>
-    <p>One diagram linking every family, owner and architect to the palazzi they shaped. →</p>
+    <p>Every family, owner and architect linked to the palazzi they shaped.</p>
+    <span class="go">See the connections →</span>
   </a>
 </section>
 """
-    return page(f"{TITLE} field guide: an illustrated guide to Rome’s palaces", body)
+    return page("Palazzi of Rome: the stories behind the city’s great houses", body)
 
 
 # ------------------------------------------------------------------ entries
@@ -314,9 +337,9 @@ def render_entry(e, entries, mp, sources):
             f'<li{"" if k.get("n") else " class=plain"}>{("<b>" + str(k["n"]) + "</b>") if k.get("n") else "<b>·</b>"}'
             f'<span>{esc(k["text"])} <a class="ev" href="#claim-{k["claim"]}">evidence</a></span></li>'
             for k in sp["key"])
-        schema_html = (f'<section class="schema reveal"><h2>{esc(sp["title"])}</h2>'
+        schema_html = (f'<section class="schema"><h2>{esc(sp["title"])}</h2>'
                        f'<div class="schema-grid"><figure class="figure">{art.schema_svg(sp, sp["title"])}'
-                       f'<figcaption class="muted">{esc(load_schemas()["note"])}</figcaption></figure>'
+                       f'<figcaption class="muted">Simplified plan, not to scale.</figcaption></figure><p class="swipe">Swipe the plan sideways to see all of it.</p>'
                        f'<ol class="schema-key">{items}</ol></div></section>')
 
     body_md = MARKER.sub(repl, e["_body"])
@@ -355,16 +378,15 @@ def render_entry(e, entries, mp, sources):
     archs = "".join(f"<li>{esc(a)}</li>" for a in e["architects"]) or '<li class="muted">Not recorded</li>'
 
     phs = PHOTOS.get(e["id"], [])
-    drawing = (f'<div class="art-panel">{art.motif(e["styles"][0], nums[e["id"]], big=True)}</div>'
-               '<p class="art-cap">Decorative drawing in the manner of the period. It is not an elevation or plan of this building.</p>')
+    drawing = f'<div class="art-panel">{art.motif(e["styles"][0], nums[e["id"]], big=True)}</div>'
     if phs:
         hero_art = arch_photo(phs[0], w=1000, lazy=False, zoom=True) + f'<div class="fallback">{drawing}</div>'
     else:
         hero_art = drawing
     photos_html = ""
-    if phs:
-        photos_html = ('<section class="photos reveal"><h2>In pictures</h2><div class="photo-row">'
-                       + "".join(arch_photo(ph, root="../", zoom=True) for ph in phs) + '</div></section>')
+    if len(phs) > 1:
+        photos_html = ('<section class="photos"><h2>In pictures</h2><div class="photo-row">'
+                       + "".join(arch_photo(ph, root="../", zoom=True) for ph in phs[1:]) + '</div></section>')
 
     idx = [x["id"] for x in entries].index(e["id"])
     prev_e = entries[idx - 1] if idx > 0 else None
@@ -375,34 +397,39 @@ def render_entry(e, entries, mp, sources):
     if next_e:
         pager += f'<a class="pg next" href="{next_e["id"]}.html"><small>Next →</small><span>{esc(next_e["title"])}</span></a>'
 
-    statuses = "".join(f'<span class="badge status">{esc(STATUS[s])}</span>' for s in e.get("status", []))
+    cls = "open" if e["access"] == "open" else "closed"
     body = f"""
 <article class="entry">
 <section class="entry-hero">
   <div class="entry-copy">
     <p class="crumbs"><a href="../index.html#browse">← All palazzi</a></p>
-    {eyebrow(ACCESS[e["access"]] + " · " + e["visit"])}
+    <p class="tags">{tags(e)}</p>
     <h1>{esc(e["title"])}</h1>
     <p class="intro">{esc(e["summary"])}</p>
-    <p class="badges">{access_badge(e)}<span class="badge visit">{esc(e["visit"])}</span></p>
+    <p class="plaque small addr"><span>{esc(place(e))}</span></p>
   </div>
-  <figure class="entry-art">
-    {hero_art}
-  </figure>
+  <figure class="entry-art">{hero_art}</figure>
 </section>
 
-<section class="glance reveal">{glance}</section>
-{photos_html}
+<section class="glance">{glance}</section>
+
+<nav class="toc" aria-label="On this page">{toc_html}</nav>
+<div class="reading">
+  <div class="prose">
+    {body_html}
+  </div>
+</div>
 
 {schema_html}
-<section class="where reveal">
+{photos_html}
+
+<section class="where">
   <div class="where-map">
     <h2>Where it is</h2>
     {art.map_svg(entries, mp, root="../", selected=e["id"], mini=True)}
-    <p class="map-note">{esc(mp["note"])}</p>
   </div>
   <div class="where-facts">
-    <h2>Facts to sort by</h2>
+    <h2>At a glance</h2>
     <dl>
       <dt>Era</dt><dd>{esc(", ".join(e["eras"]))}</dd>
       <dt>Style</dt><dd>{esc(", ".join(e["styles"]))}</dd>
@@ -413,24 +440,20 @@ def render_entry(e, entries, mp, sources):
   </div>
 </section>
 
-<section class="when reveal">
-  <h2>When it was built</h2>
-  <figure class="figure">{art.timeline_svg([e])}</figure>
+<section class="when">
+  <h2>Key dates</h2>
+  {art.ladder_html(e)}
 </section>
 
-<div class="reading">
-  <nav class="toc" aria-label="On this page"><span class="eyebrow">On this page</span>{toc_html}</nav>
-  <div class="prose">
-    {body_html}
-    <details class="acc" id="evidence"><summary><span>Evidence behind the numbers</span><small>{len(ev)} claims</small></summary>
-    <ol class="evidence">{"".join(ev)}</ol></details>
-    <details class="acc" id="sources"><summary><span>Sources</span><small>{len(e["sources"])} listed</small></summary><ul>{srcs}</ul></details>
-  </div>
-</div>
+<section class="backing">
+  <details class="acc" id="evidence"><summary><span>Evidence behind the facts</span><small>{len(ev)} claims</small></summary>
+  <ol class="evidence">{"".join(ev)}</ol></details>
+  <details class="acc" id="sources"><summary><span>Sources</span><small>{len(e["sources"])} listed</small></summary><ul>{srcs}</ul></details>
+</section>
 <nav class="pager" aria-label="Other palazzi">{pager}</nav>
 </article>
 """
-    return page(f'{e["title"]} – {TITLE} field guide', body, root="../", description=e["summary"])
+    return page(f'{e["title"]} – {TITLE}', body, root="../", description=e["summary"])
 
 
 # ------------------------------------------------------------------ other pages
@@ -470,7 +493,7 @@ def build_families(entries):
   <div class="list-grid">{block(archs, False)}</div>
 </section>
 """
-    return page(f"Who built what – {TITLE} field guide", body, current="families")
+    return page(f"Who built what – {TITLE}", body, current="families")
 
 
 def build_anatomy(sources):
@@ -491,13 +514,13 @@ def build_anatomy(sources):
     body = f"""
 <section class="section page-head">
   <div class="section-head">
-    {eyebrow("Guided study · 5 steps")}
+    {eyebrow("Five steps")}
     <h1>How a palazzo is <em>put together.</em></h1>
     <p class="lede">Step through the drawing: base, main floor, cornice, courtyard, loggia. Each step adds one layer and says what to look for.</p>
-    <p class="note-box">{esc(an["note"])}</p>
+    <p class="note-small">{esc(an["note"])}</p>
   </div>
   <div class="anat reveal">
-    <figure class="figure anat-fig">{art.anatomy_svg()}<figcaption class="muted">Original explanatory drawing, not a survey or a facsimile.</figcaption></figure>
+    <figure class="figure anat-fig">{art.anatomy_svg()}</figure>
     <div class="anat-side">
       <div class="steps">{btns}</div>
       <div class="step-texts">{"".join(texts)}</div>
@@ -506,7 +529,15 @@ def build_anatomy(sources):
   </div>
 </section>
 """
-    return page(f"Anatomy of a palazzo – {TITLE} field guide", body, current="anatomy")
+    return page(f"Anatomy of a palazzo – {TITLE}", body, current="anatomy")
+
+
+KIND_LABEL = {"art-guide": "Art guides", "guide": "Guides", "heritage-ngo": "Heritage organisations", "institution": "Institutions",
+              "journal-abstract": "Journal abstracts", "magazine": "Magazines", "ministry": "Ministries", "museum": "Museums",
+              "reference": "Reference works", "regional-government": "Regional government", "review-site": "Review sites",
+              "secondary-guide": "Guidebooks", "study-guide": "Study guides", "ticket-reseller": "Ticket sellers",
+              "tour-operator": "Tour operators", "tourism-authority": "Tourism authorities", "travel-database": "Travel databases",
+              "travel-guide": "Travel guides"}
 
 
 def build_sources(entries, sources, meta):
@@ -525,7 +556,7 @@ def build_sources(entries, sources, meta):
             f'<li id="{esc(sid)}"><a href="{esc(s_["url"])}" rel="noopener">{esc(s_["title"])}</a> '
             f'<span class="muted">{esc(s_["publisher"])} · accessed {esc(s_["accessed"])} · cited by {", ".join(cited) or "–"}</span></li>')
     accs = "".join(
-        f'<details class="acc"><summary><span>{esc(k.capitalize())}</span><small>{len(v)}</small></summary><ul class="src-list">{"".join(v)}</ul></details>'
+        f'<details class="acc"><summary><span>{esc(KIND_LABEL.get(k, k.replace('-', ' ').capitalize()))}</span><small>{len(v)}</small></summary><ul class="src-list">{"".join(v)}</ul></details>'
         for k, v in sorted(groups.items()))
     body = f"""
 <section class="section page-head">
@@ -533,39 +564,30 @@ def build_sources(entries, sources, meta):
   <div class="reveal">{accs}</div>
 </section>
 """
-    return page(f"Sources – {TITLE} field guide", body, current="sources")
+    return page(f"Sources – {TITLE}", body, current="sources")
 
 
 def build_method():
-    stat = "".join(f"<tr><td>{esc(v)}</td><td>{esc(d)}</td></tr>" for v, d in [
-        ("Source check pending", "Facts come from search-result excerpts, not from the full source. A claim stays here until the source has been read in full."),
-        ("Field check pending", "Opening days, hours, booking rules and access have not been confirmed in person or with the institution."),
-        ("Source checked", "Every claim has been checked against the full text of its source."),
-        ("Ready", "Source checked and field checked.")])
-    vis = "".join(f'<li><b>{esc(v)}</b></li>' for v in VISIT)
+    vis = "".join(f'<li>{esc(v)}</li>' for v in VISIT)
     body = f"""
 <section class="section page-head">
-  <div class="section-head">{eyebrow("Method")}<h1>How this guide <em>works.</em></h1>
-  <p class="lede">Built the way the Karnak field guide is built: a claim says how sure it is, every claim names its sources, and nothing about access is promised before someone has checked it.</p></div>
+  <div class="sec-head">{eyebrow("How it works")}<h1>How this guide <em>works</em></h1>
+  <p class="lede">Every fact in a story comes from a named source, and every claim says how sure it is.</p></div>
   <div class="method-grid">
-    <figure class="figure reveal">{art.ladder_svg()}<figcaption class="muted">The four certainty labels. Disputed claims cite every source that disagrees.</figcaption></figure>
-    <div class="reveal">
+    <figure class="figure">{art.ladder_svg()}</figure>
+    <div class="prose-block">
       <h2>Two groups</h2>
-      <p>Every palazzo is either <strong>open to the public</strong> or <strong>not open</strong>. A visit type then says how: regular opening, booked guided tours, limited days, special programs only, or no public visits. A palazzo with booked tours or limited days counts as open, because a visitor can get in without a special invitation.</p>
+      <p>Each palazzo is either <strong>open to visitors</strong> or <strong>closed</strong>. A visit type then says how you get in. A palazzo with guided tours or limited days counts as open, because a visitor can enter without a special invitation.</p>
       <ul class="plain">{vis}</ul>
+      <h2>Reading the evidence</h2>
+      <p>The small numbers in a story open the claim behind them, with its sources. When sources disagree the entry shows both dates and cites each.</p>
+      <h2>Maps and plans</h2>
+      <p>The map is a schematic of the historic centre, and the plans are simplified diagrams that show only what the sources describe.</p>
     </div>
   </div>
 </section>
-<section class="section band">
-  <div class="section-head reveal">{eyebrow("Rules")}<h2>What the guide will not do.</h2></div>
-  <ul class="rules reveal">
-    <li>Choose between sources silently. When they disagree, the entry says so.</li>
-    <li>Copy plans or drawings from other sites. Every drawing here is original; photographs come from Wikimedia Commons with their credits.</li>
-    <li>Place buildings precisely. The map is schematic and its positions are approximate.</li>
-  </ul>
-</section>
 """
-    return page(f"Method – {TITLE} field guide", body, current="method")
+    return page(f"How it works – {TITLE}", body, current="method")
 
 
 def main():
@@ -592,9 +614,7 @@ def main():
     for f in SITE.iterdir():
         shutil.copy(f, DIST / "assets" / f.name)
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
-    fav = art.logo().replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ', 1).replace(
-        "<path ", '<path fill="none" stroke="#231a15" stroke-width="2" ', 1)
-    (DIST / "assets" / "favicon.svg").write_text(fav, encoding="utf-8")
+    (DIST / "assets" / "favicon.svg").write_text(art.FAVICON, encoding="utf-8")
 
     (DIST / "index.html").write_text(build_index(entries, mp), encoding="utf-8")
     (DIST / "families.html").write_text(build_families(entries), encoding="utf-8")

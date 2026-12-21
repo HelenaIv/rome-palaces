@@ -6,12 +6,12 @@ none is a survey, an elevation or a plan of a real building, and the pages say s
 import html
 import math
 
-INK = "#231a15"
-GOLD = "#c0562c"
+INK = "#1c1a17"
+GOLD = "#a63a26"
 SAND = "#e2d4ba"
 STONE = "#9a7b55"
-OPEN = "#2f6b4a"
-CLOSED = "#7a2f4a"
+OPEN = "#3f6150"
+CLOSED = "#a63a26"
 CERT = {"established": "#2f6b4a", "interpretation": "#3d6fb6", "disputed": "#c2762d", "unknown": "#8a8a80"}
 
 
@@ -30,79 +30,72 @@ def f(path, delay=0.0, cls="fill"):
 
 
 def logo():
-    return ('<svg viewBox="0 0 40 35" aria-hidden="true"><path d="M3 31V9h34v22M1 9h38M3 31h34'
-            'M9 31V20a4.5 4.5 0 0 1 9 0v11M22 31V20a4.5 4.5 0 0 1 9 0v11M7 5h26"/></svg>')
+    """A shuttered window: the mark of the guide."""
+    return ('<svg viewBox="0 0 44 44" aria-hidden="true"><rect class="lg-sh" x="3" y="8" width="9" height="28" rx="1"/>'
+            '<rect class="lg-sh" x="32" y="8" width="9" height="28" rx="1"/>'
+            '<rect class="lg-fr" x="14" y="6" width="16" height="32" rx="1"/><path class="lg-fr" d="M22 6v32M14 22h16M11 5h22"/></svg>')
+
+
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><rect width="44" height="44" rx="8" fill="#e6ae3a"/>'
+           '<rect x="4" y="9" width="8" height="26" fill="#3f6150"/><rect x="32" y="9" width="8" height="26" fill="#3f6150"/>'
+           '<rect x="14" y="7" width="16" height="30" fill="#2b2a33" stroke="#f6f3ec" stroke-width="2.5"/>'
+           '<path d="M22 7v30M14 22h16" stroke="#f6f3ec" stroke-width="2"/></svg>')
 
 
 # ---------------------------------------------------------------- hero
 
 def hero_svg():
-    parts = []
-    X0, X1 = 110, 650
-    xs = [164, 272, 380, 488, 596]
-    parts.append('<circle class="sun" cx="590" cy="150" r="82"/>')
-    parts.append('<circle class="sun-ring" cx="590" cy="150" r="100"/>')
-    # dome behind the roofline
-    parts.append(d("M236 176V138A64 64 0 0 1 364 138V176", 0.5, "d soft"))
-    parts.append(d("M250 176V142M268 176V128M300 176V124M332 176V128M350 176V142", 0.7, "d soft thin"))
-    parts.append(d("M282 82V62M318 82V62M276 62H324M300 62V36M293 46H307", 0.9, "d soft"))
-    # stone pines at both edges
-    for x, h, dl in ((44, 1.0, 0.2), (714, 0.86, 0.4)):
-        top = 470 - 170 * h
-        parts.append(d(f"M{x} 600C{x-5} {540-40*h:.0f} {x+7} {top+60:.0f} {x} {top:.0f}", dl, "d soft"))
-        w = 46 * h
-        parts.append(d(f"M{x-w:.0f} {top+22:.0f}Q{x-w*0.85:.0f} {top-30*h:.0f} {x} {top-34*h:.0f}"
-                       f"Q{x+w*0.85:.0f} {top-30*h:.0f} {x+w:.0f} {top+22:.0f}"
-                       f"Q{x} {top+4:.0f} {x-w:.0f} {top+22:.0f}Z", dl + 0.2, "d soft"))
-    parts.append(d("M20 600H740", 0.1, "d g"))
-    # the façade hides everything behind it
-    parts.append(f(f"M{X0} 600V176H{X1}V600Z", 0.0, "fill wall"))
+    """A strip of painted façade: travertine-framed windows with green shutters, one of them lit."""
+    W, H = 1200, 330
+    p = []
+    # cornice with dentils
+    p.append(f'<rect x="0" y="0" width="{W}" height="26" fill="#f6f3ec"/><rect x="0" y="26" width="{W}" height="8" fill="#d9d2c3"/>')
+    for x in range(6, W, 22):
+        p.append(f'<rect x="{x}" y="34" width="10" height="12" fill="#f6f3ec"/>')
+    # wall
+    p.append(f'<rect x="0" y="46" width="{W}" height="{H-46}" fill="#d38f22"/>')
     # rusticated base
-    parts.append(d(f"M{X0} 600V500H{X1}V600", 0.3))
-    for i, y in enumerate((520, 540, 560, 580)):
-        parts.append(d(f"M{X0} {y}H{X1}", 0.4 + i * 0.05, "d soft"))
-        off = 27 * (i % 2)
-        joints = "".join(f"M{x} {y-20}V{y}" for x in range(X0 + 27 + off, X1, 54))
-        parts.append(d(joints, 0.5 + i * 0.05, "d soft thin"))
-    parts.append(d("M352 600V548A28 28 0 0 1 408 548V600", 0.8, "d g"))
-    # piano nobile with arched windows and a central balcony
-    parts.append(d(f"M{X0} 500V330H{X1}V500", 0.9))
-    parts.append(d(f"M{X0} 330H{X1}M{X0} 340H{X1}M{X0} 492H{X1}", 1.0, "d soft"))
-    for i, x in enumerate(xs):
-        dl = 1.1 + i * 0.12
-        win = "M%d 470V402A28 28 0 0 1 %d 402V470Z" % (x - 28, x + 28)
-        parts.append(f(win, dl, "fill glass"))
-        parts.append(d(win, dl))
-        parts.append(d("M%d 478H%d" % (x - 34, x + 34), dl + 0.05, "d soft"))
-        parts.append(d("M%d 478V470M%d 478V470M%d 478V470" % (x - 18, x, x + 18), dl + 0.1, "d soft thin"))
-    parts.append(d("M344 478H416V466M344 466V478", 1.7, "d g"))
-    for x in (218, 326, 434, 542):
-        parts.append(d(f"M{x-4} 492V340M{x+4} 492V340", 1.3, "d soft"))
-    # upper floor
-    parts.append(d(f"M{X0} 330V200H{X1}V330", 1.5))
-    for i, x in enumerate(xs):
-        dl = 1.6 + i * 0.1
-        win = "M%d 312V252H%d V312Z" % (x - 20, x + 20)
-        parts.append(f(win, dl, "fill glass"))
-        parts.append(d(win, dl))
+    p.append(f'<rect x="0" y="266" width="{W}" height="64" fill="#b87717"/>')
+    for k, y in enumerate((282, 298, 314)):
+        p.append(f'<path d="M0 {y}H{W}" stroke="#a46710" stroke-width="2"/>')
+        for x in range(30 + 40 * (k % 2), W, 80):
+            p.append(f'<path d="M{x} {y-16}V{y}" stroke="#a46710" stroke-width="2"/>')
+    p.append(f'<rect x="0" y="258" width="{W}" height="8" fill="#f6f3ec"/>')
+    for i in range(7):
+        cx = 100 + i * 166
+        w, h, y = 84, 150, 78
+        lit = i == 3
+        # pediment
         if i % 2 == 0:
-            parts.append(d("M%d 250L%d 228L%d 250" % (x - 26, x, x + 26), dl + 0.05, "d g"))
+            p.append(f'<path d="M{cx-w/2-14} {y-2}L{cx} {y-34}L{cx+w/2+14} {y-2}Z" fill="#f6f3ec"/>')
         else:
-            parts.append(d("M%d 250Q%d 216 %d 250" % (x - 26, x, x + 26), dl + 0.05, "d g"))
-    # cornice with brackets
-    parts.append(d(f"M{X0-14} 200H{X1+14}M{X0-8} 188H{X1+8}M{X0-2} 176H{X1+2}", 2.1, "d g"))
-    brackets = "".join(f"M{x} 200V188" for x in range(X0 + 6, X1, 18))
-    parts.append(d(brackets, 2.3, "d soft thin"))
-    # altana (roof belvedere)
-    parts.append(f("M352 176V128H408V176Z", 2.4, "fill wall"))
-    parts.append(d("M352 176V128H408V176", 2.5))
-    parts.append(d("M346 128H414M352 128L380 100 408 128", 2.6, "d g"))
-    parts.append(d("M362 176V150A8 8 0 0 1 378 150V176M382 176V150A8 8 0 0 1 398 150V176", 2.7, "d soft"))
-    for i, (x, y) in enumerate(((470, 70), (505, 46), (440, 36))):
-        parts.append(f'<path class="bird" style="--b:{i*1.3:.1f}s" d="M{x} {y}q8 -9 16 0q8 -9 16 0"/>')
-    return (f'<svg class="hero-art" viewBox="0 0 760 640" role="img" '
-            f'aria-label="Original line drawing of a palazzo with an arcaded piano nobile, a dome and stone pines">'
-            f'{"".join(parts)}</svg>')
+            p.append(f'<path d="M{cx-w/2-14} {y-2}Q{cx} {y-52} {cx+w/2+14} {y-2}Z" fill="#f6f3ec"/>')
+        # frame and glass
+        p.append(f'<rect x="{cx-w/2-8}" y="{y}" width="{w+16}" height="{h+10}" fill="#f6f3ec"/>')
+        glass = "#ffe3a0" if lit else "#2b2a33"
+        p.append(f'<rect x="{cx-w/2}" y="{y+8}" width="{w}" height="{h-6}" fill="{glass}"/>')
+        if lit:
+            p.append(f'<rect x="{cx-w/2}" y="{y+8}" width="{w}" height="{h-6}" fill="url(#glow)"/>')
+            p.append(f'<path d="M{cx-14} {y+h-2}V{y+78}a14 14 0 0 1 28 0V{y+h-2}Z" fill="#8a5a1d" opacity=".55"/>')
+        else:
+            p.append(f'<path d="M{cx-w/2+8} {y+16}L{cx-w/2+34} {y+16}L{cx-w/2+8} {y+66}Z" fill="#ffffff" opacity=".08"/>')
+        p.append(f'<path d="M{cx} {y+8}V{y+h+2}M{cx-w/2} {y+h/2+8}H{cx+w/2}" stroke="#f6f3ec" stroke-width="4"/>')
+        p.append(f'<rect x="{cx-w/2-14}" y="{y+h+10}" width="{w+28}" height="9" fill="#f6f3ec"/>')
+        # shutters, folded back against the wall
+        for side in (-1, 1):
+            sx = cx + side * (w / 2 + 8) - (0 if side == 1 else 30)
+            hinge = "l" if side == -1 else "r"
+            anim = " swing" if i in (1, 4, 6) else ""
+            slats = "".join(f'<path d="M{sx+4:.0f} {y+12+k*13}H{sx+26:.0f}" stroke="#2c4739" stroke-width="2.5"/>' for k in range(11))
+            p.append(f'<g class="shut {hinge}{anim}" style="--d:{i*0.9:.1f}s"><rect x="{sx:.0f}" y="{y+2}" width="30" height="{h+8}" fill="#3f6150"/>{slats}</g>')
+        # flower box on two sills
+        if i in (2, 5):
+            p.append(f'<rect x="{cx-w/2-8}" y="{y+h+19}" width="{w+16}" height="14" fill="#8a3a22"/>')
+            for k in range(7):
+                p.append(f'<circle cx="{cx-w/2+k*13:.0f}" cy="{y+h+14}" r="7" fill="#c63f2c"/><circle cx="{cx-w/2+6+k*13:.0f}" cy="{y+h+9}" r="5" fill="#4f7a43"/>')
+    defs = '<defs><radialGradient id="glow" cx=".5" cy=".6" r=".7"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#ffd27a" stop-opacity=".1"/></radialGradient></defs>'
+    return (f'<svg class="hero-scene-svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">'
+            f'{defs}{"".join(p)}</svg>')
 
 
 # ---------------------------------------------------------------- façade motifs
@@ -452,11 +445,11 @@ def ladder_svg():
 # ---------------------------------------------------------------- palace schemas
 
 SCHEMA_FILL = {
-    "palace": ("#e2d4ba", "#9a7b55"), "palace2": ("#d9c6a3", "#9a7b55"), "gallery": ("#f3dcc3", "#c0562c"),
-    "court": ("#fbf6ea", "#9a7b55"), "garden": ("#cfd9b8", "#6f8a4f"), "stair": ("#f0c9b4", "#c0562c"),
-    "church": ("#dfd0dc", "#7a2f4a"), "street": ("#efe7d6", "#c9b891"), "stucco": ("#c0562c", "#c0562c"),
-    "colonnade": ("#f3dcc3", "#c0562c"), "tower": ("#cdb48c", "#6d5230"), "hill": ("#d8cfae", "#b8a878"),
-    "fountain": ("#cbdde0", "#4d7a86"),
+    "palace": ("#f0cf85", "#b87717"), "palace2": ("#e6bd6a", "#b87717"), "gallery": ("#f6e4b8", "#a63a26"),
+    "court": ("#f6f3ec", "#b87717"), "garden": ("#c9d8bd", "#3f6150"), "stair": ("#f1c1b0", "#a63a26"),
+    "church": ("#e7d2cc", "#a63a26"), "street": ("#e9e5da", "#c6bfae"), "stucco": ("#a63a26", "#a63a26"),
+    "colonnade": ("#f6e4b8", "#a63a26"), "tower": ("#d9b46a", "#7a5410"), "hill": ("#dfe0c8", "#a8aa84"),
+    "fountain": ("#c9dde5", "#4d7a86"),
 }
 
 
@@ -524,5 +517,50 @@ def schema_svg(spec, title):
         if n:
             badges.append(_badge(bx if t != "rect" else bx, by, n))
     return (f'<svg class="schema-svg" viewBox="0 0 1000 520" role="img" aria-label="{esc(title)}: simplified diagram, not to scale">'
-            f'<rect width="1000" height="520" fill="#fbf6ea"/>{"".join(out)}{"".join(badges)}'
+            f'<rect width="1000" height="520" fill="#f6f3ec"/>{"".join(out)}{"".join(badges)}'
             f'</svg>')
+
+
+# ---------------------------------------------------------------- timeline (HTML, readable on a phone)
+
+def _span(e):
+    yrs = [ev["year"] for ev in e["events"]] + [a for ev in e["events"] for a in ev["alts"]]
+    return min(yrs), max(yrs)
+
+
+def timeline_html(entries, y0=1450, y1=1800):
+    rows = sorted(entries, key=lambda e: _span(e))
+
+    def pct(y):
+        return (y - y0) / (y1 - y0) * 100
+
+    ticks = "".join(f'<span class="t{" first" if y == y0 else " last" if y == y1 else ""}" style="left:{pct(y):.2f}%">{y}</span>'
+                    for y in range(y0, y1 + 1, 50))
+    out = [f'<div class="tl"><div class="tl-axis" aria-hidden="true"><i></i><span class="ticks">{ticks}</span></div>']
+    for e in rows:
+        lo, hi = _span(e)
+        cls = "open" if e["access"] == "open" else "closed"
+        dots = "".join(
+            f'<i class="tl-dot c-{ev["certainty"]}" style="left:{pct(ev["year"]):.2f}%" title="{ev["year"]}: {esc(ev["label"])}"></i>'
+            for ev in e["events"])
+        alts = "".join(f'<i class="tl-dot alt" style="left:{pct(a):.2f}%"></i>' for ev in e["events"] for a in ev["alts"])
+        txt = " · ".join(
+            f'<b>{" / ".join(str(y) for y in sorted([ev["year"]] + ev["alts"]))}</b> {esc(ev["label"])}'
+            for ev in sorted(e["events"], key=lambda v: v["year"]))
+        out.append(
+            f'<a class="tl-row {cls}" href="palazzi/{e["id"]}.html"><span class="tl-name">{esc(e["title"])}</span>'
+            f'<span class="tl-track"><i class="tl-bar" style="left:{pct(lo):.2f}%;width:{max(pct(hi) - pct(lo), 1.2):.2f}%"></i>{dots}{alts}</span>'
+            f'<span class="tl-text">{txt}</span></a>')
+    out.append("</div>")
+    return "".join(out)
+
+
+def ladder_html(e):
+    items = []
+    for ev in sorted(e["events"], key=lambda v: v["year"]):
+        years = sorted([ev["year"]] + ev["alts"])
+        yr = " / ".join(str(y) for y in years)
+        note = f'<small>{esc(ev["note"])}</small>' if ev.get("note") else ""
+        items.append(f'<li class="ev-{ev["certainty"]}"><b class="yr">{yr}</b><span class="dot"></span>'
+                     f'<div><strong>{esc(ev["label"])}</strong>{note}</div></li>')
+    return f'<ol class="ladder-list">{"".join(items)}</ol>'
