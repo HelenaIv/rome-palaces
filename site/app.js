@@ -180,4 +180,72 @@
     }, { rootMargin: '-20% 0px -70% 0px' });
     secs.forEach(function (s) { so.observe(s); });
   }
+
+  /* lightbox: photos on entry pages open large, with the credit line */
+  (function () {
+    var figs = $$('.arch-photo.zoomable');
+    if (!figs.length) return;
+    var items = [], seen = {};
+    figs.forEach(function (f) {
+      var full = f.getAttribute('data-full');
+      if (!seen[full]) { seen[full] = items.length; items.push({ full: full, cap: f.querySelector('figcaption').innerHTML }); }
+      f._idx = seen[full];
+    });
+    var box = document.createElement('div');
+    box.className = 'lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', 'Photo viewer');
+    box.hidden = true;
+    box.innerHTML = '<button class="lb-close" aria-label="Close">&times;</button>' +
+      '<button class="lb-nav lb-prev" aria-label="Previous photo">&#8249;</button>' +
+      '<figure><img alt=""><figcaption></figcaption></figure>' +
+      '<button class="lb-nav lb-next" aria-label="Next photo">&#8250;</button>';
+    document.body.appendChild(box);
+    var img = box.querySelector('img'), cap = box.querySelector('figcaption'), cur = 0, last = null;
+    function show(i) {
+      cur = (i + items.length) % items.length;
+      box.classList.add('loading');
+      img.onload = img.onerror = function () { box.classList.remove('loading'); };
+      img.src = items[cur].full;
+      img.alt = (items[cur].cap.match(/<span>(.*?)<\/span>/) || [0, ''])[1];
+      cap.innerHTML = items[cur].cap;
+      box.classList.toggle('single', items.length < 2);
+    }
+    function open(i) {
+      last = document.activeElement;
+      box.hidden = false;
+      document.body.classList.add('lb-open');
+      show(i);
+      box.querySelector('.lb-close').focus();
+    }
+    function close() {
+      box.hidden = true;
+      document.body.classList.remove('lb-open');
+      img.removeAttribute('src');
+      if (last && last.focus) last.focus();
+    }
+    figs.forEach(function (f) {
+      var a = f.querySelector('.arch');
+      a.addEventListener('click', function () { open(f._idx); });
+      a.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(f._idx); } });
+    });
+    box.querySelector('.lb-close').addEventListener('click', close);
+    box.querySelector('.lb-prev').addEventListener('click', function () { show(cur - 1); });
+    box.querySelector('.lb-next').addEventListener('click', function () { show(cur + 1); });
+    box.addEventListener('click', function (e) { if (e.target === box) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (box.hidden) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') show(cur - 1);
+      else if (e.key === 'ArrowRight') show(cur + 1);
+    });
+    var x0 = null;
+    box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    });
+  })();
 })();

@@ -127,10 +127,13 @@ def credit(ph):
     return (f'{esc(ph["author"])} · {lic} · <a href="{photo_page(ph)}" rel="noopener">{esc(ph.get("source", "Wikimedia Commons"))}</a>')
 
 
-def arch_photo(ph, root="", w=1100, lazy=True, cap=True):
+def arch_photo(ph, root="", w=1100, lazy=True, cap=True, zoom=False):
     img = (f'<img src="{photo_src(ph, w)}" alt="{esc(ph["caption"])}" '
            f'{"loading=\"lazy\" " if lazy else ""}decoding="async" onerror="this.closest(\'figure\').classList.add(\'broken\')">')
     c = (f'<figcaption><span>{esc(ph["caption"])}</span><small>{credit(ph)}</small></figcaption>' if cap else "")
+    if zoom:
+        return (f'<figure class="arch-photo zoomable" data-full="{photo_src(ph, 2000)}">'
+                f'<div class="arch" role="button" tabindex="0" aria-label="Open photo larger: {esc(ph["caption"])}">{img}</div>{c}</figure>')
     return f'<figure class="arch-photo"><div class="arch">{img}</div>{c}</figure>'
 
 
@@ -332,13 +335,13 @@ def render_entry(e, entries, mp, sources):
     drawing = (f'<div class="art-panel">{art.motif(e["styles"][0], nums[e["id"]], big=True)}</div>'
                '<p class="art-cap">Decorative drawing in the manner of the period. It is not an elevation or plan of this building.</p>')
     if phs:
-        hero_art = arch_photo(phs[0], w=1000, lazy=False) + f'<div class="fallback">{drawing}</div>'
+        hero_art = arch_photo(phs[0], w=1000, lazy=False, zoom=True) + f'<div class="fallback">{drawing}</div>'
     else:
         hero_art = drawing
     photos_html = ""
     if phs:
         photos_html = ('<section class="photos reveal"><h2>In pictures</h2><div class="photo-row">'
-                       + "".join(arch_photo(ph, root="../") for ph in phs) + '</div></section>')
+                       + "".join(arch_photo(ph, root="../", zoom=True) for ph in phs) + '</div></section>')
 
     idx = [x["id"] for x in entries].index(e["id"])
     prev_e = entries[idx - 1] if idx > 0 else None
