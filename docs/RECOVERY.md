@@ -94,3 +94,13 @@ This is a storytelling guide, not a research paper. Tell the story of each palaz
 - The map covers the historic centre only. An entry whose latitude falls below the map bounds (Palazzo della Civiltà Italiana, in EUR) is drawn at the bottom edge with a dashed ring and the note “south of the map, in EUR”, handled in `art.map_svg`.
 - The home timeline now runs 1400 to 2000 with ticks every 100 years, because Massimo, Giustizia and Civiltà run past 1800.
 - Wikipedia and most sites are blocked from the container shell; only package registries and Commons are reachable, and the Commons API rate-limits hard from here. Use WebFetch/WebSearch for text, and the built-in browser (fetch with `origin=*` from a Commons page) for photo metadata.
+
+## Mobile map and diagram, 2026-12-22
+
+The owner reported that on a phone a tap on a map marker left the page at once, so the only way to find out which palazzo it was was a long press, which opens the browser's own menu. The fix, in `site/app.js`:
+
+- Every `.map-stage` (the home map and the mini map on each entry page) gets the same handler. Where `matchMedia('(hover: none)')` matches, the first tap on a marker calls `preventDefault()`, marks it `.pick`, dims the rest and fills the `.pin-card` beside the map with the number, title, area, access and visit, plus an "Open the story" button. A second tap on the same marker follows the link. On a pointer device nothing changes: hover still lights the list and a click still navigates.
+- `.pin-card` is a fixed bottom sheet above the tab bar on phones and an ordinary block at 1000px and up. Opening it scrolls the page just enough to keep the whole map above the sheet.
+- `panzoom()` drives the SVG `viewBox`: drag to pan, two-finger pinch, and +, − and Fit buttons. `touch-action` is `pan-y` at fit zoom, so the page still scrolls over the map, and `none` once zoomed in, so gestures belong to the map; Fit restores it.
+- Markers carry `data-title`, `data-visit`, `data-area`, `data-access` and `data-n` so the card needs no second data source, and each one has an invisible `circle.hit` whose radius is half the distance to its nearest neighbour (15 to 36 units, set in `art.map_svg`), which is what stops a tap landing on the wrong marker in the dense middle. The nudge that separates markers now uses 38 units instead of 30.
+- The relations diagram on "Who built what" keeps its full 1000px width on phones so the labels stay readable, and scrolls sideways. A tap on any node lights its links and opens the same bottom sheet: a palazzo lists its families and architects with an "Open the story" button, a family or architect lists its palazzi as links. The nodes carry `data-full` so the sheet can show the full title where the diagram shows a short label.

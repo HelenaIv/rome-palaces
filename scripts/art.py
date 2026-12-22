@@ -220,14 +220,19 @@ def map_svg(entries, mp, root="", selected=None, mini=False):
                 a, b = pos[ids[i]], pos[ids[j]]
                 dx, dy = b[0] - a[0], b[1] - a[1]
                 dist = math.hypot(dx, dy) or 0.01
-                if dist < 30:
-                    k = (30 - dist) / 2
+                if dist < 38:
+                    k = (38 - dist) / 2
                     ux, uy = dx / dist, dy / dist
                     a[0] -= ux * k; a[1] -= uy * k
                     b[0] += ux * k; b[1] += uy * k
                     moved = True
         if not moved:
             break
+    hitr = {}
+    for i in ids:
+        near = min([math.hypot(pos[i][0] - pos[j][0], pos[i][1] - pos[j][1]) for j in ids if j != i] or [80])
+        hitr[i] = max(15, min(36, near / 2))
+
     river = [_proj(mp, lo, la, W, H) for lo, la in mp["river"]]
     rpath = _smooth(river)
     parts = [f'<rect class="map-bg" width="{W}" height="{H}"/>']
@@ -265,9 +270,12 @@ def map_svg(entries, mp, root="", selected=None, mini=False):
             parts.append(f'<text class="map-off" x="{x:.1f}" y="{y+26:.1f}" text-anchor="middle">south of the map, in EUR</text>')
         ring = '<circle class="pulse" r="12"/>' if selected == e["id"] else ""
         parts.append(
-            f'<a class="{cls}" data-id="{e["id"]}" href="{root}palazzi/{e["id"]}.html" '
+            f'<a class="{cls}" data-id="{e["id"]}" data-n="{nums[e["id"]]}" '
+            f'data-title="{esc(e["title"])}" data-visit="{esc(e["visit"])}" data-area="{esc(e["area"])}" '
+            f'data-access="{e["access"]}" href="{root}palazzi/{e["id"]}.html" '
             f'transform="translate({x:.1f} {y:.1f})" aria-label="{esc(title)}">'
-            f'<title>{esc(title)}</title>{ring}<g class="mkin"><circle class="dot" r="12"/><text y="4.5">{nums[e["id"]]}</text></g></a>')
+            f'<title>{esc(title)}</title>{ring}<circle class="hit" r="{hitr[e["id"]]:.0f}"/>'
+            f'<g class="mkin"><circle class="dot" r="12"/><text y="4.5">{nums[e["id"]]}</text></g></a>')
     return (f'<svg class="map{" mini" if mini else ""}" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="Schematic map of central Rome with the palazzi marked">{"".join(parts)}</svg>')
 
@@ -364,7 +372,7 @@ def relations_svg(entries):
         label = e["title"].replace("Palazzo della ", "").replace("Palazzo ", "")
         if "(" in label:
             label = label.split(" (")[0]
-        p.append(f'<a class="rel-node pal {cls}" data-n="p:{e["id"]}" href="palazzi/{e["id"]}.html"><rect x="{xp-78}" y="{py[e["id"]]-13:.1f}" width="156" height="26" rx="3"/><text x="{xp}" y="{py[e["id"]]+4:.1f}" text-anchor="middle">{esc(label)}</text></a>')
+        p.append(f'<a class="rel-node pal {cls}" data-n="p:{e["id"]}" data-full="{esc(e["title"])}" href="palazzi/{e["id"]}.html"><rect x="{xp-78}" y="{py[e["id"]]-13:.1f}" width="156" height="26" rx="3"/><text x="{xp}" y="{py[e["id"]]+4:.1f}" text-anchor="middle">{esc(label)}</text></a>')
     for name in anames:
         p.append(f'<g class="rel-node arch" data-n="a:{esc(name)}"><circle cx="{xa}" cy="{ay[name]:.1f}" r="5"/><text x="{xa+14}" y="{ay[name]+4:.1f}">{esc(name)}</text></g>')
     return (f'<svg class="relations" viewBox="0 0 {W} {H}" role="img" '

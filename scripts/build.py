@@ -273,14 +273,20 @@ def build_index(entries, mp):
   <div class="sec-head">
     {eyebrow("The map")}
     <h2>Where they stand</h2>
-    <p class="lede">The historic centre on one map. Tap a numbered marker to open its story. Green is open to visitors, red is closed.</p>
+    <p class="lede">The historic centre on one map. Green is open to visitors, red is closed.</p>
   </div>
   <div class="explore">
     <div class="map-wrap">
       <div class="map-tools" role="group" aria-label="Show on map">
         <button type="button" class="seg on" data-map="all">All</button><button type="button" class="seg" data-map="open">Open</button><button type="button" class="seg" data-map="not-open">Closed</button>
       </div>
-      {art.map_svg(entries, mp)}
+      <div class="map-stage">{art.map_svg(entries, mp)}
+        <div class="map-zoom" role="group" aria-label="Zoom the map">
+          <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
+        </div>
+      </div>
+      <div class="pin-card" hidden></div>
+      <p class="map-hint">Tap a marker to see which palazzo it is. Pinch or use + to zoom in, drag to move, Fit to go back.</p>
       <p class="map-note">{esc(mp["note"])}</p>
     </div>
     <div class="zones">{group("Open to visitors", "open", "open")}{group("Closed to visitors", "not-open", "closed")}</div>
@@ -426,7 +432,13 @@ def render_entry(e, entries, mp, sources):
 <section class="where">
   <div class="where-map">
     <h2>Where it is</h2>
-    {art.map_svg(entries, mp, root="../", selected=e["id"], mini=True)}
+    <div class="map-stage">{art.map_svg(entries, mp, root="../", selected=e["id"], mini=True)}
+      <div class="map-zoom" role="group" aria-label="Zoom the map">
+        <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
+      </div>
+    </div>
+    <div class="pin-card" hidden></div>
+    <p class="map-hint">Tap another marker to see which palazzo it is. Pinch or use + to zoom in, drag to move, Fit to go back.</p>
   </div>
   <div class="where-facts">
     <h2>At a glance</h2>
@@ -482,9 +494,11 @@ def build_families(entries):
   <div class="section-head">
     {eyebrow("Families and architects")}
     <h1>Who built what, <em>and who bought it next.</em></h1>
-    <p class="lede">Each line links a family, owner or architect to a palazzo. Hover or tap a name to light up everything connected to it, or select a palazzo to open its entry.</p>
+    <p class="lede">Each line links a family, owner or architect to a palazzo. Tap any name to light up everything connected to it and list it underneath.</p>
   </div>
-  <figure class="figure reveal">{art.relations_svg(entries)}</figure>
+  <figure class="figure reveal rel-figure">{art.relations_svg(entries)}</figure>
+  <p class="swipe">Drag the diagram sideways to reach the families and the architects.</p>
+  <div class="pin-card rel-pin" hidden></div>
 </section>
 <section class="section band">
   <div class="section-head reveal">{eyebrow("As lists")}<h2>Families and owners</h2></div>

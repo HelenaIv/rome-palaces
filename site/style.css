@@ -158,12 +158,21 @@ details.fgroup .chips{margin-top:10px}
 
 /* ---------- map ---------- */
 .explore{display:grid;gap:22px}
-.map-wrap{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:10px}
+.map-wrap{background:#fff;border:2px solid var(--ink);border-left:0;border-right:0;border-radius:0;padding:10px 8px;margin-inline:calc(var(--pad) * -1)}
 .map-tools{display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:10px;border:2px solid var(--ink);border-radius:4px;overflow:hidden}
 .seg{border:0;border-right:2px solid var(--ink);background:transparent;min-height:44px;font:700 15px var(--body)}
 .seg:last-child{border-right:0}
 .seg.on{background:var(--ink);color:var(--marble)}
-.map{width:100%;height:auto;display:block}
+.map{width:100%;height:auto;display:block;touch-action:pan-y}
+.map.zoomed{touch-action:none;cursor:grab}
+.map.dragging{cursor:grabbing}
+.map-stage{position:relative}
+.map-zoom{position:absolute;right:7px;bottom:7px;display:flex;flex-direction:column;gap:6px}
+.map-zoom button{width:42px;height:42px;border:2px solid var(--ink);background:#fff;border-radius:4px;font:700 22px var(--body);line-height:1;color:var(--ink);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.map-zoom button:last-child{font:700 13px var(--body)}
+.map-zoom button:disabled{opacity:.35}
+.map-hint{font-size:13px;color:var(--muted);margin:10px 2px 0;line-height:1.45}
+
 .map-bg{fill:#f3ecd9}
 .map-grid{stroke:rgba(184,119,23,.13);stroke-width:1;fill:none}
 .river-wide{fill:none;stroke:#dbe8ec;stroke-width:38;stroke-linecap:round}
@@ -171,6 +180,7 @@ details.fgroup .chips{margin-top:10px}
 .map-water{font:italic 24px var(--display);fill:#4d6b73;letter-spacing:4px}
 .map-off{fill:var(--ink-3);font:500 20px var(--sans);letter-spacing:.02em}
 .mk.far .dot{stroke-dasharray:3 3}
+.mk .hit{fill:#fff;fill-opacity:0}
 .map-label{font:600 21px var(--body);fill:#5f584e;paint-order:stroke;stroke:#f3ecd9;stroke-width:5px}
 .map-lm{fill:none;stroke:var(--giallo-d);stroke-width:2.5}
 .map-area{fill:rgba(166,58,38,.14);stroke:var(--rosso);stroke-width:1.5;stroke-dasharray:4 4}
@@ -183,10 +193,30 @@ details.fgroup .chips{margin-top:10px}
 .mk.open .dot{fill:var(--open)}.mk.closed .dot{fill:var(--closed)}
 .mk text{font:800 22px var(--body);fill:#fff;text-anchor:middle;pointer-events:none}
 .mk.dim,.mk.faded{opacity:.22}
+.mk.pick .mkin{transform:scale(1.45)}
+.mk.pick .dot{stroke:var(--ink);stroke-width:5}
+.map.has-pick .mk:not(.pick){opacity:.45}
 .mk .pulse{fill:none;stroke:var(--closed);stroke-width:3;r:20px;transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
 .mk.open .pulse{stroke:var(--open)}
 @keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
 .map-note{font-size:12px;color:var(--muted);margin:8px 2px 0}
+
+/* tap-to-see card, shared by the map and the relations diagram */
+.pin-card{position:fixed;left:0;right:0;bottom:calc(var(--bar) + env(safe-area-inset-bottom));z-index:80;margin:0;background:#fff;border:2px solid var(--ink);border-left:0;border-right:0;border-radius:14px 14px 0 0;padding:15px var(--pad) 18px;max-height:46vh;overflow-y:auto;box-shadow:0 -10px 30px rgba(0,0,0,.18);animation:pinup .22s ease both}
+@keyframes pinup{from{transform:translateY(100%)}to{transform:none}}
+.pin-card[hidden]{display:none}
+.pin-x{position:absolute;top:4px;right:6px;width:38px;height:38px;border:0;background:none;color:var(--muted);font:400 26px/1 var(--body);cursor:pointer}
+.pin-card h4{font:700 21px/1.2 var(--display);margin:0 30px 6px 0}
+.pin-n{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--open);color:#fff;font:700 13px var(--body);margin-right:9px;vertical-align:1px}
+.pin-n.closed{background:var(--closed)}
+.pin-card .pin-where{font-size:14px;color:var(--muted);margin:0 0 9px}
+.pin-card .tags{margin-bottom:12px}
+.pin-card h5{font:700 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:12px 0 5px}
+.pin-card ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.pin-card li{font-size:15px}
+.pin-card li a,.pin-card li span{display:inline-block;border:1px solid var(--line);border-radius:3px;padding:5px 9px;background:var(--tint)}
+.pin-card li a{border-color:var(--giallo-d)}
+.pin-card .btn{margin-top:14px;width:100%}
 .zones{display:grid;gap:18px}
 .zone{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--open);border-radius:4px;padding:6px 14px 10px}
 .zone.closed{border-top-color:var(--closed)}
@@ -337,8 +367,10 @@ sup.cite a:hover{color:var(--ink)}
 .figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px}
 .figure svg{display:block;width:100%;height:auto}
 .figure figcaption{font-size:14px;margin-top:10px}
-.figure:has(.relations),.figure:has(.anatomy){overflow-x:auto}
-.relations{min-width:820px}
+.figure:has(.relations),.figure:has(.anatomy){overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rel-node{cursor:pointer}
+.rel-node.pal rect{transition:fill .2s}
+.relations{min-width:1000px}
 .anatomy{min-width:640px}
 .rel-head{font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;fill:var(--muted)}
 .rel-link{fill:none;stroke:#d6cdb8;stroke-width:1.5;transition:stroke .25s,opacity .25s}
@@ -447,6 +479,8 @@ body.lb-open{overflow:hidden}
 /* ---------- tablet and up ---------- */
 @media (min-width:700px){
   :root{--pad:32px}
+  .map-wrap{border-left:2px solid var(--ink);border-right:2px solid var(--ink);border-radius:4px;padding:10px;margin-inline:0}
+  .relations{min-width:820px}
   body{font-size:18px}
   .hero-scene{height:290px}
   .card-grid{grid-template-columns:1fr 1fr;gap:26px}
@@ -478,6 +512,8 @@ body.lb-open{overflow:hidden}
 }
 @media (min-width:1000px){
   .swipe{display:none}
+  .map-hint,.map-zoom{display:none}
+  .pin-card{position:relative;bottom:auto;z-index:1;margin-top:14px;border-left:2px solid var(--ink);border-right:2px solid var(--ink);border-radius:4px;padding:15px 16px 16px;max-height:none;box-shadow:none;animation:none}
   :root{--pad:48px;--head:72px}
   body{padding-bottom:0}
   .tabbar,.nav-close,.scrim{display:none!important}

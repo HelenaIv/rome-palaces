@@ -154,7 +154,131 @@
       a.addEventListener('mouseenter', function () { hl(a.dataset.id, true); });
       a.addEventListener('mouseleave', function () { hl(a.dataset.id, false); });
     });
+
     render();
+  }
+
+  /* every map: on a touch screen the first tap names the palazzo instead of leaving the page */
+  $$('.map-stage').forEach(function (stage) {
+    var svg = $('.map', stage);
+    var card = (stage.parentNode || stage).querySelector('.pin-card');
+    if (!svg || !card) return;
+    var picked = null;
+    function clearPick() {
+      picked = null;
+      svg.classList.remove('has-pick');
+      $$('.mk.pick', svg).forEach(function (m) { m.classList.remove('pick'); });
+      card.hidden = true; card.innerHTML = '';
+    }
+    function pick(m) {
+      picked = m.getAttribute('data-id');
+      svg.classList.add('has-pick');
+      $$('.mk', svg).forEach(function (x) { x.classList.toggle('pick', x === m); });
+      var closed = m.getAttribute('data-access') !== 'open';
+      card.innerHTML =
+        '<button type="button" class="pin-x" aria-label="Close">\u00d7</button>' +
+        '<h4><span class="pin-n' + (closed ? ' closed' : '') + '">' + m.getAttribute('data-n') + '</span>' +
+        esc(m.getAttribute('data-title')) + '</h4>' +
+        '<p class="pin-where">' + esc(m.getAttribute('data-area')) + '</p>' +
+        '<p class="tags"><span class="tag ' + (closed ? 'closed' : 'open') + '">' +
+        (closed ? 'Not open' : 'Open to the public') + '</span><span class="tag">' +
+        esc(m.getAttribute('data-visit')) + '</span></p>' +
+        '<a class="btn" href="' + m.getAttribute('href') + '">Open the story</a>';
+      card.hidden = false;
+      $('.pin-x', card).addEventListener('click', clearPick);
+      var r = svg.getBoundingClientRect(), c = card.getBoundingClientRect();
+      var over = r.bottom - (c.top - 10), room = Math.max(0, r.top - 70);
+      if (over > 0 && room > 0) window.scrollBy({ top: Math.min(over, room), behavior: 'smooth' });
+    }
+    $$('.mk', svg).forEach(function (m) {
+      m.addEventListener('click', function (ev) {
+        if (svg.__moved) { ev.preventDefault(); return; }
+        if (!touchFirst()) return;
+        if (picked === m.getAttribute('data-id')) return;
+        ev.preventDefault();
+        pick(m);
+      });
+    });
+    svg.addEventListener('click', function (ev) { if (!ev.target.closest('.mk')) clearPick(); });
+    panzoom(svg, stage);
+  });
+
+  function touchFirst() { return window.matchMedia('(hover: none)').matches; }
+  function esc(t) { var d = document.createElement('div'); d.textContent = t == null ? '' : t; return d.innerHTML; }
+
+  /* drag to move, pinch or buttons to zoom, on one SVG */
+  function panzoom(svg, stage) {
+    var base = svg.getAttribute('viewBox').split(/[\s,]+/).map(Number);
+    var vb = base.slice(), zoom = 1, pts = {}, start = null;
+    var zin = $('.zin', stage), zout = $('.zout', stage), zfit = $('.zfit', stage);
+    function apply() {
+      svg.setAttribute('viewBox', vb.map(function (n) { return Math.round(n * 10) / 10; }).join(' '));
+      svg.classList.toggle('zoomed', zoom > 1.02);
+      if (zout) zout.disabled = zoom <= 1.02;
+      if (zin) zin.disabled = zoom >= 5.9;
+    }
+    function clamp() {
+      vb[0] = Math.max(base[0] - vb[2] * .12, Math.min(base[0] + base[2] - vb[2] * .88, vb[0]));
+      vb[1] = Math.max(base[1] - vb[3] * .12, Math.min(base[1] + base[3] - vb[3] * .88, vb[1]));
+    }
+    function zoomTo(z, fx, fy) {
+      z = Math.max(1, Math.min(6, z));
+      if (fx == null) { fx = .5; fy = .5; }
+      var ax = vb[0] + vb[2] * fx, ay = vb[1] + vb[3] * fy;
+      zoom = z;
+      vb[2] = base[2] / z; vb[3] = base[3] / z;
+      vb[0] = ax - vb[2] * fx; vb[1] = ay - vb[3] * fy;
+      if (z === 1) { vb = base.slice(); } else { clamp(); }
+      apply();
+    }
+    function local(ev) {
+      var r = svg.getBoundingClientRect();
+      return { x: (ev.clientX - r.left) / r.width, y: (ev.clientY - r.top) / r.height };
+    }
+    function keys() { return Object.keys(pts); }
+    svg.addEventListener('pointerdown', function (ev) {
+      if (ev.pointerType === 'mouse' && zoom <= 1.02) return;
+      pts[ev.pointerId] = local(ev);
+      svg.__moved = false;
+      if (keys().length === 1) {
+        start = { vb: vb.slice(), p: pts[ev.pointerId] };
+        svg.classList.add('dragging');
+      } else if (keys().length === 2) {
+        var k = keys(), a = pts[k[0]], b = pts[k[1]];
+        start = { vb: vb.slice(), zoom: zoom, d: Math.hypot(a.x - b.x, a.y - b.y) || .001,
+                  c: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 } };
+      }
+    });
+    svg.addEventListener('pointermove', function (ev) {
+      if (!(ev.pointerId in pts) || !start) return;
+      pts[ev.pointerId] = local(ev);
+      var k = keys();
+      if (k.length === 1) {
+        if (zoom <= 1.02) return;
+        var d = pts[ev.pointerId];
+        var dx = (d.x - start.p.x) * start.vb[2], dy = (d.y - start.p.y) * start.vb[3];
+        if (Math.abs(dx) + Math.abs(dy) > vb[2] * .01) svg.__moved = true;
+        vb[0] = start.vb[0] - dx; vb[1] = start.vb[1] - dy;
+        clamp(); apply();
+        ev.preventDefault();
+      } else if (k.length === 2) {
+        var a = pts[k[0]], b = pts[k[1]];
+        var dist = Math.hypot(a.x - b.x, a.y - b.y) || .001;
+        svg.__moved = true;
+        zoomTo(start.zoom * (dist / start.d), start.c.x, start.c.y);
+        ev.preventDefault();
+      }
+    });
+    function up(ev) {
+      delete pts[ev.pointerId];
+      if (!keys().length) { start = null; svg.classList.remove('dragging'); setTimeout(function () { svg.__moved = false; }, 60); }
+    }
+    svg.addEventListener('pointerup', up);
+    svg.addEventListener('pointercancel', up);
+    if (zin) zin.addEventListener('click', function () { zoomTo(zoom * 1.7); });
+    if (zout) zout.addEventListener('click', function () { zoomTo(zoom / 1.7); });
+    if (zfit) zfit.addEventListener('click', function () { zoomTo(1); });
+    apply();
   }
 
   /* who built what: highlight connections */
@@ -175,16 +299,70 @@
       rel.classList.remove('on');
       links.concat(nodes).forEach(function (x) { x.classList.remove('hl'); });
     }
+    var relCard = $('#rel-card'), relPick = null;
+    var label = {}, link = {};
     nodes.forEach(function (n) {
       var k = n.getAttribute('data-n');
-      n.addEventListener('mouseenter', function () { light(k); });
-      n.addEventListener('mouseleave', clear);
-      n.addEventListener('focus', function () { light(k); });
-      n.addEventListener('blur', clear);
-      if (!n.getAttribute('href')) {
-        n.setAttribute('tabindex', '0');
-        n.addEventListener('click', function () { rel.classList.contains('on') ? clear() : light(k); });
+      label[k] = n.getAttribute('data-full') || (n.textContent || '').trim();
+      if (n.getAttribute('href')) link[k] = n.getAttribute('href');
+    });
+    function joined(key) {
+      var fams = [], archs = [], pals = [];
+      links.forEach(function (l) {
+        var a = l.getAttribute('data-a'), b = l.getAttribute('data-b');
+        if (b === key) {
+          var t = (l.querySelector('title') || {}).textContent || '';
+          var role = t.indexOf(': ') > -1 ? t.slice(t.indexOf(': ') + 2) : '';
+          (a.charAt(0) === 'f' ? fams : archs).push({ k: a, role: role });
+        } else if (a === key) {
+          pals.push({ k: b, role: '' });
+        }
+      });
+      return { fams: fams, archs: archs, pals: pals };
+    }
+    function chips(list) {
+      if (!list.length) return '';
+      return '<ul>' + list.map(function (it) {
+        var name = esc(label[it.k] || '') + (it.role ? ' <span class="muted">(' + esc(it.role) + ')</span>' : '');
+        return '<li>' + (link[it.k] ? '<a href="' + link[it.k] + '">' + name + '</a>' : '<span>' + name + '</span>') + '</li>';
+      }).join('') + '</ul>';
+    }
+    function closeCard() {
+      relPick = null; clear();
+      if (relCard) { relCard.hidden = true; relCard.innerHTML = ''; }
+    }
+    function openCard(key) {
+      if (!relCard) return;
+      var j = joined(key), html = '<button type="button" class="pin-x" aria-label="Close">\u00d7</button>' +
+        '<h4>' + esc(label[key] || '') + '</h4>';
+      if (key.charAt(0) === 'p') {
+        if (j.fams.length) html += '<h5>Families and owners</h5>' + chips(j.fams);
+        if (j.archs.length) html += '<h5>Architects</h5>' + chips(j.archs);
+        if (link[key]) html += '<a class="btn" href="' + link[key] + '">Open the story</a>';
+      } else {
+        html += '<h5>' + (j.pals.length === 1 ? 'One palazzo' : j.pals.length + ' palazzi') + '</h5>' + chips(j.pals);
       }
+      relCard.innerHTML = html;
+      relCard.hidden = false;
+      $('.pin-x', relCard).addEventListener('click', closeCard);
+      relPick = key;
+    }
+    nodes.forEach(function (n) {
+      var k = n.getAttribute('data-n');
+      n.addEventListener('mouseenter', function () { if (!relPick) light(k); });
+      n.addEventListener('mouseleave', function () { if (!relPick) clear(); });
+      n.addEventListener('focus', function () { if (!relPick) light(k); });
+      n.addEventListener('blur', function () { if (!relPick) clear(); });
+      if (!n.getAttribute('href')) n.setAttribute('tabindex', '0');
+      n.addEventListener('click', function (ev) {
+        if (relPick === k && link[k]) return;
+        if (link[k]) {
+          if (!touchFirst()) return;
+          ev.preventDefault();
+        }
+        if (relPick === k) { closeCard(); return; }
+        light(k); openCard(k);
+      });
     });
   }
 
