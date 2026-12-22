@@ -38,7 +38,7 @@ Visit types: Regular opening, Booked guided tours, Limited days, Special program
 
 ## Current state (2026-12-21)
 
-- 12 entries written: Barberini, Doria Pamphilj, Altemps, Spada, Corsini, Venezia, Massimo alle Terme, Braschi (open); Farnese (booked tours), Colonna (limited days); Pamphilj on Piazza Navona and della Consulta (not open). Added 2026-12-22: Corsini, Venezia, Massimo, Braschi, each with photos, map point, plan and sources. Photo method: query the Commons API from a Commons page in the built-in browser (fetch with origin=*), render a contact sheet, pick, then read author and licence from the API.
+- 24 entries written. Added 2026-12-22 (second batch): Quirinale, Madama, Montecitorio, Chigi, Cancelleria, Altieri, Borghese, Valentini, Palazzo di Giustizia, Palazzo della Civiltà Italiana, Palazzo dei Conservatori with Palazzo Nuovo, Palazzo Senatorio. Earlier 12: Barberini, Doria Pamphilj, Altemps, Spada, Corsini, Venezia, Massimo alle Terme, Braschi (open); Farnese (booked tours), Colonna (limited days); Pamphilj on Piazza Navona and della Consulta (not open). Added 2026-12-22: Corsini, Venezia, Massimo, Braschi, each with photos, map point, plan and sources. Photo method: query the Commons API from a Commons page in the built-in browser (fetch with origin=*), render a contact sheet, pick, then read author and licence from the API.
 - 73 sources registered, all consulted through search-result excerpts only. No source has been read in full, so every entry is `needs_source_check` and `needs_field_check`.
 - Validator and build pass. The filter page was tested in a headless browser.
 - Redesigned with its own Rome identity (see Design): animated hero drawing, schematic map, timeline of dated events (`events:` in each entry), anatomy stepper, families/architects relations diagram, certainty ladder.
@@ -75,7 +75,7 @@ This is a storytelling guide, not a research paper. Tell the story of each palaz
 
 ## Update 2026-12-21 (stories and photos)
 
-- All twelve entries are now written as stories: why the palace was built, who owned it, what happened, what is inside. No hours, no draft wording, no caveats. Barberini was the model; Spada, Farnese, Colonna, Doria Pamphilj, Pamphilj (Navona), Consulta and Altemps follow it. Facts are still cited in the "Evidence behind the numbers" and "Sources" accordions.
+- All twenty-four entries are now written as stories: why the palace was built, who owned it, what happened, what is inside. No hours, no draft wording, no caveats. Barberini was the model; Spada, Farnese, Colonna, Doria Pamphilj, Pamphilj (Navona), Consulta and Altemps follow it. Facts are still cited in the "Evidence behind the numbers" and "Sources" accordions.
 - Photos were chosen by looking at contact sheets in the built-in browser (Commons categories, Unsplash for Barberini). `content/photos.json` holds 65 entries; Commons licences were read from the API. Photos are hot-linked, never reused from Karnak.
 - Timeline: only construction-era events are listed so every dot sits inside 1450–1800 (`scripts/art.py`).
 - Still open: the other palazzi from `docs/RESEARCH_BACKLOG.md`, map coordinates (only Spada and Farnese checked), more photos of the art inside (Barberini gallery, Doria Pamphilj, Colonna).
@@ -86,3 +86,11 @@ This is a storytelling guide, not a research paper. Tell the story of each palaz
 - 13 artwork images so far: Barberini (Fornarina, Narcissus, Henry VIII, Beatrice Cenci, Et in Arcadia ego, Cortona's ceiling), Doria Pamphilj (Velázquez, Magdalene, Flight into Egypt), Colonna (Beaneater), Farnese (Bacchus and Ariadne), Altemps (Ludovisi throne, Ares, Dying Gaul). Caravaggio's Judith is skipped on purpose: every Commons file carries the Italian ministry reproduction restriction.
 - Schemas: `content/schemas.json` holds one simplified, not-to-scale diagram per entry (shapes + a numbered key). `art.schema_svg` draws it and `build.py` shows it above "Where it is". Every key line cites a claim of that entry; the validator checks the claim ids. Positions are indicative, only the features in the key are sourced.
 - Galleria Corsini: the Barberini story now says the national gallery has a second seat in Palazzo Corsini (Via della Lungara 10, Trastevere); sources `wp-gnaa`, `wp-palazzo-corsini`, `cultura-gnaa-corsini`, `tr-corsini-it`. Palazzo Corsini does not have its own entry yet.
+
+
+## Notes added 2026-12-22
+
+- The card grid is two columns on phones, since 24 cards in one column made the home page far too long.
+- The map covers the historic centre only. An entry whose latitude falls below the map bounds (Palazzo della Civiltà Italiana, in EUR) is drawn at the bottom edge with a dashed ring and the note “south of the map, in EUR”, handled in `art.map_svg`.
+- The home timeline now runs 1400 to 2000 with ticks every 100 years, because Massimo, Giustizia and Civiltà run past 1800.
+- Wikipedia and most sites are blocked from the container shell; only package registries and Commons are reachable, and the Commons API rate-limits hard from here. Use WebFetch/WebSearch for text, and the built-in browser (fetch with `origin=*` from a Commons page) for photo metadata.

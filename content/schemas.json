@@ -1130,6 +1130,1277 @@
           "claim": "braschi-shape"
         }
       ]
+    },
+    "quirinale": {
+      "title": "The palace and the long sleeve",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 60,
+          "y": 60,
+          "w": 380,
+          "h": 250,
+          "k": "palace",
+          "label": "Main palace",
+          "sub": "",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 150,
+          "w": 180,
+          "h": 120,
+          "k": "court",
+          "label": "Courtyard of Honour",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 60,
+          "y": 320,
+          "w": 380,
+          "h": 26,
+          "k": "street",
+          "label": "Piazza del Quirinale",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 460,
+          "y": 60,
+          "w": 120,
+          "h": 286,
+          "k": "palace2",
+          "label": "Manica Lunga",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 460,
+          "y": 60,
+          "w": 120,
+          "h": 40,
+          "k": "tower",
+          "label": "",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 600,
+          "y": 60,
+          "w": 330,
+          "h": 286,
+          "k": "garden",
+          "label": "Gardens",
+          "sub": "four hectares",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 820,
+          "y": 250,
+          "w": 90,
+          "h": 60,
+          "k": "gallery",
+          "label": "Coffee House",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 460,
+          "y": 360,
+          "w": 470,
+          "h": 30,
+          "k": "street",
+          "label": "Via del Quirinale",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 500,
+          "y": 470,
+          "s": "The President’s offices are at the far end of the Manica Lunga",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "The main building, begun for Gregory XIII in 1583 and completed under later popes",
+          "claim": "quirinale-begin"
+        },
+        {
+          "n": 2,
+          "text": "The Manica Lunga, whose piano nobile holds the imperial apartments; the head of state works at its far end",
+          "claim": "quirinale-manica"
+        },
+        {
+          "n": 3,
+          "text": "Four hectares of garden, a 17th-century formal plan with a later romantic garden grown into it",
+          "claim": "quirinale-gardens"
+        },
+        {
+          "n": 4,
+          "text": "Fuga’s Coffee House, a reception room for Benedict XIV",
+          "claim": "quirinale-gardens"
+        },
+        {
+          "text": "The whole covers 110,500 square metres and 1,200 rooms",
+          "claim": "quirinale-size"
+        }
+      ]
+    },
+    "madama": {
+      "title": "Medici house, Baroque front",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 120,
+          "w": 620,
+          "h": 250,
+          "k": "palace",
+          "label": "Palazzo Madama",
+          "sub": "the Medici house",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 120,
+          "w": 620,
+          "h": 34,
+          "k": "stucco",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 300,
+          "y": 200,
+          "w": 200,
+          "h": 150,
+          "k": "court",
+          "label": "First courtyard",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 540,
+          "y": 200,
+          "w": 220,
+          "h": 150,
+          "k": "gallery",
+          "label": "Aula",
+          "sub": "the Senate chamber",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 390,
+          "w": 620,
+          "h": 28,
+          "k": "street",
+          "label": "Piazza Madama",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 490,
+          "y": 470,
+          "s": "The chamber was opened in the old post office courtyard",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "The Medici house of the early 16th century, behind a later face",
+          "claim": "madama-medici"
+        },
+        {
+          "n": 2,
+          "text": "Paolo Marucelli’s Baroque façade, three storeys of nine windows, finished in 1642",
+          "claim": "madama-facade"
+        },
+        {
+          "n": 3,
+          "text": "The legislative chamber Luigi Gabet opened in the former post office courtyard",
+          "claim": "madama-gabet"
+        },
+        {
+          "n": 4,
+          "text": "Piazza Madama, in front of the façade",
+          "claim": "madama-facade"
+        }
+      ]
+    },
+    "montecitorio": {
+      "title": "Bernini’s front, Basile’s building",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 200,
+          "y": 150,
+          "w": 560,
+          "h": 70,
+          "k": "palace",
+          "label": "Bernini’s façade",
+          "sub": "kept in the rebuilding",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 200,
+          "y": 150,
+          "w": 40,
+          "h": 70,
+          "k": "tower",
+          "label": "",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 720,
+          "y": 150,
+          "w": 40,
+          "h": 70,
+          "k": "tower",
+          "label": "",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 240,
+          "y": 220,
+          "w": 480,
+          "h": 180,
+          "k": "palace2",
+          "label": "Basile’s new building",
+          "sub": "1918",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "ellipse",
+          "cx": 480,
+          "cy": 300,
+          "rx": 150,
+          "ry": 70,
+          "k": "gallery",
+          "label": "The Aula",
+          "n": 4
+        },
+        {
+          "t": "dot",
+          "cx": 480,
+          "cy": 110,
+          "r": 7
+        },
+        {
+          "t": "rect",
+          "x": 470,
+          "y": 60,
+          "w": 20,
+          "h": 60,
+          "k": "stucco",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 150,
+          "y": 420,
+          "w": 660,
+          "h": 26,
+          "k": "street",
+          "label": "Piazza di Monte Citorio",
+          "sub": "",
+          "n": null,
+          "dash": false
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "Bernini’s façade, completed by Carlo Fontana with a bell gable over the entrance",
+          "claim": "montecitorio-fontana"
+        },
+        {
+          "n": 2,
+          "text": "The obelisk of the Solarium Augusti, raised in front by Pius VI in 1789",
+          "claim": "montecitorio-obelisk"
+        },
+        {
+          "n": 3,
+          "text": "Ernesto Basile’s rebuilding, which left only the façade and added four corner towers of brick and travertine",
+          "claim": "montecitorio-basile"
+        },
+        {
+          "n": 4,
+          "text": "The semi-circular debating chamber, wrapped by the Transatlantico salon",
+          "claim": "montecitorio-aula"
+        }
+      ]
+    },
+    "chigi": {
+      "title": "The palace on Piazza Colonna",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 160,
+          "y": 100,
+          "w": 560,
+          "h": 280,
+          "k": "palace",
+          "label": "Palazzo Chigi",
+          "sub": "five floors",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 320,
+          "y": 180,
+          "w": 240,
+          "h": 150,
+          "k": "court",
+          "label": "Courtyard",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "circle",
+          "cx": 440,
+          "cy": 255,
+          "r": 22,
+          "k": "fountain",
+          "n": 3
+        },
+        {
+          "t": "rect",
+          "x": 600,
+          "y": 120,
+          "w": 100,
+          "h": 110,
+          "k": "gallery",
+          "label": "Library hall",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 160,
+          "y": 395,
+          "w": 560,
+          "h": 26,
+          "k": "street",
+          "label": "Piazza Colonna",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 740,
+          "y": 80,
+          "w": 40,
+          "h": 320,
+          "k": "street",
+          "label": "Via del Corso",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 480,
+          "y": 470,
+          "s": "The Corso runs along one flank, the square along the front",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "Five floors, with a broad stairway to the living rooms, remodelled for the Chigi after 1659",
+          "claim": "chigi-chigi"
+        },
+        {
+          "n": 2,
+          "text": "The courtyard",
+          "claim": "chigi-court"
+        },
+        {
+          "n": 3,
+          "text": "Giacomo della Porta’s fountain, copied in many places in Rome and beyond",
+          "claim": "chigi-court"
+        },
+        {
+          "n": 4,
+          "text": "The Library Hall built by Contini for Cardinal Flavio Chigi’s books",
+          "claim": "chigi-library"
+        }
+      ]
+    },
+    "cancelleria": {
+      "title": "A church inside a palace",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 120,
+          "y": 100,
+          "w": 760,
+          "h": 280,
+          "k": "palace",
+          "label": "Palazzo della Cancelleria",
+          "sub": "",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 300,
+          "y": 160,
+          "w": 300,
+          "h": 180,
+          "k": "court",
+          "label": "Courtyard",
+          "sub": "44 granite columns",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 640,
+          "y": 150,
+          "w": 210,
+          "h": 200,
+          "k": "church",
+          "label": "San Lorenzo in Damaso",
+          "sub": "",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 255,
+          "y": 160,
+          "w": 45,
+          "h": 180,
+          "k": "stair",
+          "label": "",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "dot",
+          "cx": 200,
+          "cy": 390,
+          "r": 8
+        },
+        {
+          "t": "rect",
+          "x": 120,
+          "y": 395,
+          "w": 760,
+          "h": 26,
+          "k": "street",
+          "label": "Piazza della Cancelleria",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 500,
+          "y": 470,
+          "s": "The travertine and the courtyard columns came from the Theatre of Pompey",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "Built 1489–1513 for Cardinal Raffaele Riario, in travertine taken from the Theatre of Pompey",
+          "claim": "cancelleria-stone"
+        },
+        {
+          "n": 2,
+          "text": "The three-tiered courtyard, its 44 Egyptian granite columns reused from the same theatre",
+          "claim": "cancelleria-stone"
+        },
+        {
+          "n": 3,
+          "text": "The basilica of San Lorenzo in Damaso, swallowed by the façade, with its door on the right",
+          "claim": "cancelleria-church"
+        },
+        {
+          "n": 4,
+          "text": "Domenico Fontana’s grand portal opens from the square",
+          "claim": "cancelleria-bramante"
+        }
+      ]
+    },
+    "altieri": {
+      "title": "The palace and the widow’s house",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 120,
+          "y": 110,
+          "w": 700,
+          "h": 260,
+          "k": "palace",
+          "label": "Palazzo Altieri",
+          "sub": "",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 330,
+          "y": 180,
+          "w": 300,
+          "h": 160,
+          "k": "court",
+          "label": "Courtyard",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 660,
+          "y": 180,
+          "w": 150,
+          "h": 110,
+          "k": "gallery",
+          "label": "Grand salon",
+          "sub": "Maratta’s ceiling",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 690,
+          "y": 120,
+          "w": 60,
+          "h": 34,
+          "k": "stucco",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 120,
+          "y": 390,
+          "w": 700,
+          "h": 26,
+          "k": "street",
+          "label": "Piazza del Gesù",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 360,
+          "y": 420,
+          "w": 240,
+          "h": 50,
+          "k": "church",
+          "label": "Church of the Gesù",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "Begun in 1650 for Cardinal Giambattista Altieri and much enlarged after Clement X’s election in 1670",
+          "claim": "altieri-begin"
+        },
+        {
+          "n": 2,
+          "text": "The two small windows said to mark the widow Berta’s house, kept inside the new front",
+          "claim": "altieri-berta"
+        },
+        {
+          "n": 3,
+          "text": "The grand salon, finished by 1673, with Carlo Maratta’s ceiling",
+          "claim": "altieri-maratta"
+        },
+        {
+          "n": 4,
+          "text": "The façade faces the church of the Gesù across the square",
+          "claim": "altieri-facade"
+        }
+      ]
+    },
+    "borghese": {
+      "title": "Why they call it the harpsichord",
+      "shapes": [
+        {
+          "t": "poly",
+          "pts": [
+            [
+              170,
+              120
+            ],
+            [
+              820,
+              170
+            ],
+            [
+              820,
+              330
+            ],
+            [
+              170,
+              400
+            ]
+          ],
+          "k": "palace",
+          "label": "Palazzo Borghese",
+          "sub": "",
+          "n": 1,
+          "lx": 430,
+          "ly": 200
+        },
+        {
+          "t": "rect",
+          "x": 300,
+          "y": 220,
+          "w": 260,
+          "h": 150,
+          "k": "court",
+          "label": "Courtyard",
+          "sub": "ninety-six columns",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 600,
+          "y": 210,
+          "w": 170,
+          "h": 130,
+          "k": "garden",
+          "label": "Enclosed garden",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 190,
+          "y": 170,
+          "w": 90,
+          "h": 190,
+          "k": "gallery",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 90,
+          "y": 100,
+          "w": 60,
+          "h": 320,
+          "k": "street",
+          "label": "The Tiber",
+          "sub": "",
+          "n": 5,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 500,
+          "y": 470,
+          "s": "The narrow end faces the river; the entrance end is the keyboard",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "The trapezoidal plan that gives the palace its nickname, il Cembalo",
+          "claim": "borghese-cembalo"
+        },
+        {
+          "n": 2,
+          "text": "The entrance end, the keyboard, facing the Fontanella di Borghese",
+          "claim": "borghese-cembalo"
+        },
+        {
+          "n": 3,
+          "text": "The courtyard, ringed by ninety-six granite columns with statues and a nymphaeum",
+          "claim": "borghese-garden"
+        },
+        {
+          "n": 4,
+          "text": "The enclosed garden, with three niche fountains finished by Rainaldi in 1673",
+          "claim": "borghese-garden"
+        },
+        {
+          "n": 5,
+          "text": "The narrowest façade faces the Tiber",
+          "claim": "borghese-cembalo"
+        }
+      ]
+    },
+    "valentini": {
+      "title": "The palace and what lies under it",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 140,
+          "y": 70,
+          "w": 620,
+          "h": 150,
+          "k": "palace",
+          "label": "Palazzo Valentini",
+          "sub": "the provincial offices",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 140,
+          "y": 225,
+          "w": 620,
+          "h": 20,
+          "k": "street",
+          "label": "Street level",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 140,
+          "y": 260,
+          "w": 620,
+          "h": 170,
+          "k": "hill",
+          "label": "About seven metres down",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 200,
+          "y": 290,
+          "w": 240,
+          "h": 120,
+          "k": "gallery",
+          "label": "Roman house",
+          "sub": "",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 470,
+          "y": 290,
+          "w": 160,
+          "h": 120,
+          "k": "fountain",
+          "label": "Baths",
+          "sub": "2nd century AD",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 660,
+          "y": 290,
+          "w": 70,
+          "h": 120,
+          "k": "street",
+          "label": "Paved road",
+          "sub": "",
+          "n": 5,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 450,
+          "y": 480,
+          "s": "A simplified section, not to scale",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "The palace built for Cardinal Michele Bonelli from 1585, the seat of the provincial administration since 1873",
+          "claim": "valentini-province"
+        },
+        {
+          "n": 2,
+          "text": "The remains lie about seven metres below street level",
+          "claim": "valentini-baths"
+        },
+        {
+          "n": 3,
+          "text": "Rooms of the Roman houses, shown with projections and computer graphics",
+          "claim": "valentini-multimedia"
+        },
+        {
+          "n": 4,
+          "text": "A small 2nd-century AD baths complex",
+          "claim": "valentini-baths"
+        },
+        {
+          "n": 5,
+          "text": "A stretch of 1st-century paved road, its blocks thirty centimetres thick",
+          "claim": "valentini-road"
+        }
+      ]
+    },
+    "giustizia": {
+      "title": "The block on Piazza Cavour",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 110,
+          "w": 640,
+          "h": 280,
+          "k": "palace",
+          "label": "Palazzo di Giustizia",
+          "sub": "170 by 155 metres",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 390,
+          "y": 180,
+          "w": 220,
+          "h": 150,
+          "k": "court",
+          "label": "Inner courtyard",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 430,
+          "y": 60,
+          "w": 140,
+          "h": 46,
+          "k": "stucco",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 400,
+          "w": 640,
+          "h": 26,
+          "k": "street",
+          "label": "Ramps and statues",
+          "sub": "",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 130,
+          "y": 80,
+          "w": 34,
+          "h": 340,
+          "k": "fountain",
+          "label": "The Tiber",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 500,
+          "y": 470,
+          "s": "The quadriga stands above the front that faces the river",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "170 metres by 155, clad in travertine over a concrete structure",
+          "claim": "giustizia-size"
+        },
+        {
+          "n": 2,
+          "text": "Ettore Ximenes’s bronze quadriga, set above the river façade in 1926",
+          "claim": "giustizia-quadriga"
+        },
+        {
+          "n": 3,
+          "text": "Ten statues of jurists line the ramps before the main façade",
+          "claim": "giustizia-quadriga"
+        },
+        {
+          "n": 4,
+          "text": "Four more jurists stand in the inner courtyard",
+          "claim": "giustizia-quadriga"
+        }
+      ]
+    },
+    "civilta": {
+      "title": "Six rows of nine arches",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 300,
+          "y": 80,
+          "w": 400,
+          "h": 330,
+          "k": "palace",
+          "label": "Palazzo della Civiltà Italiana",
+          "sub": "51.6 m square base",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 300,
+          "y": 80,
+          "w": 400,
+          "h": 30,
+          "k": "stucco",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 340,
+          "y": 130,
+          "w": 320,
+          "h": 240,
+          "k": "colonnade",
+          "label": "54 arches a side",
+          "sub": "six rows of nine",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 300,
+          "y": 415,
+          "w": 400,
+          "h": 24,
+          "k": "street",
+          "label": "Podium",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 500,
+          "y": 478,
+          "s": "68 metres to the top, each façade 57.75 metres high",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "A cube on a square base of 51.6 metres a side, 68 metres high",
+          "claim": "civilta-shape"
+        },
+        {
+          "n": 2,
+          "text": "The inscription from Mussolini’s speech of 2 October 1935, running round all four sides",
+          "claim": "civilta-inscription"
+        },
+        {
+          "n": 3,
+          "text": "Six rows of nine arches on each face, where the drawings first called for eight rows of thirteen",
+          "claim": "civilta-shape"
+        },
+        {
+          "n": 4,
+          "text": "Four equestrian Dioscuri at the corners of the podium, and 28 statues under the lowest arches",
+          "claim": "civilta-statues"
+        }
+      ]
+    },
+    "capitolini": {
+      "title": "Michelangelo’s square",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 120,
+          "y": 110,
+          "w": 200,
+          "h": 250,
+          "k": "palace",
+          "label": "Palazzo dei Conservatori",
+          "sub": "",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 680,
+          "y": 110,
+          "w": 200,
+          "h": 250,
+          "k": "palace2",
+          "label": "Palazzo Nuovo",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 340,
+          "y": 70,
+          "w": 320,
+          "h": 120,
+          "k": "hill",
+          "label": "Palazzo Senatorio",
+          "sub": "",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "ellipse",
+          "cx": 500,
+          "cy": 280,
+          "rx": 150,
+          "ry": 85,
+          "k": "court",
+          "label": "The square",
+          "n": 4
+        },
+        {
+          "t": "circle",
+          "cx": 500,
+          "cy": 280,
+          "r": 20,
+          "k": "stucco",
+          "n": 5
+        },
+        {
+          "t": "rect",
+          "x": 340,
+          "y": 370,
+          "w": 320,
+          "h": 24,
+          "k": "stair",
+          "label": "Cordonata",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 120,
+          "y": 330,
+          "w": 760,
+          "h": 16,
+          "k": "gallery",
+          "label": "Galleria Lapidaria, underground",
+          "sub": "",
+          "n": 6,
+          "dash": false
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "The Palazzo dei Conservatori, refaced to Michelangelo’s design and completed by Della Porta in 1568",
+          "claim": "capitolini-conservatori"
+        },
+        {
+          "n": 2,
+          "text": "The Palazzo Nuovo, begun by Girolamo Rainaldi and finished by his son Carlo in 1663",
+          "claim": "capitolini-nuovo"
+        },
+        {
+          "n": 3,
+          "text": "The Palazzo Senatorio closes the third side",
+          "claim": "capitolini-square"
+        },
+        {
+          "n": 4,
+          "text": "The square Paul III commissioned from Michelangelo for the visit of Charles V",
+          "claim": "capitolini-square"
+        },
+        {
+          "n": 5,
+          "text": "Marcus Aurelius stood here until 1990; the statue on the square is a copy of 1996",
+          "claim": "capitolini-aurelius"
+        },
+        {
+          "n": 6,
+          "text": "The Galleria Lapidaria, dug in the 1930s, joins the buildings underground",
+          "claim": "capitolini-gallery"
+        }
+      ]
+    },
+    "senatorio": {
+      "title": "A palace on the Roman archive",
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 220,
+          "y": 70,
+          "w": 560,
+          "h": 150,
+          "k": "palace",
+          "label": "Palazzo Senatorio",
+          "sub": "the city hall",
+          "n": 1,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 220,
+          "y": 70,
+          "w": 60,
+          "h": 150,
+          "k": "tower",
+          "label": "",
+          "sub": "",
+          "n": 2,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 700,
+          "y": 70,
+          "w": 60,
+          "h": 150,
+          "k": "tower",
+          "label": "",
+          "sub": "",
+          "n": null,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 330,
+          "y": 100,
+          "w": 340,
+          "h": 90,
+          "k": "gallery",
+          "label": "Julius Caesar Hall",
+          "sub": "",
+          "n": 3,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 290,
+          "y": 230,
+          "w": 420,
+          "h": 40,
+          "k": "stair",
+          "label": "Michelangelo’s double stair",
+          "sub": "",
+          "n": 4,
+          "dash": false
+        },
+        {
+          "t": "rect",
+          "x": 180,
+          "y": 285,
+          "w": 640,
+          "h": 120,
+          "k": "hill",
+          "label": "Tabularium",
+          "sub": "78 BC, 73.6 m of tuff and peperite",
+          "n": 5,
+          "dash": false
+        },
+        {
+          "t": "text",
+          "x": 500,
+          "y": 470,
+          "s": "The Forum lies behind, the Campidoglio square in front",
+          "a": "middle"
+        }
+      ],
+      "key": [
+        {
+          "n": 1,
+          "text": "Seat of the city government since the 12th century, and the oldest surviving city hall",
+          "claim": "senatorio-commune"
+        },
+        {
+          "n": 2,
+          "text": "The tower of Martin V of about 1427 on the left, and that of Nicholas V of 1451 towards the Forum",
+          "claim": "senatorio-towers"
+        },
+        {
+          "n": 3,
+          "text": "The upper hall where the Senator gave audiences, now part of the Julius Caesar Hall",
+          "claim": "senatorio-towers"
+        },
+        {
+          "n": 4,
+          "text": "The double ramp of steps designed by Michelangelo",
+          "claim": "senatorio-stair"
+        },
+        {
+          "n": 5,
+          "text": "The Tabularium of 78 BC, Rome’s public archive, which carries the palace",
+          "claim": "senatorio-tabularium"
+        }
+      ]
     }
   }
 }

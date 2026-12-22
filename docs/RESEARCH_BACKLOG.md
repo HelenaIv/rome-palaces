@@ -1,12 +1,12 @@
 # Research backlog
 
-## Written (12)
+## Written (24)
 
-Barberini, Doria Pamphilj, Altemps, Spada, Farnese, Colonna, Pamphilj (Piazza Navona), della Consulta, Corsini, Venezia, Massimo alle Terme, Braschi.
+Barberini, Doria Pamphilj, Altemps, Spada, Farnese, Colonna, Pamphilj (Piazza Navona), della Consulta, Corsini, Venezia, Massimo alle Terme, Braschi, Quirinale, Madama, Montecitorio, Chigi, Cancelleria, Altieri, Borghese, Valentini, Palazzo di Giustizia, Palazzo della Civiltà Italiana, Conservatori and Nuovo, Senatorio.
 
 ## Proposed next (owner to confirm, add or cut)
 
-The Capitoline palaces, Valentini, Quirinale, Madama, Montecitorio, Chigi, Cancelleria, Altieri, Borghese, Palazzo di Giustizia, Palazzo della Civiltà Italiana.
+Nothing outstanding from the first list. Possible further entries: Palazzo Falconieri, Palazzo Sacchetti, Palazzo Mattei di Giove, Palazzo Ruspoli, Palazzo Taverna, Palazzo del Drago, Palazzo Pallavicini Rospigliosi, Palazzo Odescalchi, Palazzo Lancellotti, Palazzo Caetani.
 
 ## Access findings gathered so far (unverified, search excerpts only)
 

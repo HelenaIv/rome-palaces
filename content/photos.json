@@ -1018,6 +1018,488 @@
       "license": "Public domain",
       "license_url": "",
       "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "quirinale-facade",
+      "palazzo": "quirinale",
+      "file": "Quirinale,facciata esterna.JPG",
+      "caption": "The outside of the Quirinal Palace",
+      "author": "Pierangelo66",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "quirinale-corazzieri",
+      "palazzo": "quirinale",
+      "file": "1420RomaSalCorazzieriQuirinale.jpg",
+      "caption": "The Salone dei Corazzieri, built by Carlo Maderno",
+      "author": "Geobia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "quirinale-paolina",
+      "palazzo": "quirinale",
+      "file": "Quirinale Cappella Paolina Roma.jpg",
+      "caption": "A concert in the Pauline Chapel",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "quirinale-gardens",
+      "palazzo": "quirinale",
+      "file": "Giardini Quirinale 07 (39372433295).jpg",
+      "caption": "The gardens of the Quirinale",
+      "author": "Antonio Castagna",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "quirinale-coffee",
+      "palazzo": "quirinale",
+      "file": "Coffee House of the Quirinale.jpg",
+      "caption": "Fuga’s Coffee House in the gardens",
+      "author": "Unknown author",
+      "license": "Attribution",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "madama-facade",
+      "palazzo": "madama",
+      "file": "2016 Palazzo Madama (Rome) 01.jpg",
+      "caption": "Marucelli’s façade on Piazza Madama",
+      "author": "Jordiferrer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "madama-aula",
+      "palazzo": "madama",
+      "file": "Aula palazzo madama.jpg",
+      "caption": "The chamber of the Italian Senate",
+      "author": "Fratello.Gracco",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "madama-lit",
+      "palazzo": "madama",
+      "file": "20221227 FacciataPalazzoMadama.jpg",
+      "caption": "The façade lit for the 75th anniversary of the Constitution",
+      "author": "Senato della Repubblica",
+      "license": "CC BY 3.0 it",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "madama-street",
+      "palazzo": "madama",
+      "file": "Palazzo Madama (45592325655).jpg",
+      "caption": "Palazzo Madama from the street",
+      "author": "Sonse",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "montecitorio-facade",
+      "palazzo": "montecitorio",
+      "file": "2024-10-11 Rome, Palazzo Montecitorio.jpg",
+      "caption": "The curved front of Palazzo Montecitorio",
+      "author": "Alexkom000",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "montecitorio-obelisk",
+      "palazzo": "montecitorio",
+      "file": "2016 Piazza di Monte Citorio.jpg",
+      "caption": "The obelisk on Piazza di Monte Citorio",
+      "author": "Jordiferrer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "montecitorio-aula",
+      "palazzo": "montecitorio",
+      "file": "Chambre des députés Rome - Aula Montecitorio.png",
+      "caption": "The chamber of deputies in an early view",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "montecitorio-corner",
+      "palazzo": "montecitorio",
+      "file": "Angolo di palazzo Montecitorio, 1970 - Archivio Accademia delle Scienze Torino, Millon 64 05 072.jpg",
+      "caption": "A corner of the palace photographed in 1970",
+      "author": "Henry A. Millon",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "chigi-facade",
+      "palazzo": "chigi",
+      "file": "2016 Palazzo Chigi (Rome).jpg",
+      "caption": "Palazzo Chigi on Piazza Colonna",
+      "author": "Jordiferrer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "chigi-side",
+      "palazzo": "chigi",
+      "file": "Palais Chigi.JPG",
+      "caption": "The palace from the square",
+      "author": "LPLT",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "chigi-corso",
+      "palazzo": "chigi",
+      "file": "Da Montecitorio a Piazza Colonna, verso Via del Corso - panoramio.jpg",
+      "caption": "Looking from Montecitorio towards Piazza Colonna",
+      "author": "Carlo Pelagalli",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "cancelleria-facade",
+      "palazzo": "cancelleria",
+      "file": "Palazzo della cancelleria, roma, 01.JPG",
+      "caption": "The long travertine front on the corner of Via del Pellegrino",
+      "author": "sailko",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "cancelleria-court",
+      "palazzo": "cancelleria",
+      "file": "Cortile, Palazzo della Cancelleria, Roma.jpg",
+      "caption": "The courtyard, with its reused granite columns",
+      "author": "Peter1936F",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "cancelleria-court-print",
+      "palazzo": "cancelleria",
+      "file": "Cortile del Palazzo della Cancelleria, disegno del Bramante, RP-F-F02060.jpg",
+      "caption": "The courtyard in an old print",
+      "author": "Rijksmuseum",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "cancelleria-engraving",
+      "palazzo": "cancelleria",
+      "file": "Calcografia degli edifizj di Roma 1779 (69608973).jpg",
+      "caption": "The palace in an engraving of 1779",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "altieri-facade",
+      "palazzo": "altieri",
+      "file": "Palazzo Altieri in Rome (1).jpg",
+      "caption": "Palazzo Altieri on Piazza del Gesù",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "altieri-court",
+      "palazzo": "altieri",
+      "file": "Pal Altieri - cortile del Gesù 1230201.JPG",
+      "caption": "The courtyard of honour, on the Piazza del Gesù side",
+      "author": "Lalupa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "altieri-court2",
+      "palazzo": "altieri",
+      "file": "Pal Altieri - da un cortile all'altro 1230195.JPG",
+      "caption": "Looking from one courtyard through to the other",
+      "author": "Lalupa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "altieri-print",
+      "palazzo": "altieri",
+      "file": "Altieri Palace in Rome (1650-1655) - Architects Giovanni Antonio De Rossi and Mattia De Rossi (40298652024).jpg",
+      "caption": "The palace in an old view",
+      "author": "Carlo Raso",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "borghese-facade",
+      "palazzo": "borghese",
+      "file": "Palais Borghèse - Rome (IT62) - 2021-08-29 - 4.jpg",
+      "caption": "Palazzo Borghese from the street",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "borghese-court",
+      "palazzo": "borghese",
+      "file": "Rione IV Campo Marzio, Roma, Italy - panoramio (1).jpg",
+      "caption": "The columned courtyard",
+      "author": "trolvag",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "borghese-fountain",
+      "palazzo": "borghese",
+      "file": "Roma. Fontana nel Cortile del Palazzo Borghese da Carlo Rainaldi, RP-F-F17036.jpg",
+      "caption": "A fountain in the courtyard, by Carlo Rainaldi, in an old photograph",
+      "author": "Rijksmuseum",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "borghese-print",
+      "palazzo": "borghese",
+      "file": "Borghese Palace in Rome (1605-1614) - Architect Flaminio Ponzio on plan perhaps by Vignola (22012202534).jpg",
+      "caption": "The palace in an old view",
+      "author": "Carlo Raso",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "valentini-facade",
+      "palazzo": "valentini",
+      "file": "Palazzo Valentini - Prefecture of Rome in 2025.02.jpg",
+      "caption": "Palazzo Valentini, the prefecture of Rome",
+      "author": "CAPTAIN RAJU",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "valentini-side",
+      "palazzo": "valentini",
+      "file": "Palazzo Valentini.JPG",
+      "caption": "The palace seen from the street, with Trajan’s Column behind",
+      "author": "LPLT",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "valentini-chia",
+      "palazzo": "valentini",
+      "file": "Palazzo Valentini - Flickr - Me in ME.jpg",
+      "caption": "Sandro Chia’s Aeneas and Anchises at the door",
+      "author": "Paul VanDerWerf",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "valentini-1849",
+      "palazzo": "valentini",
+      "file": "Palazzo Valentini 1849.jpg",
+      "caption": "The palace after the bombardment of Rome in 1849",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "giustizia-river",
+      "palazzo": "giustizia",
+      "file": "Cassatione Roma 2303-0695.jpg",
+      "caption": "The Palace of Justice from the Tiber",
+      "author": "Mozzihh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "giustizia-front",
+      "palazzo": "giustizia",
+      "file": "0 Palazzo di Giustizia - Tribunale di Sorveglianza - Rome.JPG",
+      "caption": "The main front on Piazza Cavour",
+      "author": "Jean-Pol Grandmont",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "giustizia-cicero",
+      "palazzo": "giustizia",
+      "file": "Cicero statue courthouse, Rome, Italy.jpg",
+      "caption": "One of the jurists on the ramps, the statue of Cicero",
+      "author": "Jebulon",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "civilta-facade",
+      "palazzo": "civilta",
+      "file": "2019-06 Roma (114).jpg",
+      "caption": "The Palazzo della Civiltà Italiana in EUR",
+      "author": "Marek Mróz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "civilta-statues",
+      "palazzo": "civilta",
+      "file": "20070611 Rome 09.jpg",
+      "caption": "Statues standing under the lowest arches",
+      "author": "Mark Ahsmann",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "civilta-dioscuri",
+      "palazzo": "civilta",
+      "file": "20161116 Eur - Palazzo civiltà italiana.jpg",
+      "caption": "One of the four equestrian groups by Morbiducci and Felci",
+      "author": "Dilorenzo.mario",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "civilta-building",
+      "palazzo": "civilta",
+      "file": "E42 in costruzione.jpg",
+      "caption": "The building site of the E42, with the palace going up",
+      "author": "Sentruper",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "capitolini-square",
+      "palazzo": "capitolini",
+      "file": "Piazza del Campidoglio Roma.jpg",
+      "caption": "Michelangelo’s square on the Capitol",
+      "author": "Jensens",
+      "license": "Public domain",
+      "license_url": "",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "capitolini-court",
+      "palazzo": "capitolini",
+      "file": "0 Cortile dei Conservatori - Musei Capitolini - Rome (1).JPG",
+      "caption": "The courtyard of the Palazzo dei Conservatori",
+      "author": "Jean-Pol Grandmont",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "capitolini-gallery",
+      "palazzo": "capitolini",
+      "file": "Musei Capitolini DSCF6743 02.jpg",
+      "caption": "A gallery of the Capitoline Museums",
+      "author": "Johnbod",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "art-capitolini-aurelius",
+      "palazzo": "capitolini",
+      "file": "0 Marcus Aurelius Exedra - Palazzo dei Conservatori - Musei Capitolini (1).jpg",
+      "caption": "The original equestrian Marcus Aurelius in the Exedra",
+      "author": "Unknown artist",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22",
+      "kind": "artwork"
+    },
+    {
+      "id": "art-capitolini-wolf",
+      "palazzo": "capitolini",
+      "file": "The Capitoline Wolf, Musei Capitolini, Rome (13840968834).jpg",
+      "caption": "The Capitoline Wolf",
+      "author": "Carole Raddato",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22",
+      "kind": "artwork"
+    },
+    {
+      "id": "senatorio-stair",
+      "palazzo": "senatorio",
+      "file": "Campidoglio (Palacio Senatorio) September 2015-1.jpg",
+      "caption": "Palazzo Senatorio and Michelangelo’s double stair",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "senatorio-proto",
+      "palazzo": "senatorio",
+      "file": "Campidoglio - pal senatorio Protomoteca PC080065.JPG",
+      "caption": "The Protomoteca hall inside the palace",
+      "author": "Lalupa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "senatorio-tabularium",
+      "palazzo": "senatorio",
+      "file": "Tabularium interieur.jpg",
+      "caption": "Inside the Tabularium, under the palace",
+      "author": "Tobiasvanderwal",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
+    },
+    {
+      "id": "senatorio-square",
+      "palazzo": "senatorio",
+      "file": "Palazzo Senatorio Piazza del Campidoglio 1 00186 Roma RM Italy (1).jpg",
+      "caption": "The palace from the square",
+      "author": "Spudgun67",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-22"
     }
   ]
 }

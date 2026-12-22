@@ -203,8 +203,13 @@ def map_svg(entries, mp, root="", selected=None, mini=False):
     W, H = 900, 600
     nums = {e["id"]: i + 1 for i, e in enumerate(entries)}
     pos = {}
+    far = {}
+    b = mp["bounds"]
     for e in entries:
         lon, lat = mp["palazzi"][e["id"]]
+        if lat < b["latMin"] - 0.004:
+            far[e["id"]] = True
+            lat = b["latMin"] + 0.0030
         pos[e["id"]] = list(_proj(mp, lon, lat, W, H))
     # nudge markers apart
     ids = list(pos)
@@ -248,11 +253,16 @@ def map_svg(entries, mp, root="", selected=None, mini=False):
     for e in entries:
         x, y = pos[e["id"]]
         cls = "mk open" if e["access"] == "open" else "mk closed"
+        if far.get(e["id"]):
+            cls += " far"
         if selected == e["id"]:
             cls += " sel"
         elif selected:
             cls += " faded"
         title = f'{e["title"]}: {e["visit"]}'
+        if far.get(e["id"]):
+            title += " (south of this map, in EUR)"
+            parts.append(f'<text class="map-off" x="{x:.1f}" y="{y+26:.1f}" text-anchor="middle">south of the map, in EUR</text>')
         ring = '<circle class="pulse" r="12"/>' if selected == e["id"] else ""
         parts.append(
             f'<a class="{cls}" data-id="{e["id"]}" href="{root}palazzi/{e["id"]}.html" '

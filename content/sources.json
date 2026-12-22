@@ -1019,6 +1019,402 @@
       "kind": "tourism-authority",
       "accessed": "2026-12-22",
       "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-quirinale",
+      "title": "Quirinal Palace",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Quirinal_Palace",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "quirinale-percorsi",
+      "title": "Visit the Palace – itineraries",
+      "publisher": "Presidenza della Repubblica",
+      "url": "https://palazzo.quirinale.it/visitapalazzo/percorsi_en.html",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-quirinale-visite",
+      "title": "Visite al Palazzo del Quirinale",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/en/events/visite-al-palazzo-del-quirinale",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-quirinale-en",
+      "title": "The Quirinale Palace and square",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/places/quirinale-palace-and-square",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "gac-quirinale",
+      "title": "The Quirinale Palace",
+      "publisher": "Quirinale Palace on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/vQUh4cHgFiNfnw",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "senato-madama-ground",
+      "title": "The Senate buildings – Palazzo Madama (Ground floor)",
+      "publisher": "Senato della Repubblica",
+      "url": "https://senato.it/node/26454/printable/print",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "senato-madama-margaret",
+      "title": "The “Madama” of Rome",
+      "publisher": "Senato della Repubblica",
+      "url": "https://senato.it/node/26358/printable/print",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "senato-madama-intro",
+      "title": "I Palazzi – Palazzo Madama",
+      "publisher": "Senato della Repubblica",
+      "url": "https://www.senato.it/relazioni-con-i-cittadini/palazzi/palazzo-madama/introduzione",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-madama-en",
+      "title": "Palazzo Madama (Seat of the Senate of the Republic)",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/node/1406",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-madama-de",
+      "title": "Palazzo Madama (sede del Senato della Repubblica Italiana)",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/de/node/1406",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "italia-madama",
+      "title": "Palazzo Madama",
+      "publisher": "Italia.it",
+      "url": "https://www.italia.it/en/lazio/rome/palazzo-madama",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-montecitorio",
+      "title": "Palazzo Montecitorio",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Montecitorio",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-chigi",
+      "title": "Palazzo Chigi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Chigi",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-cancelleria",
+      "title": "Palazzo della Cancelleria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_della_Cancelleria",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-cancelleria-en",
+      "title": "Palazzo della Cancelleria",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/places/palazzo-della-cancelleria",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-cancelleria-it",
+      "title": "Palazzo della Cancelleria",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-della-cancelleria",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-leonardo",
+      "title": "Leonardo da Vinci. Il genio e le invenzioni",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/node/74088",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cna-cancelleria",
+      "title": "Vatican allows a peek at historic palazzo in heart of Rome",
+      "publisher": "Catholic News Agency",
+      "url": "https://catholicnewsagency.com/amp/news/255371/vatican-announces-opening-of-palazzo-rich-in-history-in-heart-of-rome",
+      "kind": "magazine",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-altieri",
+      "title": "Palazzo Altieri",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Altieri",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-altieri-it",
+      "title": "Palazzo Altieri",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-altieri",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-altieri-es",
+      "title": "Palazzo Altieri",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/es/node/1718",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "ral-altieri",
+      "title": "Palazzo Altieri",
+      "publisher": "Rome Art Lover",
+      "url": "https://romeartlover.it/Vasi79.htm",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-borghese",
+      "title": "Palazzo Borghese",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Borghese",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-valentini",
+      "title": "Palazzo Valentini",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Valentini",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-valentini-en",
+      "title": "Ancient Roman Domus of Palazzo Valentini",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/en/places/ancient-roman-domus-palazzo-valentini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-valentini-news",
+      "title": "Domus Romane of Palazzo Valentini: the visiting experience",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/node/86456",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wir-valentini",
+      "title": "Domus Romane at Rome’s Palazzo Valentini",
+      "publisher": "Wanted in Rome",
+      "url": "https://www.wantedinrome.com/yellowpage/domus-romane-at-romes-palazzo-valentini.html",
+      "kind": "magazine",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-giustizia",
+      "title": "Palace of Justice, Rome",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Rome",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-giustizia-it",
+      "title": "Palazzo di Giustizia",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-di-giustizia",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-giustizia-en",
+      "title": "The Palace of Justice",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/places/palace-justice",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cass-fai",
+      "title": "Visite guidate al Palazzo di Giustizia a cura della Delegazione FAI di Roma",
+      "publisher": "Corte Suprema di Cassazione",
+      "url": "https://www.cortedicassazione.it/resources/cms/documents/Comunicato_evento_2122_marzo1.pdf",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cass-libro",
+      "title": "Pietro Curzio, Il palazzo della Cassazione",
+      "publisher": "Biblioteca centrale giuridica",
+      "url": "https://www.giustizia.it/giustizia/page/en/bcg_recensione_libro?contentId=BNA333947",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-civilta",
+      "title": "Palazzo della Civiltà Italiana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_della_Civilt%C3%A0_Italiana",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-civilta-it",
+      "title": "Palazzo della Civiltà Italiana",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-della-civilt%C3%A0-italiana",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "lvmh-civilta",
+      "title": "Fendi inaugurates new headquarters in Rome",
+      "publisher": "LVMH",
+      "url": "https://www.lvmh.com/news-documents/news/fendi-inaugurates-new-headquarters-in-rome/",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "immob-civilta",
+      "title": "Exploring Fendi’s Headquarters in Rome",
+      "publisher": "Immobiliare.it",
+      "url": "https://www.immobiliare.it/news/en/living-in/rome/exploring-fendis-headquarters-in-rome-where-palazzo-della-civilta-italiana-stands-339181/",
+      "kind": "magazine",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-capitoline",
+      "title": "Capitoline Museums",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Capitoline_Museums",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-campidoglio",
+      "title": "Piazza del Campidoglio",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Piazza_del_Campidoglio",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "mc-senatorio",
+      "title": "Palazzo Senatorio",
+      "publisher": "Musei Capitolini",
+      "url": "https://museicapitolini.org/en/node/2483",
+      "kind": "museum",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "mc-tabularium",
+      "title": "Il Tabularium",
+      "publisher": "Musei Capitolini",
+      "url": "https://www.museicapitolini.org/sites/default/files/storage/original/application/6286dd05266849ef85e0d20f542c6e26.pdf",
+      "kind": "museum",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-senatorio-en",
+      "title": "Palazzo Senatorio",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/places/palazzo-senatorio",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-senatorio-visit",
+      "title": "Palazzo Senatorio – visiting",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/node/1388",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "uw-campidoglio",
+      "title": "Campidoglio",
+      "publisher": "University of Washington Honors Program in Rome",
+      "url": "https://depts.washington.edu/hrome/Authors/sariah/Campidoglio/243/pub_zbpage_view.html",
+      "kind": "study-guide",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-madama",
+      "title": "Palazzo Madama, Rome",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Madama,_Rome",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
     }
   ]
 }
