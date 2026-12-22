@@ -1,12 +1,12 @@
 # Research backlog
 
-## Written (8)
+## Written (12)
 
-Barberini, Doria Pamphilj, Altemps, Spada, Farnese, Colonna, Pamphilj (Piazza Navona), della Consulta.
+Barberini, Doria Pamphilj, Altemps, Spada, Farnese, Colonna, Pamphilj (Piazza Navona), della Consulta, Corsini, Venezia, Massimo alle Terme, Braschi.
 
 ## Proposed next (owner to confirm, add or cut)
 
-Massimo alle Terme, Braschi, Corsini, the Capitoline palaces, Venezia, Valentini, Quirinale, Madama, Montecitorio, Chigi, Cancelleria, Altieri, Borghese, Palazzo di Giustizia, Palazzo della Civiltà Italiana.
+The Capitoline palaces, Valentini, Quirinale, Madama, Montecitorio, Chigi, Cancelleria, Altieri, Borghese, Palazzo di Giustizia, Palazzo della Civiltà Italiana.
 
 ## Access findings gathered so far (unverified, search excerpts only)
 

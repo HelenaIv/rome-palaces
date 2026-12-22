@@ -290,7 +290,7 @@ def build_index(entries, mp):
 <section class="section" id="timeline">
   <div class="sec-head">
     {eyebrow("The timeline")}
-    <h2>Five centuries of building</h2>
+    <h2>Six centuries of building</h2>
     <p class="lede">Each bar covers the dates the sources give. Dots mark events, orange ones are dated differently by different sources, and a hollow dot is the alternative date.</p>
   </div>
   <div class="tl-wrap">{art.timeline_html(entries)}

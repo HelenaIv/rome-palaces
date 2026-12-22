@@ -38,7 +38,7 @@ Visit types: Regular opening, Booked guided tours, Limited days, Special program
 
 ## Current state (2026-12-21)
 
-- 8 entries written: Barberini, Doria Pamphilj, Altemps, Spada (open); Farnese (booked tours), Colonna (limited days); Pamphilj on Piazza Navona and della Consulta (not open).
+- 12 entries written: Barberini, Doria Pamphilj, Altemps, Spada, Corsini, Venezia, Massimo alle Terme, Braschi (open); Farnese (booked tours), Colonna (limited days); Pamphilj on Piazza Navona and della Consulta (not open). Added 2026-12-22: Corsini, Venezia, Massimo, Braschi, each with photos, map point, plan and sources. Photo method: query the Commons API from a Commons page in the built-in browser (fetch with origin=*), render a contact sheet, pick, then read author and licence from the API.
 - 73 sources registered, all consulted through search-result excerpts only. No source has been read in full, so every entry is `needs_source_check` and `needs_field_check`.
 - Validator and build pass. The filter page was tested in a headless browser.
 - Redesigned with its own Rome identity (see Design): animated hero drawing, schematic map, timeline of dated events (`events:` in each entry), anatomy stepper, families/architects relations diagram, certainty ladder.
@@ -75,7 +75,7 @@ This is a storytelling guide, not a research paper. Tell the story of each palaz
 
 ## Update 2026-12-21 (stories and photos)
 
-- All eight entries are now written as stories: why the palace was built, who owned it, what happened, what is inside. No hours, no draft wording, no caveats. Barberini was the model; Spada, Farnese, Colonna, Doria Pamphilj, Pamphilj (Navona), Consulta and Altemps follow it. Facts are still cited in the "Evidence behind the numbers" and "Sources" accordions.
+- All twelve entries are now written as stories: why the palace was built, who owned it, what happened, what is inside. No hours, no draft wording, no caveats. Barberini was the model; Spada, Farnese, Colonna, Doria Pamphilj, Pamphilj (Navona), Consulta and Altemps follow it. Facts are still cited in the "Evidence behind the numbers" and "Sources" accordions.
 - Photos were chosen by looking at contact sheets in the built-in browser (Commons categories, Unsplash for Barberini). `content/photos.json` holds 65 entries; Commons licences were read from the API. Photos are hot-linked, never reused from Karnak.
 - Timeline: only construction-era events are listed so every dot sits inside 1450–1800 (`scripts/art.py`).
 - Still open: the other palazzi from `docs/RESEARCH_BACKLOG.md`, map coordinates (only Spada and Farnese checked), more photos of the art inside (Barberini gallery, Doria Pamphilj, Colonna).

@@ -1,853 +1,1024 @@
 {
- "version": 1,
- "updated": "2026-12-21",
- "note": "Every story links to the pages it draws on.",
- "sources": [
-  {
-   "id": "bc-barberini",
-   "title": "Palazzo Barberini",
-   "publisher": "Gallerie Nazionali Barberini Corsini",
-   "url": "https://www.barberinicorsini.org/en/palazzo/palazzo-barberini/",
-   "kind": "museum",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "mnr-altemps",
-   "title": "Palazzo Altemps",
-   "publisher": "Museo Nazionale Romano",
-   "url": "https://museonazionaleromano.beniculturali.it/en/palazzo-altemps/",
-   "kind": "museum",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "cultura-altemps",
-   "title": "Museo nazionale romano – Palazzo Altemps",
-   "publisher": "Ministero della Cultura",
-   "url": "https://cultura.gov.it/luogo/museo-nazionale-romano-palazzo-altemps",
-   "kind": "ministry",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "gspada-collection",
-   "title": "The collection",
-   "publisher": "Galleria Spada",
-   "url": "https://galleriaspada.cultura.gov.it/en/the-collection/",
-   "kind": "museum",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "gspada-guide",
-   "title": "Galleria Spada visitor guide (English, 2025)",
-   "publisher": "Galleria Spada",
-   "url": "https://galleriaspada.cultura.gov.it/wp-content/uploads/2025/04/Galleria-Spada-ENG-2025.pdf",
-   "kind": "museum",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "cc-consulta-en",
-   "title": "Palazzo della Consulta",
-   "publisher": "Corte costituzionale",
-   "url": "https://www.cortecostituzionale.it/contenuti/istituzioni/palazzo-en",
-   "kind": "institution",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "cc-consulta-it",
-   "title": "Il palazzo",
-   "publisher": "Corte costituzionale",
-   "url": "https://www.cortecostituzionale.it/contenuti/rapporti-cittadini/storia-palazzo",
-   "kind": "institution",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "cc-consulta-home",
-   "title": "Il palazzo della Consulta",
-   "publisher": "Corte costituzionale",
-   "url": "https://www.cortecostituzionale.it/conoscerelacorte/il-palazzo-della-consulta.html",
-   "kind": "institution",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "cc-building",
-   "title": "A Building and a Court",
-   "publisher": "Corte costituzionale",
-   "url": "https://www.cortecostituzionale.it/contenuti/istituzioni/un-palazzo-una-corte-EN",
-   "kind": "institution",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "cc-visits-2026",
-   "title": "Press release of 24 April 2026: visits to Palazzo della Consulta for the Court’s 70 years",
-   "publisher": "Corte costituzionale",
-   "url": "https://www.cortecostituzionale.it/uploads/release/69eb78a267fe0.pdf",
-   "kind": "institution",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "rl-doria",
-   "title": "Palazzo Doria Pamphilj (Casa Museo)",
-   "publisher": "Regione Lazio",
-   "url": "https://regione.lazio.it/sites/default/files/2021-03/Casa-Museo-Palazzo-doria-panphili.pdf",
-   "kind": "regional-government",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wmf-farnese",
-   "title": "Carracci Gallery at the Palazzo Farnese",
-   "publisher": "World Monuments Fund",
-   "url": "https://wmf.org/node/13880",
-   "kind": "heritage-ngo",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-barberini-en",
-   "title": "Palazzo Barberini",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/palazzo-barberini",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-barberini-it",
-   "title": "Palazzo Barberini (Italian page, photo captions)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/it/luoghi/palazzo-barberini",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-barberini-it-node",
-   "title": "Palazzo Barberini (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/it/node/1434",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-barberini-de",
-   "title": "Galleria Nazionale d’Arte Antica – Palazzo Barberini (German page)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/de/node/110",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-gnaa-it",
-   "title": "Galleria Nazionale d’Arte Antica in Palazzo Barberini (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/it/luoghi/galleria-nazionale-darte-antica-palazzo-barberini",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-doria-en",
-   "title": "Doria Pamphilij palace",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/doria-pamphilij-palace",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-doria-it",
-   "title": "Palazzo Doria Pamphilj (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/it/luoghi/palazzo-doria-pamphilj",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-altemps-en",
-   "title": "Altemps Palace",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/en/places/altemps-palace",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-spada-en",
-   "title": "Palazzo Spada",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/palazzo-spada",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-spada-it",
-   "title": "Palazzo Spada (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/it/node/1393",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-farnese-en",
-   "title": "Palazzo Farnese (visits)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/node/1435",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-farnese-places-en",
-   "title": "Palazzo Farnese",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/palazzo-farnese",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-farnese-it",
-   "title": "Palazzo Farnese (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/it/luoghi/palazzo-farnese",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-farnese-fr",
-   "title": "Palais Farnèse (French)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/fr/places/palais-farn%C3%A8se",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-colonna-en",
-   "title": "The Colonna Gallery",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/colonna-gallery",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-colonna-node",
-   "title": "The Colonna Gallery (establishment)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/node/131",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-colonna-it",
-   "title": "Galleria Colonna (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/it/luoghi/galleria-colonna",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-pamphilj-en",
-   "title": "Palazzo Pamphilj",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/palazzo-pamphilj",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-pamphilj-it",
-   "title": "Palazzo Pamphilj (Italian)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/it/luoghi/palazzo-pamphilj",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-pamphilj-de",
-   "title": "Palast Pamphilj (German)",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://www.turismoroma.it/de/places/palast-pamphilj",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tr-consulta-en",
-   "title": "Consulta Palace",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/node/1424",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-barberini",
-   "title": "Palazzo Barberini",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Barberini_Palace",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-spada",
-   "title": "Palazzo Spada",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_Spada",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-galleria-spada",
-   "title": "Galleria Spada",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Galleria_Spada",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-colonna",
-   "title": "Palazzo Colonna",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.com/wiki/Colonna_Palace",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-pamphilj",
-   "title": "Palazzo Pamphilj",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_Pamphilj",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-consulta",
-   "title": "Palazzo della Consulta",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_della_Consulta",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "commons-barberini",
-   "title": "Roma – Palazzo Barberini (image caption)",
-   "publisher": "Wikimedia Commons",
-   "url": "https://wikipedia.com/wiki/File:Roma_-_Palazzo_Barberini_%2842878420251%29.jpg",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "artsandculture-farnese",
-   "title": "Palazzo Farnese",
-   "publisher": "Google Arts & Culture",
-   "url": "https://artsandculture.google.com/entity/m01vg9f",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "doaj-doria",
-   "title": "Bulletin du Centre de recherche du château de Versailles (Jan 2011), article on the Doria Pamphilj gallery",
-   "publisher": "Directory of Open Access Journals",
-   "url": "https://doaj.org/article/433a70999fb74afe8bd7082d067f2be0",
-   "kind": "journal-abstract",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "arte-farnese",
-   "title": "Palazzo Farnese",
-   "publisher": "arte.it",
-   "url": "https://arte.it/art-guide/rome/must-see/monument/palazzo-farnese-327",
-   "kind": "art-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "arte-altemps",
-   "title": "National Roman Museum Palazzo Altemps",
-   "publisher": "arte.it",
-   "url": "https://arte.it/location/national-roman-museum-palazzo-altemps-35",
-   "kind": "art-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "arte-altemps-guide",
-   "title": "National Roman Museum Palazzo Altemps (address)",
-   "publisher": "arte.it",
-   "url": "https://www.arte.it/art-guide/roma/must-see/museum/national-roman-museum-palazzo-altemps-35",
-   "kind": "art-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "italia-colonna",
-   "title": "Galleria Colonna museum and pinacoteca",
-   "publisher": "italia.it (national tourism portal)",
-   "url": "https://www.italia.it/en/lazio/roma/museums/gallery-column-museum-and-pinacoteca",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "avoc-altemps",
-   "title": "Palazzo Altemps",
-   "publisher": "A View on Cities",
-   "url": "https://aviewoncities.com/rome/palazzo-altemps",
-   "kind": "secondary-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "avoc-doria",
-   "title": "Palazzo Doria Pamphilj",
-   "publisher": "A View on Cities",
-   "url": "https://aviewoncities.com/rome/palazzo-doria-pamphilj",
-   "kind": "secondary-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "ahs-altemps",
-   "title": "Palazzo Altemps: Renaissance Palace and Museum of Ancient Sculpture",
-   "publisher": "Ancient History Sites",
-   "url": "https://www.ancient-history-sites.com/?p=237357",
-   "kind": "secondary-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "ahs-pamphilj",
-   "title": "Palazzo Pamphilj: A Baroque Family Palace in Rome",
-   "publisher": "Ancient History Sites",
-   "url": "https://www.ancient-history-sites.com/sites/palazzo-pamphilj/",
-   "kind": "secondary-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "frommers-doria",
-   "title": "Galleria Doria Pamphilj",
-   "publisher": "Frommer’s",
-   "url": "https://www.frommers.com/destinations/rome/attractions/galleria-doria-pamphilj",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "frommers-spada",
-   "title": "Palazzo Spada / Galleria Spada",
-   "publisher": "Frommer’s",
-   "url": "https://www.frommers.com/destinations/rome/attractions/palazzo-spada",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "lonely-farnese",
-   "title": "Palazzo Farnese",
-   "publisher": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/italy/rome/centro-storico/attractions/palazzo-farnese/a/poi-sig/389425/1321003",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "lonely-farnese-poi",
-   "title": "Palazzo Farnese",
-   "publisher": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/points-of-interest/palazzo-farnese/389425",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "lonely-pamphilj",
-   "title": "Palazzo Pamphilj",
-   "publisher": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/pois/1334411",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "aaa-farnese",
-   "title": "Farnese Palace (Palazzo Farnese)",
-   "publisher": "AAA TripCanvas",
-   "url": "https://ww1.aaa.com/tripcanvas/attraction/farnese-palace-palazzo-farnese-VA9935",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "aaa-pamphilj",
-   "title": "Pamphilj Palace (Palazzo Pamphilj)",
-   "publisher": "AAA TripCanvas",
-   "url": "https://ww1.aaa.com/tripcanvas/attraction/pamphilj-palace-palazzo-pamphilj-VA27815",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "sygic-farnese",
-   "title": "Farnese Palace",
-   "publisher": "Sygic Travel",
-   "url": "https://travel.sygic.com/en/poi/farnese-palace-poi:777",
-   "kind": "travel-database",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "summerinitaly-pamphilj",
-   "title": "Palazzo Pamphilj",
-   "publisher": "Summer in Italy",
-   "url": "https://www.summerinitaly.com/guide/palazzo-pamphilj",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "through-eternity",
-   "title": "The Best Palaces in Rome",
-   "publisher": "Through Eternity",
-   "url": "https://www.througheternity.com/rome/best-palaces-in-rome-you-need-to-visit",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "collector-rome",
-   "title": "7 Most Impressive Villas and Palaces to Visit in Rome",
-   "publisher": "TheCollector",
-   "url": "https://www.thecollector.com/7-most-impressive-villas-and-palaces-to-visit-in-rome",
-   "kind": "magazine",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "hellotickets-palaces",
-   "title": "17 Best Palaces in Rome",
-   "publisher": "Hellotickets",
-   "url": "https://hellotickets.com/en-en/italy/rome/best-palaces/sc-124-4366",
-   "kind": "ticket-reseller",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "italyplanner-palaces",
-   "title": "Rome Secret Palaces Open to Public",
-   "publisher": "Italy Planner",
-   "url": "https://italyplanner.com/rome-secret-palaces-open.html",
-   "kind": "secondary-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "romeing-palazzi",
-   "title": "The best of Rome’s palazzi and their artistic masterpieces",
-   "publisher": "Romeing",
-   "url": "https://www.romeing.it/?p=89901",
-   "kind": "secondary-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "timeout-colonna",
-   "title": "Galleria Colonna",
-   "publisher": "Time Out Rome",
-   "url": "https://www.timeout.com/rome/museums/palazzo-colonna",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "ticketone-colonna",
-   "title": "Galleria Colonna",
-   "publisher": "TicketOne",
-   "url": "https://www.ticketone.it/en/artist/galleria-colonna/",
-   "kind": "ticket-reseller",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "freewalking-museums",
-   "title": "Rome essential museums guide",
-   "publisher": "Free Walking Tour",
-   "url": "https://freewalkingtour.com/blog/rome-essential-museums-guide/",
-   "kind": "tour-operator",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "walksinsiderome-galleries",
-   "title": "Five Must-See Galleries and Museums in Rome",
-   "publisher": "Walks Inside Rome",
-   "url": "https://www.walksinsiderome.com/blog/galleries-museums-rome/",
-   "kind": "tour-operator",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "tripadvisor-colonna",
-   "title": "Palazzo Colonna",
-   "publisher": "Tripadvisor",
-   "url": "https://www.tripadvisor.com/--d246088.html",
-   "kind": "review-site",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "fiveable-palaces",
-   "title": "Italian Renaissance palaces (study guide)",
-   "publisher": "Fiveable",
-   "url": "https://fiveable.me/history-of-architecture/unit-5/italian-renaissance-palaces/study-guide/ErAclhCX8JQLSuYg",
-   "kind": "study-guide",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "encyclopedia-palaces",
-   "title": "Palaces and Townhouses",
-   "publisher": "Encyclopedia.com",
-   "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/palaces-and-townhouses",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "smarthistory-rucellai",
-   "title": "Palazzo Rucellai",
-   "publisher": "Smarthistory",
-   "url": "https://smarthistory.org/?p=1526",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "wp-loggia",
-   "title": "Loggia",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Loggia",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "search-result excerpt only"
-  },
-  {
-   "id": "ias-barberini",
-   "title": "The birthday of a palazzo: on 18 December 1625 Maffeo Barberini bought land on the Quirinal Hill",
-   "publisher": "Italian Art Society",
-   "url": "https://www.italianartsociety.org/2017/12/the-birthday-of-a-palazzo-on-18-december-1625-maffeo-barberini-or-pope-urban-viii-purchased-some-land-on-the-quirinale-hill-of-rome/",
-   "kind": "art-guide",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "wp-providence",
-   "title": "Allegory of Divine Providence and Barberini Power",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Allegory_of_Divine_Providence_and_Barberini_Power",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "uw-divine-nepotism",
-   "title": "Divine Nepotism",
-   "publisher": "University of Washington Honors Program in Rome",
-   "url": "https://depts.washington.edu/hrome/Authors/lmschultz/ApolloandtheChariotoftheSun/229/pub_zbpage_view.html",
-   "kind": "study-guide",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "timeout-barberini",
-   "title": "Palazzo Barberini – Galleria Nazionale d’Arte Antica",
-   "publisher": "Time Out Rome",
-   "url": "https://www.timeout.com/rome/museums/palazzo-barberini-galleria-nazionale-darte-antica",
-   "kind": "review-site",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "lp-barberini",
-   "title": "Galleria Nazionale d’Arte Antica: Palazzo Barberini",
-   "publisher": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/pois/389847",
-   "kind": "travel-guide",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "mic-barberini",
-   "title": "Gallerie nazionali di arte antica – Palazzo Barberini",
-   "publisher": "Ministero della Cultura",
-   "url": "https://cultura.gov.it/luogo/gallerie-nazionali-di-arte-antica-palazzo-barberini",
-   "kind": "ministry",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "tr-gnaa-fr",
-   "title": "La Galerie nationale d’art ancien – Palais Barberini",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/fr/node/110",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "tr-gnaa-en",
-   "title": "The Galleria Nazionale di Arte Antica – Palazzo Barberini",
-   "publisher": "Turismo Roma (Roma Capitale)",
-   "url": "https://turismoroma.it/en/places/galleria-nazionale-di-arte-antica-palazzo-barberini",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "burlington-urban",
-   "title": "Urban VIII and the Barberini",
-   "publisher": "The Burlington Magazine",
-   "url": "https://www.burlington.org.uk/archive/article/urban-viii-and-the-barberini",
-   "kind": "magazine",
-   "accessed": "2026-12-21",
-   "consulted": "page text"
-  },
-  {
-   "id": "wp-farnese",
-   "title": "Palazzo Farnese",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_Farnese",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "wp-farnese-gallery",
-   "title": "Farnese Gallery",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Farnese_Gallery",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "wp-palazzo-doria",
-   "title": "Palazzo Doria Pamphilj",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_Doria_Pamphilj",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "wp-galleria-doria",
-   "title": "Galleria Doria Pamphilj",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Galleria_Doria_Pamphilj",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "wp-altemps",
-   "title": "Palazzo Altemps",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_Altemps",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "mnr-altemps-palace",
-   "title": "The Palace",
-   "publisher": "Museo Nazionale Romano",
-   "url": "https://museonazionaleromano.beniculturali.it/en/?p=3684",
-   "kind": "museum",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "lp-colonna",
-   "title": "Palazzo Colonna",
-   "publisher": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/points-of-interest/palazzo-colonna/389845",
-   "kind": "guide",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "tr-altemps-node",
-   "title": "Palazzo Altemps",
-   "publisher": "Turismo Roma",
-   "url": "https://turismoroma.it/en/node/1459",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "wp-gnaa",
-   "title": "Galleria Nazionale d’Arte Antica",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Galleria_Nazionale_d%27Arte_Antica",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "wp-palazzo-corsini",
-   "title": "Palazzo Corsini (Rome)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Palazzo_Corsini,_Rome",
-   "kind": "reference",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "cultura-gnaa-corsini",
-   "title": "Gallerie nazionali di Arte Antica – Galleria Corsini",
-   "publisher": "Ministero della Cultura",
-   "url": "https://cultura.gov.it/luogo/gallerie-nazionali-di-arte-antica-galleria-corsini",
-   "kind": "museum",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  },
-  {
-   "id": "tr-corsini-it",
-   "title": "Galleria Nazionale d’Arte Antica in Palazzo Corsini",
-   "publisher": "Turismo Roma",
-   "url": "https://turismoroma.it/it/luoghi/galleria-nazionale-darte-antica-palazzo-corsini",
-   "kind": "tourism-authority",
-   "accessed": "2026-12-21",
-   "consulted": "page summary"
-  }
- ]
+  "version": 1,
+  "updated": "2026-12-22",
+  "note": "Every story links to the pages it draws on.",
+  "sources": [
+    {
+      "id": "bc-barberini",
+      "title": "Palazzo Barberini",
+      "publisher": "Gallerie Nazionali Barberini Corsini",
+      "url": "https://www.barberinicorsini.org/en/palazzo/palazzo-barberini/",
+      "kind": "museum",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "mnr-altemps",
+      "title": "Palazzo Altemps",
+      "publisher": "Museo Nazionale Romano",
+      "url": "https://museonazionaleromano.beniculturali.it/en/palazzo-altemps/",
+      "kind": "museum",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cultura-altemps",
+      "title": "Museo nazionale romano – Palazzo Altemps",
+      "publisher": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/luogo/museo-nazionale-romano-palazzo-altemps",
+      "kind": "ministry",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "gspada-collection",
+      "title": "The collection",
+      "publisher": "Galleria Spada",
+      "url": "https://galleriaspada.cultura.gov.it/en/the-collection/",
+      "kind": "museum",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "gspada-guide",
+      "title": "Galleria Spada visitor guide (English, 2025)",
+      "publisher": "Galleria Spada",
+      "url": "https://galleriaspada.cultura.gov.it/wp-content/uploads/2025/04/Galleria-Spada-ENG-2025.pdf",
+      "kind": "museum",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cc-consulta-en",
+      "title": "Palazzo della Consulta",
+      "publisher": "Corte costituzionale",
+      "url": "https://www.cortecostituzionale.it/contenuti/istituzioni/palazzo-en",
+      "kind": "institution",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cc-consulta-it",
+      "title": "Il palazzo",
+      "publisher": "Corte costituzionale",
+      "url": "https://www.cortecostituzionale.it/contenuti/rapporti-cittadini/storia-palazzo",
+      "kind": "institution",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cc-consulta-home",
+      "title": "Il palazzo della Consulta",
+      "publisher": "Corte costituzionale",
+      "url": "https://www.cortecostituzionale.it/conoscerelacorte/il-palazzo-della-consulta.html",
+      "kind": "institution",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cc-building",
+      "title": "A Building and a Court",
+      "publisher": "Corte costituzionale",
+      "url": "https://www.cortecostituzionale.it/contenuti/istituzioni/un-palazzo-una-corte-EN",
+      "kind": "institution",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "cc-visits-2026",
+      "title": "Press release of 24 April 2026: visits to Palazzo della Consulta for the Court’s 70 years",
+      "publisher": "Corte costituzionale",
+      "url": "https://www.cortecostituzionale.it/uploads/release/69eb78a267fe0.pdf",
+      "kind": "institution",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "rl-doria",
+      "title": "Palazzo Doria Pamphilj (Casa Museo)",
+      "publisher": "Regione Lazio",
+      "url": "https://regione.lazio.it/sites/default/files/2021-03/Casa-Museo-Palazzo-doria-panphili.pdf",
+      "kind": "regional-government",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wmf-farnese",
+      "title": "Carracci Gallery at the Palazzo Farnese",
+      "publisher": "World Monuments Fund",
+      "url": "https://wmf.org/node/13880",
+      "kind": "heritage-ngo",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-barberini-en",
+      "title": "Palazzo Barberini",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/palazzo-barberini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-barberini-it",
+      "title": "Palazzo Barberini (Italian page, photo captions)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-barberini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-barberini-it-node",
+      "title": "Palazzo Barberini (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/it/node/1434",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-barberini-de",
+      "title": "Galleria Nazionale d’Arte Antica – Palazzo Barberini (German page)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/de/node/110",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-gnaa-it",
+      "title": "Galleria Nazionale d’Arte Antica in Palazzo Barberini (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/it/luoghi/galleria-nazionale-darte-antica-palazzo-barberini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-doria-en",
+      "title": "Doria Pamphilij palace",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/doria-pamphilij-palace",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-doria-it",
+      "title": "Palazzo Doria Pamphilj (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-doria-pamphilj",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-altemps-en",
+      "title": "Altemps Palace",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/en/places/altemps-palace",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-spada-en",
+      "title": "Palazzo Spada",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/palazzo-spada",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-spada-it",
+      "title": "Palazzo Spada (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/it/node/1393",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-farnese-en",
+      "title": "Palazzo Farnese (visits)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/node/1435",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-farnese-places-en",
+      "title": "Palazzo Farnese",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/palazzo-farnese",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-farnese-it",
+      "title": "Palazzo Farnese (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/it/luoghi/palazzo-farnese",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-farnese-fr",
+      "title": "Palais Farnèse (French)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/fr/places/palais-farn%C3%A8se",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-colonna-en",
+      "title": "The Colonna Gallery",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/colonna-gallery",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-colonna-node",
+      "title": "The Colonna Gallery (establishment)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/node/131",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-colonna-it",
+      "title": "Galleria Colonna (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/it/luoghi/galleria-colonna",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-pamphilj-en",
+      "title": "Palazzo Pamphilj",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/palazzo-pamphilj",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-pamphilj-it",
+      "title": "Palazzo Pamphilj (Italian)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/it/luoghi/palazzo-pamphilj",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-pamphilj-de",
+      "title": "Palast Pamphilj (German)",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://www.turismoroma.it/de/places/palast-pamphilj",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-consulta-en",
+      "title": "Consulta Palace",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/node/1424",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-barberini",
+      "title": "Palazzo Barberini",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barberini_Palace",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-spada",
+      "title": "Palazzo Spada",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Spada",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-galleria-spada",
+      "title": "Galleria Spada",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Galleria_Spada",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-colonna",
+      "title": "Palazzo Colonna",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.com/wiki/Colonna_Palace",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-pamphilj",
+      "title": "Palazzo Pamphilj",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Pamphilj",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-consulta",
+      "title": "Palazzo della Consulta",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_della_Consulta",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "commons-barberini",
+      "title": "Roma – Palazzo Barberini (image caption)",
+      "publisher": "Wikimedia Commons",
+      "url": "https://wikipedia.com/wiki/File:Roma_-_Palazzo_Barberini_%2842878420251%29.jpg",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "artsandculture-farnese",
+      "title": "Palazzo Farnese",
+      "publisher": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/entity/m01vg9f",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "doaj-doria",
+      "title": "Bulletin du Centre de recherche du château de Versailles (Jan 2011), article on the Doria Pamphilj gallery",
+      "publisher": "Directory of Open Access Journals",
+      "url": "https://doaj.org/article/433a70999fb74afe8bd7082d067f2be0",
+      "kind": "journal-abstract",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "arte-farnese",
+      "title": "Palazzo Farnese",
+      "publisher": "arte.it",
+      "url": "https://arte.it/art-guide/rome/must-see/monument/palazzo-farnese-327",
+      "kind": "art-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "arte-altemps",
+      "title": "National Roman Museum Palazzo Altemps",
+      "publisher": "arte.it",
+      "url": "https://arte.it/location/national-roman-museum-palazzo-altemps-35",
+      "kind": "art-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "arte-altemps-guide",
+      "title": "National Roman Museum Palazzo Altemps (address)",
+      "publisher": "arte.it",
+      "url": "https://www.arte.it/art-guide/roma/must-see/museum/national-roman-museum-palazzo-altemps-35",
+      "kind": "art-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "italia-colonna",
+      "title": "Galleria Colonna museum and pinacoteca",
+      "publisher": "italia.it (national tourism portal)",
+      "url": "https://www.italia.it/en/lazio/roma/museums/gallery-column-museum-and-pinacoteca",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "avoc-altemps",
+      "title": "Palazzo Altemps",
+      "publisher": "A View on Cities",
+      "url": "https://aviewoncities.com/rome/palazzo-altemps",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "avoc-doria",
+      "title": "Palazzo Doria Pamphilj",
+      "publisher": "A View on Cities",
+      "url": "https://aviewoncities.com/rome/palazzo-doria-pamphilj",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "ahs-altemps",
+      "title": "Palazzo Altemps: Renaissance Palace and Museum of Ancient Sculpture",
+      "publisher": "Ancient History Sites",
+      "url": "https://www.ancient-history-sites.com/?p=237357",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "ahs-pamphilj",
+      "title": "Palazzo Pamphilj: A Baroque Family Palace in Rome",
+      "publisher": "Ancient History Sites",
+      "url": "https://www.ancient-history-sites.com/sites/palazzo-pamphilj/",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "frommers-doria",
+      "title": "Galleria Doria Pamphilj",
+      "publisher": "Frommer’s",
+      "url": "https://www.frommers.com/destinations/rome/attractions/galleria-doria-pamphilj",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "frommers-spada",
+      "title": "Palazzo Spada / Galleria Spada",
+      "publisher": "Frommer’s",
+      "url": "https://www.frommers.com/destinations/rome/attractions/palazzo-spada",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "lonely-farnese",
+      "title": "Palazzo Farnese",
+      "publisher": "Lonely Planet",
+      "url": "https://www.lonelyplanet.com/italy/rome/centro-storico/attractions/palazzo-farnese/a/poi-sig/389425/1321003",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "lonely-farnese-poi",
+      "title": "Palazzo Farnese",
+      "publisher": "Lonely Planet",
+      "url": "https://www.lonelyplanet.com/points-of-interest/palazzo-farnese/389425",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "lonely-pamphilj",
+      "title": "Palazzo Pamphilj",
+      "publisher": "Lonely Planet",
+      "url": "https://www.lonelyplanet.com/pois/1334411",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "aaa-farnese",
+      "title": "Farnese Palace (Palazzo Farnese)",
+      "publisher": "AAA TripCanvas",
+      "url": "https://ww1.aaa.com/tripcanvas/attraction/farnese-palace-palazzo-farnese-VA9935",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "aaa-pamphilj",
+      "title": "Pamphilj Palace (Palazzo Pamphilj)",
+      "publisher": "AAA TripCanvas",
+      "url": "https://ww1.aaa.com/tripcanvas/attraction/pamphilj-palace-palazzo-pamphilj-VA27815",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "sygic-farnese",
+      "title": "Farnese Palace",
+      "publisher": "Sygic Travel",
+      "url": "https://travel.sygic.com/en/poi/farnese-palace-poi:777",
+      "kind": "travel-database",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "summerinitaly-pamphilj",
+      "title": "Palazzo Pamphilj",
+      "publisher": "Summer in Italy",
+      "url": "https://www.summerinitaly.com/guide/palazzo-pamphilj",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "through-eternity",
+      "title": "The Best Palaces in Rome",
+      "publisher": "Through Eternity",
+      "url": "https://www.througheternity.com/rome/best-palaces-in-rome-you-need-to-visit",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "collector-rome",
+      "title": "7 Most Impressive Villas and Palaces to Visit in Rome",
+      "publisher": "TheCollector",
+      "url": "https://www.thecollector.com/7-most-impressive-villas-and-palaces-to-visit-in-rome",
+      "kind": "magazine",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "hellotickets-palaces",
+      "title": "17 Best Palaces in Rome",
+      "publisher": "Hellotickets",
+      "url": "https://hellotickets.com/en-en/italy/rome/best-palaces/sc-124-4366",
+      "kind": "ticket-reseller",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "italyplanner-palaces",
+      "title": "Rome Secret Palaces Open to Public",
+      "publisher": "Italy Planner",
+      "url": "https://italyplanner.com/rome-secret-palaces-open.html",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "romeing-palazzi",
+      "title": "The best of Rome’s palazzi and their artistic masterpieces",
+      "publisher": "Romeing",
+      "url": "https://www.romeing.it/?p=89901",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "timeout-colonna",
+      "title": "Galleria Colonna",
+      "publisher": "Time Out Rome",
+      "url": "https://www.timeout.com/rome/museums/palazzo-colonna",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "ticketone-colonna",
+      "title": "Galleria Colonna",
+      "publisher": "TicketOne",
+      "url": "https://www.ticketone.it/en/artist/galleria-colonna/",
+      "kind": "ticket-reseller",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "freewalking-museums",
+      "title": "Rome essential museums guide",
+      "publisher": "Free Walking Tour",
+      "url": "https://freewalkingtour.com/blog/rome-essential-museums-guide/",
+      "kind": "tour-operator",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "walksinsiderome-galleries",
+      "title": "Five Must-See Galleries and Museums in Rome",
+      "publisher": "Walks Inside Rome",
+      "url": "https://www.walksinsiderome.com/blog/galleries-museums-rome/",
+      "kind": "tour-operator",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tripadvisor-colonna",
+      "title": "Palazzo Colonna",
+      "publisher": "Tripadvisor",
+      "url": "https://www.tripadvisor.com/--d246088.html",
+      "kind": "review-site",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "fiveable-palaces",
+      "title": "Italian Renaissance palaces (study guide)",
+      "publisher": "Fiveable",
+      "url": "https://fiveable.me/history-of-architecture/unit-5/italian-renaissance-palaces/study-guide/ErAclhCX8JQLSuYg",
+      "kind": "study-guide",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "encyclopedia-palaces",
+      "title": "Palaces and Townhouses",
+      "publisher": "Encyclopedia.com",
+      "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/palaces-and-townhouses",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "smarthistory-rucellai",
+      "title": "Palazzo Rucellai",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/?p=1526",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-loggia",
+      "title": "Loggia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Loggia",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "ias-barberini",
+      "title": "The birthday of a palazzo: on 18 December 1625 Maffeo Barberini bought land on the Quirinal Hill",
+      "publisher": "Italian Art Society",
+      "url": "https://www.italianartsociety.org/2017/12/the-birthday-of-a-palazzo-on-18-december-1625-maffeo-barberini-or-pope-urban-viii-purchased-some-land-on-the-quirinale-hill-of-rome/",
+      "kind": "art-guide",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "wp-providence",
+      "title": "Allegory of Divine Providence and Barberini Power",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Allegory_of_Divine_Providence_and_Barberini_Power",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "uw-divine-nepotism",
+      "title": "Divine Nepotism",
+      "publisher": "University of Washington Honors Program in Rome",
+      "url": "https://depts.washington.edu/hrome/Authors/lmschultz/ApolloandtheChariotoftheSun/229/pub_zbpage_view.html",
+      "kind": "study-guide",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "timeout-barberini",
+      "title": "Palazzo Barberini – Galleria Nazionale d’Arte Antica",
+      "publisher": "Time Out Rome",
+      "url": "https://www.timeout.com/rome/museums/palazzo-barberini-galleria-nazionale-darte-antica",
+      "kind": "review-site",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "lp-barberini",
+      "title": "Galleria Nazionale d’Arte Antica: Palazzo Barberini",
+      "publisher": "Lonely Planet",
+      "url": "https://www.lonelyplanet.com/pois/389847",
+      "kind": "travel-guide",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "mic-barberini",
+      "title": "Gallerie nazionali di arte antica – Palazzo Barberini",
+      "publisher": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/luogo/gallerie-nazionali-di-arte-antica-palazzo-barberini",
+      "kind": "ministry",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "tr-gnaa-fr",
+      "title": "La Galerie nationale d’art ancien – Palais Barberini",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/fr/node/110",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "tr-gnaa-en",
+      "title": "The Galleria Nazionale di Arte Antica – Palazzo Barberini",
+      "publisher": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/en/places/galleria-nazionale-di-arte-antica-palazzo-barberini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "burlington-urban",
+      "title": "Urban VIII and the Barberini",
+      "publisher": "The Burlington Magazine",
+      "url": "https://www.burlington.org.uk/archive/article/urban-viii-and-the-barberini",
+      "kind": "magazine",
+      "accessed": "2026-12-21",
+      "consulted": "page text"
+    },
+    {
+      "id": "wp-farnese",
+      "title": "Palazzo Farnese",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Farnese",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-farnese-gallery",
+      "title": "Farnese Gallery",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Farnese_Gallery",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-palazzo-doria",
+      "title": "Palazzo Doria Pamphilj",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Doria_Pamphilj",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-galleria-doria",
+      "title": "Galleria Doria Pamphilj",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Galleria_Doria_Pamphilj",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-altemps",
+      "title": "Palazzo Altemps",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Altemps",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "mnr-altemps-palace",
+      "title": "The Palace",
+      "publisher": "Museo Nazionale Romano",
+      "url": "https://museonazionaleromano.beniculturali.it/en/?p=3684",
+      "kind": "museum",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "lp-colonna",
+      "title": "Palazzo Colonna",
+      "publisher": "Lonely Planet",
+      "url": "https://www.lonelyplanet.com/points-of-interest/palazzo-colonna/389845",
+      "kind": "guide",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-altemps-node",
+      "title": "Palazzo Altemps",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/node/1459",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-gnaa",
+      "title": "Galleria Nazionale d’Arte Antica",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Galleria_Nazionale_d%27Arte_Antica",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "wp-palazzo-corsini",
+      "title": "Palazzo Corsini (Rome)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Corsini,_Rome",
+      "kind": "reference",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "cultura-gnaa-corsini",
+      "title": "Gallerie nazionali di Arte Antica – Galleria Corsini",
+      "publisher": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/luogo/gallerie-nazionali-di-arte-antica-galleria-corsini",
+      "kind": "museum",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "tr-corsini-it",
+      "title": "Galleria Nazionale d’Arte Antica in Palazzo Corsini",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/it/luoghi/galleria-nazionale-darte-antica-palazzo-corsini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-21",
+      "consulted": "page summary"
+    },
+    {
+      "id": "bc-corsini",
+      "title": "Palazzo Corsini",
+      "publisher": "Gallerie Nazionali Barberini Corsini",
+      "url": "https://barberinicorsini.org/en/?p=60",
+      "kind": "museum",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-corsini-en",
+      "title": "Palazzo Corsini",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/places/palazzo-corsini",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "lincei-corsini",
+      "title": "The seat of the Academy",
+      "publisher": "Accademia Nazionale dei Lincei",
+      "url": "https://lincei.it/en/node/45",
+      "kind": "institution",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "coop-corsini",
+      "title": "Galleria Corsini",
+      "publisher": "CoopCulture",
+      "url": "https://www.coopculture.it/en/poi/galleria-corsini/",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "arte-corsini",
+      "title": "National Gallery of Ancient Art of Palazzo Corsini",
+      "publisher": "arte.it",
+      "url": "https://arte.it/art-guide/roma/must-see/museum/national-gallery-of-ancient-art-of-palazzo-corsini-19",
+      "kind": "art-guide",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-venezia",
+      "title": "Palazzo Venezia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Venezia",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "vive-venezia-foundation",
+      "title": "The foundation of the palace",
+      "publisher": "Ministero della Cultura (Vivi)",
+      "url": "https://vive.cultura.gov.it/en/palazzo-venezia/history/foundation-palace",
+      "kind": "ministry",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "vive-venezia-mappamondo",
+      "title": "Sala del Mappamondo",
+      "publisher": "Ministero della Cultura (Vivi)",
+      "url": "https://vive.cultura.gov.it/en/palazzo-venezia/what-see/sala-del-mappamondo",
+      "kind": "ministry",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "vive-venezia-mussolini",
+      "title": "The arrival of Benito Mussolini",
+      "publisher": "Ministero della Cultura (Vivi)",
+      "url": "https://vive.cultura.gov.it/en/palazzo-venezia/history/arrival-benito-mussolini",
+      "kind": "ministry",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "lex-venezia",
+      "title": "Palazzo Venezia",
+      "publisher": "Lex (Danish encyclopedia)",
+      "url": "https://lex.dk/Palazzo_Venezia",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "romeartlover-venezia",
+      "title": "Palazzo Venezia",
+      "publisher": "Rome Art Lover",
+      "url": "https://romeartlover.it/Palavene.html",
+      "kind": "secondary-guide",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-massimo",
+      "title": "National Roman Museum of Palazzo Massimo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Massimo_alle_Terme",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "mnr-massimo",
+      "title": "Palazzo Massimo",
+      "publisher": "Museo Nazionale Romano",
+      "url": "https://museonazionaleromano.beniculturali.it/en/?p=3711",
+      "kind": "museum",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-massimo-en",
+      "title": "National Roman Museum – Palazzo Massimo alle Terme",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/en/node/154",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-braschi",
+      "title": "Palazzo Braschi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Braschi",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "museodiroma-braschi",
+      "title": "History, architecture, decorations",
+      "publisher": "Museo di Roma",
+      "url": "https://museodiroma.it/en/node/6313",
+      "kind": "museum",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-braschi-en",
+      "title": "Palazzo Braschi",
+      "publisher": "Turismo Roma",
+      "url": "https://www.turismoroma.it/en/places/palazzo-braschi",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "wp-pasquino",
+      "title": "Pasquino",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pasquino",
+      "kind": "reference",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    },
+    {
+      "id": "tr-pasquino-it",
+      "title": "Pasquino",
+      "publisher": "Turismo Roma",
+      "url": "https://turismoroma.it/it/luoghi/pasquino",
+      "kind": "tourism-authority",
+      "accessed": "2026-12-22",
+      "consulted": "search-result excerpt only"
+    }
+  ]
 }

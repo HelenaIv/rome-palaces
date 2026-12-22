@@ -528,14 +528,14 @@ def _span(e):
     return min(yrs), max(yrs)
 
 
-def timeline_html(entries, y0=1450, y1=1800):
+def timeline_html(entries, y0=1400, y1=2000):
     rows = sorted(entries, key=lambda e: _span(e))
 
     def pct(y):
         return (y - y0) / (y1 - y0) * 100
 
     ticks = "".join(f'<span class="t{" first" if y == y0 else " last" if y == y1 else ""}" style="left:{pct(y):.2f}%">{y}</span>'
-                    for y in range(y0, y1 + 1, 50))
+                    for y in range(y0, y1 + 1, 100))
     out = [f'<div class="tl"><div class="tl-axis" aria-hidden="true"><i></i><span class="ticks">{ticks}</span></div>']
     for e in rows:
         lo, hi = _span(e)

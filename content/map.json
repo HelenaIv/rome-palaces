@@ -1,157 +1,173 @@
 {
- "note": "Schematic map: positions are approximate.",
- "bounds": {
-  "lonMin": 12.45,
-  "lonMax": 12.505,
-  "latMin": 41.886,
-  "latMax": 41.913
- },
- "river": [
-  [
-   12.4735,
-   41.913
+  "note": "Schematic map: positions are approximate.",
+  "bounds": {
+    "lonMin": 12.45,
+    "lonMax": 12.505,
+    "latMin": 41.886,
+    "latMax": 41.913
+  },
+  "river": [
+    [
+      12.4735,
+      41.913
+    ],
+    [
+      12.469,
+      41.9075
+    ],
+    [
+      12.465,
+      41.9035
+    ],
+    [
+      12.464,
+      41.9005
+    ],
+    [
+      12.4665,
+      41.8965
+    ],
+    [
+      12.4705,
+      41.893
+    ],
+    [
+      12.4745,
+      41.8906
+    ],
+    [
+      12.479,
+      41.8885
+    ],
+    [
+      12.483,
+      41.886
+    ]
   ],
-  [
-   12.469,
-   41.9075
+  "landmarks": [
+    {
+      "id": "stpeters",
+      "name": "St Peter’s",
+      "lon": 12.4539,
+      "lat": 41.9022
+    },
+    {
+      "id": "castel",
+      "name": "Castel Sant’Angelo",
+      "lon": 12.4663,
+      "lat": 41.9031
+    },
+    {
+      "id": "popolo",
+      "name": "Piazza del Popolo",
+      "lon": 12.4766,
+      "lat": 41.9108
+    },
+    {
+      "id": "steps",
+      "name": "Spanish Steps",
+      "lon": 12.4828,
+      "lat": 41.906
+    },
+    {
+      "id": "pantheon",
+      "name": "Pantheon",
+      "lon": 12.4769,
+      "lat": 41.8986
+    },
+    {
+      "id": "trevi",
+      "name": "Trevi Fountain",
+      "lon": 12.4833,
+      "lat": 41.9009
+    },
+    {
+      "id": "venezia",
+      "name": "Piazza Venezia",
+      "lon": 12.4823,
+      "lat": 41.8959
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "lon": 12.4922,
+      "lat": 41.8902
+    },
+    {
+      "id": "termini",
+      "name": "Termini station",
+      "lon": 12.5016,
+      "lat": 41.9009
+    },
+    {
+      "id": "isola",
+      "name": "Tiber Island",
+      "lon": 12.4776,
+      "lat": 41.8906
+    },
+    {
+      "id": "navona",
+      "name": "Piazza Navona",
+      "lon": 12.4731,
+      "lat": 41.8992,
+      "area": true
+    },
+    {
+      "id": "campo",
+      "name": "Campo de’ Fiori",
+      "lon": 12.4722,
+      "lat": 41.8956,
+      "area": true
+    }
   ],
-  [
-   12.465,
-   41.9035
-  ],
-  [
-   12.464,
-   41.9005
-  ],
-  [
-   12.4665,
-   41.8965
-  ],
-  [
-   12.4705,
-   41.893
-  ],
-  [
-   12.4745,
-   41.8906
-  ],
-  [
-   12.479,
-   41.8885
-  ],
-  [
-   12.483,
-   41.886
-  ]
- ],
- "landmarks": [
-  {
-   "id": "stpeters",
-   "name": "St Peter’s",
-   "lon": 12.4539,
-   "lat": 41.9022
-  },
-  {
-   "id": "castel",
-   "name": "Castel Sant’Angelo",
-   "lon": 12.4663,
-   "lat": 41.9031
-  },
-  {
-   "id": "popolo",
-   "name": "Piazza del Popolo",
-   "lon": 12.4766,
-   "lat": 41.9108
-  },
-  {
-   "id": "steps",
-   "name": "Spanish Steps",
-   "lon": 12.4828,
-   "lat": 41.906
-  },
-  {
-   "id": "pantheon",
-   "name": "Pantheon",
-   "lon": 12.4769,
-   "lat": 41.8986
-  },
-  {
-   "id": "trevi",
-   "name": "Trevi Fountain",
-   "lon": 12.4833,
-   "lat": 41.9009
-  },
-  {
-   "id": "venezia",
-   "name": "Piazza Venezia",
-   "lon": 12.4823,
-   "lat": 41.8959
-  },
-  {
-   "id": "colosseum",
-   "name": "Colosseum",
-   "lon": 12.4922,
-   "lat": 41.8902
-  },
-  {
-   "id": "termini",
-   "name": "Termini station",
-   "lon": 12.5016,
-   "lat": 41.9009
-  },
-  {
-   "id": "isola",
-   "name": "Tiber Island",
-   "lon": 12.4776,
-   "lat": 41.8906
-  },
-  {
-   "id": "navona",
-   "name": "Piazza Navona",
-   "lon": 12.4731,
-   "lat": 41.8992,
-   "area": true
-  },
-  {
-   "id": "campo",
-   "name": "Campo de’ Fiori",
-   "lon": 12.4722,
-   "lat": 41.8956,
-   "area": true
+  "palazzi": {
+    "barberini": [
+      12.489,
+      41.9036
+    ],
+    "doria-pamphilj": [
+      12.4807,
+      41.8981
+    ],
+    "altemps": [
+      12.4743,
+      41.9001
+    ],
+    "spada": [
+      12.4718,
+      41.894
+    ],
+    "farnese": [
+      12.4708,
+      41.8947
+    ],
+    "colonna": [
+      12.4838,
+      41.897
+    ],
+    "pamphilj-navona": [
+      12.4728,
+      41.8991
+    ],
+    "consulta": [
+      12.4868,
+      41.8993
+    ],
+    "corsini": [
+      12.4669,
+      41.8933
+    ],
+    "venezia": [
+      12.4811,
+      41.8963
+    ],
+    "massimo": [
+      12.4983,
+      41.9018
+    ],
+    "braschi": [
+      12.4728,
+      41.897
+    ]
   }
- ],
- "palazzi": {
-  "barberini": [
-   12.489,
-   41.9036
-  ],
-  "doria-pamphilj": [
-   12.4807,
-   41.8981
-  ],
-  "altemps": [
-   12.4743,
-   41.9001
-  ],
-  "spada": [
-   12.4718,
-   41.894
-  ],
-  "farnese": [
-   12.4708,
-   41.8947
-  ],
-  "colonna": [
-   12.4838,
-   41.897
-  ],
-  "pamphilj-navona": [
-   12.4728,
-   41.8991
-  ],
-  "consulta": [
-   12.4868,
-   41.8993
-  ]
- }
 }
