@@ -582,3 +582,104 @@ def ladder_html(e):
         items.append(f'<li class="ev-{ev["certainty"]}"><b class="yr">{yr}</b><span class="dot"></span>'
                      f'<div><strong>{esc(ev["label"])}</strong>{note}</div></li>')
     return f'<ol class="ladder-list">{"".join(items)}</ol>'
+
+
+# ---------------------------------------------------------------- family trees
+
+def _wrap(text, width):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if len(t) <= width or not cur:
+            cur = t
+        else:
+            lines.append(cur); cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def tree_svg(dyn):
+    """A genealogy laid out top to bottom, two nodes a row at most, so it fits a phone."""
+    W, NW, GAP, PAD = 560, 252, 24, 26
+    rows = {}
+    for p in dyn["people"]:
+        rows.setdefault(p["row"], []).append(p)
+
+    claimed = dyn.get("claimed")
+    lines = []          # visual lines: list of people
+    if claimed:
+        lines.append([{"id": "__claimed", "claimed": True, "name": claimed["label"],
+                       "dates": "", "role": claimed["sub"], "of": [], "kind": "direct"}])
+    for r in sorted(rows):
+        group = rows[r]
+        for i in range(0, len(group), 2):
+            lines.append(group[i:i + 2])
+
+    # measure
+    box, y = {}, PAD
+    placed = []
+    for ln in lines:
+        heights = []
+        for p in ln:
+            nm = _wrap(p["name"], 22)[:2]
+            ro = _wrap(p.get("role", ""), 28)[:4] if p.get("role") else []
+            h = 16 + len(nm) * 25 + (20 if p.get("dates") else 0) + len(ro) * 19 + 14
+            heights.append((p, nm, ro, h))
+        hmax = max(h for _, _, _, h in heights)
+        n = len(ln)
+        total = n * NW + (n - 1) * GAP
+        x0 = (W - total) / 2
+        for k, (p, nm, ro, h) in enumerate(heights):
+            x = x0 + k * (NW + GAP)
+            box[p["id"]] = (x, y, NW, hmax)
+            placed.append((p, nm, ro, x, y, hmax))
+        y += hmax + 46
+    H = y - 46 + PAD
+
+    parts = [f'<svg class="tree" viewBox="0 0 {W} {int(H)}" role="img" '
+             f'aria-label="Family tree of the {esc(dyn["name"])}">']
+
+    # edges first, so the boxes sit on top
+    for p, _, _, x, yy, h in placed:
+        for o in p.get("of", []):
+            if o not in box:
+                continue
+            px, py, pw, ph = box[o]
+            x1, y1 = px + pw / 2, py + ph
+            x2, y2 = x + NW / 2, yy
+            cls = "tedge " + {"later": "later", "nephew": "nephew"}.get(p.get("kind"), "direct")
+            mid = (y1 + y2) / 2
+            parts.append(f'<path class="{cls}" d="M{x1:.0f} {y1:.0f}C{x1:.0f} {mid:.0f} '
+                         f'{x2:.0f} {mid:.0f} {x2:.0f} {y2:.0f}"/>')
+    for p, _, _, x, yy, h in placed:
+        sp = p.get("spouse")
+        if sp and sp in box:
+            sx, sy, sw, sh = box[sp]
+            a, b = sorted([(x, x + NW), (sx, sx + sw)])
+            if a[1] <= b[0]:
+                cy = yy + h / 2
+                parts.append(f'<path class="tmar" d="M{a[1]:.0f} {cy - 3:.0f}H{b[0]:.0f}"/>')
+                parts.append(f'<path class="tmar" d="M{a[1]:.0f} {cy + 3:.0f}H{b[0]:.0f}"/>')
+                parts.append(f'<text class="tmarl" x="{(a[1] + b[0]) / 2:.0f}" y="{cy - 10:.0f}" '
+                             f'text-anchor="middle">m.</text>')
+
+    for p, nm, ro, x, yy, h in placed:
+        cl = "tnode" + (" claimed" if p.get("claimed") else "")
+        parts.append(f'<g class="{cl}">')
+        parts.append(f'<rect x="{x:.0f}" y="{yy:.0f}" width="{NW}" height="{h:.0f}" rx="5"/>')
+        if p.get("pal"):
+            parts.append(f'<circle class="tpal" cx="{x + NW - 15:.0f}" cy="{yy + 15:.0f}" r="5"/>')
+        ty = yy + 16 + 18
+        for line in nm:
+            parts.append(f'<text class="tname" x="{x + 14:.0f}" y="{ty:.0f}">{esc(line)}</text>')
+            ty += 25
+        if p.get("dates"):
+            parts.append(f'<text class="tdates" x="{x + 14:.0f}" y="{ty:.0f}">{esc(p["dates"])}</text>')
+            ty += 20
+        for line in ro:
+            parts.append(f'<text class="trole" x="{x + 14:.0f}" y="{ty:.0f}">{esc(line)}</text>')
+            ty += 19
+        parts.append('</g>')
+    parts.append('</svg>')
+    return "".join(parts)

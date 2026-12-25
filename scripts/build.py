@@ -13,7 +13,8 @@ import markdown
 
 import art
 from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VISIT, era_order,
-                  load_anatomy, load_map, load_schemas, load_photos, load_sources, validate)
+                  load_anatomy, load_dynasties, load_map, load_pictures, load_schemas, load_photos,
+                  load_sources, validate)
 
 DIST = ROOT / "dist"
 SITE = ROOT / "site"
@@ -25,6 +26,7 @@ NAV = [
     ("index.html#timeline", "Timeline", "timeline"),
     ("anatomy.html", "Anatomy", "anatomy"),
     ("families.html", "Who built what", "families"),
+    ("dynasties.html", "Family trees", "dynasties"),
     ("sources.html", "Sources", "sources"),
     ("method.html", "Method", "method"),
 ]
@@ -125,6 +127,9 @@ from urllib.parse import quote
 
 PHOTOS = {}
 ARTWORKS = {}
+PORTRAITS = {}
+ARMS = {}
+DYN_BY_NAME = {}
 
 
 def photo_src(ph, w=1100):
@@ -380,7 +385,11 @@ def render_entry(e, entries, mp, sources):
 
     srcs = "".join(
         f'<li><a href="../sources.html#{esc(s)}">{esc(sources[s]["publisher"])}: {esc(sources[s]["title"])}</a></li>' for s in e["sources"])
-    fams = "".join(f'<li>{esc(f["name"])} <span class="muted">({esc(f["role"])})</span></li>' for f in e["families"])
+    def fam_link(name):
+        did = DYN_BY_NAME.get(name)
+        return (f'<a href="../famiglie/{did}.html">{esc(name)}</a>' if did else esc(name))
+    fams = "".join(f'<li>{fam_link(f["name"])} <span class="muted">({esc(f["role"])})</span></li>'
+                   for f in e["families"])
     archs = "".join(f"<li>{esc(a)}</li>" for a in e["architects"]) or '<li class="muted">Not recorded</li>'
 
     phs = PHOTOS.get(e["id"], [])
@@ -510,6 +519,148 @@ def build_families(entries):
     return page(f"Who built what – {TITLE}", body, current="families")
 
 
+
+def dyn_card(d, by_id):
+    pals = " · ".join(esc(by_id[x]["title"]) for x in d["palazzi"] if x in by_id)
+    arms = (f'<img class="arms" src="{photo_src(ARMS[d["id"]], 300)}" alt="Arms of the {esc(d["name"])}" loading="lazy">'
+            if d["id"] in ARMS else '')
+    return (f'<a class="dyn-card" href="famiglie/{d["id"]}.html">{arms}'
+            f'<h3>{esc(d["name"])}</h3><p class="dyn-from">{esc(d["origin"])}</p>'
+            f'<p class="sum">{esc(d["lede"])}</p><p class="meta">{pals}</p></a>')
+
+
+def build_dynasty_index(dyns, entries):
+    by_id = {e["id"]: e for e in entries}
+    ancient = [d for d in dyns if d.get("ancientClaim")]
+    cards = "".join(dyn_card(d, by_id) for d in dyns)
+    origins = "".join(f'<div><dt>{esc(d["name"])}</dt><dd>{esc(d["origin"])}</dd></div>' for d in dyns)
+    body = f"""
+<section class="section page-head">
+  <div class="section-head">{eyebrow("Family trees")}<h1>Who they <em>were.</em></h1>
+  <p class="lede">{len(dyns)} families built, bought or inherited the palaces in this guide. Each tree holds only the
+  people who touch a building: the pope, the brother, the nephew who did the spending.</p></div>
+</section>
+
+<section class="section">
+  <div class="prose">
+    <h2>Most of them were not Roman</h2>
+    <p>The great houses of papal Rome mostly arrived from somewhere else, and usually within living memory of the
+    election that made them. Siena sent the Borghese and the Chigi, Florence the Medici, the Aldobrandini and the
+    Corsini, Tuscany the Barberini and the Farnese, Savona and Genoa the Riario and the Doria, Bologna the Ludovisi,
+    Venice the Barbo, Gubbio the Pamphilj, Austria the Altemps, and the Marche sent a gardener’s son who became
+    Sixtus V.</p>
+    <p>Three of them claim a line back to ancient Rome: {esc(", ".join(d["name"] for d in ancient))}. All three
+    claims are traditions rather than documented descent, and each of those trees starts with the claim drawn as a
+    dotted box, kept apart from the part that can be traced. The Chigi make a smaller claim of the same kind, to a
+    line of medieval Tuscan counts.</p>
+    <h3>Where each family came from</h3>
+    <dl class="origins">{origins}</dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">{eyebrow("The families")}<h2>Nineteen houses</h2></div>
+  <div class="dyn-grid">{cards}</div>
+</section>
+"""
+    return page(f"Family trees – {TITLE}", body, current="dynasties",
+                description=f"Family trees of the {len(dyns)} houses that built the palaces of Rome.")
+
+
+def render_dynasty(d, dyns, entries, sources):
+    by_id = {e["id"]: e for e in entries}
+    claims = {c["id"]: c for c in d["claims"]}
+    used = []
+
+    def repl(m):
+        cid = m.group(1)
+        if cid not in used:
+            used.append(cid)
+        return f'<a class="ev" href="#claim-{cid}">{used.index(cid) + 1}</a>'
+
+    body_html = "".join(f"<p>{para}</p>" for para in
+                        re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, d["body"]).split("\n\n") if para.strip())
+    facts_html = ""
+    if d.get("facts"):
+        items = "".join(f'<li>{re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, f)}</li>' for f in d["facts"])
+        facts_html = f'<section class="facts"><h2>Worth knowing</h2><ul>{items}</ul></section>'
+
+    for c in d["claims"]:
+        if c["id"] not in used:
+            used.append(c["id"])
+    ev = []
+    for cid in used:
+        c = claims[cid]
+        cites = "".join(
+            f'<li><a href="../sources.html#{esc(ci["source"])}">{esc(sources[ci["source"]]["publisher"])}: '
+            f'{esc(sources[ci["source"]]["title"])}</a> <span class="locator">({esc(ci["locator"])})</span></li>'
+            for ci in c["citations"])
+        ev.append(f'<li id="claim-{cid}"><span class="badge cert-{c["certainty"]}">'
+                  f'{esc(CERTAINTY[c["certainty"]])}</span> {esc(c["text"])}'
+                  f'<details class="mini"><summary>{len(c["citations"])} source'
+                  f'{"s" if len(c["citations"]) != 1 else ""}</summary><ul class="cites">{cites}</ul></details></li>')
+
+    pals = "".join(f'<a class="tag" href="../palazzi/{x}.html">{esc(by_id[x]["title"])}</a>'
+                   for x in d["palazzi"] if x in by_id)
+    srcs = "".join(f'<li><a href="../sources.html#{esc(x)}">{esc(sources[x]["publisher"])}: '
+                   f'{esc(sources[x]["title"])}</a></li>' for x in d["sources"])
+    cl = (f'<p class="dyn-claim"><b>Claimed ancestor:</b> {esc(d["claimed"]["label"])} — '
+          f'{esc(d["claimed"]["sub"])}</p>') if d.get("claimed") else ""
+    arms = (f'<figure class="arms-fig">{arch_photo(ARMS[d["id"]], root="../", w=420, cap=True, zoom=True)}</figure>'
+            if d["id"] in ARMS else "")
+    gal = [PORTRAITS[x] for x in d.get("gallery", []) if x in PORTRAITS]
+    gallery = ""
+    if gal:
+        gallery = ('<section class="pgal"><h2>Faces</h2><div class="pgal-row">'
+                   + "".join(f'<figure class="pic-figure">{arch_photo(g, root="../", w=700, zoom=True)}</figure>'
+                             for g in gal) + '</div></section>')
+
+    i = [x["id"] for x in dyns].index(d["id"])
+    prev_, next_ = dyns[i - 1], dyns[(i + 1) % len(dyns)]
+    pager = (f'<a class="pg prev" href="{prev_["id"]}.html"><small>Previous</small>{esc(prev_["name"])}</a>'
+             f'<a class="pg next" href="{next_["id"]}.html"><small>Next</small>{esc(next_["name"])}</a>')
+
+    body = f"""
+<article class="entry">
+<header class="entry-head">
+  <nav class="crumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../dynasties.html">Family trees</a></nav>
+  <h1>{esc(d["name"])}</h1>
+  <p class="lede">{esc(d["lede"])}</p>
+  <p class="dyn-from">{esc(d["origin"])}</p>
+  <p class="tags">{pals}</p>
+  {cl}
+  {arms}
+</header>
+
+<section class="tree-sec">
+  <h2>The tree</h2>
+  <figure class="tree-wrap">{art.tree_svg(d)}</figure>
+  <ul class="legend-list">
+    <li><span class="lg lg-direct"></span> Solid: parent to child.</li>
+    <li><span class="lg lg-later"></span> Dashed: generations skipped, descent rather than a parent.</li>
+    <li><span class="lg lg-nephew"></span> Dotted: a nephew, a niece or an adoption.</li>
+    <li><span class="lg lg-mar"></span> Double: a marriage.</li>
+    <li><span class="lg lg-pal"></span> A dot marks someone tied to a palazzo here.</li>
+  </ul>
+</section>
+
+{gallery}
+
+<div class="reading"><div class="prose">{body_html}</div></div>
+
+{facts_html}
+
+<section class="backing">
+  <details class="acc"><summary><span>Evidence behind the facts</span><small>{len(ev)} claims</small></summary>
+  <ol class="evidence">{"".join(ev)}</ol></details>
+  <details class="acc"><summary><span>Sources</span><small>{len(d["sources"])} listed</small></summary><ul>{srcs}</ul></details>
+</section>
+<nav class="pager" aria-label="Other families">{pager}</nav>
+</article>
+"""
+    return page(f'{d["name"]} – {TITLE}', body, root="../", description=d["lede"])
+
+
 def build_anatomy(sources):
     an = load_anatomy()
     steps = an["steps"]
@@ -614,11 +765,21 @@ def main():
         sys.exit(1)
     sources, meta = load_sources()
     mp = load_map()
+    dynasties = load_dynasties()
     for ph in load_photos()["photos"]:
         if ph.get("kind") == "artwork":
             ARTWORKS[ph["id"]] = ph
         else:
             PHOTOS.setdefault(ph["palazzo"], []).append(ph)
+    for d in dynasties:
+        for nm in [d["name"]] + d["name"].replace(" and ", "|").split("|"):
+            DYN_BY_NAME.setdefault(nm.strip(), d["id"])
+    DYN_BY_NAME.update({"Pamphilj": "pamphilj", "Doria": "pamphilj", "Capodiferro": "spada",
+                        "Imperiali": "bonelli", "Valentini": "bonelli", "Peretti": "peretti",
+                        "Medici": "medici", "Riario": "riario"})
+    pics = load_pictures()
+    PORTRAITS.update({x["id"]: x for x in pics.get("portraits", [])})
+    ARMS.update({x["family"]: x for x in pics.get("arms", [])})
     entries.sort(key=lambda e: e["title"].lower())
 
     if DIST.exists():
@@ -632,6 +793,11 @@ def main():
 
     (DIST / "index.html").write_text(build_index(entries, mp), encoding="utf-8")
     (DIST / "families.html").write_text(build_families(entries), encoding="utf-8")
+    (DIST / "dynasties.html").write_text(build_dynasty_index(dynasties, entries), encoding="utf-8")
+    (DIST / "famiglie").mkdir(parents=True, exist_ok=True)
+    for d in dynasties:
+        (DIST / "famiglie" / f'{d["id"]}.html').write_text(
+            render_dynasty(d, dynasties, entries, sources), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
     (DIST / "sources.html").write_text(build_sources(entries, sources, meta), encoding="utf-8")
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")

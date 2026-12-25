@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "note": "Every story links to the pages it draws on.",
   "sources": [
     {
@@ -1414,6 +1414,132 @@
       "url": "https://en.wikipedia.org/wiki/Palazzo_Madama,_Rome",
       "kind": "reference",
       "accessed": "2026-12-22",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-colonna",
+      "title": "Colonna family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colonna_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-massimo",
+      "title": "Massimo family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Massimo_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-altieri",
+      "title": "Altieri family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Altieri_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-barberini",
+      "title": "Barberini family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barberini_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-borghese",
+      "title": "House of Borghese",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/House_of_Borghese",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-pamphilj",
+      "title": "Pamphili family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pamphili_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-farnese",
+      "title": "House of Farnese",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/House_of_Farnese",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-chigi",
+      "title": "House of Chigi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/House_of_Chigi",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-medici",
+      "title": "House of Medici",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/House_of_Medici",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-riario",
+      "title": "Riario",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Riario",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-aldobrandini",
+      "title": "Aldobrandini family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aldobrandini_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-corsini",
+      "title": "Corsini family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Corsini_family",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-ludovisi",
+      "title": "Ludovisi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ludovisi",
+      "kind": "reference",
+      "accessed": "2026-12-25",
+      "consulted": "page summary"
+    },
+    {
+      "id": "fam-sixtus",
+      "title": "Pope Sixtus V",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pope_Sixtus_V",
+      "kind": "reference",
+      "accessed": "2026-12-25",
       "consulted": "page summary"
     }
   ]

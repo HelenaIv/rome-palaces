@@ -1,0 +1,3422 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "dynasties": [
+  {
+   "id": "colonna",
+   "name": "Colonna",
+   "origin": "The Alban Hills, south-east of Rome",
+   "palazzi": [
+    "colonna"
+   ],
+   "lede": "The one great family of this guide that never came to Rome, because it was already there.",
+   "claimed": {
+    "label": "gens Julia",
+    "sub": "a claim, not a line that can be traced",
+    "claim": "col-julia"
+   },
+   "people": [
+    {
+     "id": "greg",
+     "name": "Gregory III",
+     "dates": "",
+     "role": "Count of Tusculum",
+     "row": 1,
+     "of": [
+      "__claimed"
+     ],
+     "kind": "later",
+     "claim": "col-tusculum"
+    },
+    {
+     "id": "pietro",
+     "name": "Pietro Colonna",
+     "dates": "1078–1108",
+     "role": "Took the name from Columna Castle in the Alban Hills",
+     "row": 2,
+     "of": [
+      "greg"
+     ],
+     "kind": "direct",
+     "claim": "col-tusculum"
+    },
+    {
+     "id": "oddone",
+     "name": "Oddone Colonna",
+     "dates": "1369–1431",
+     "role": "Pope Martin V, elected 1417; his election ended the Western Schism",
+     "row": 3,
+     "of": [
+      "pietro"
+     ],
+     "kind": "later",
+     "claim": "col-martin"
+    },
+    {
+     "id": "marc1",
+     "name": "Marcantonio I Colonna",
+     "dates": "",
+     "role": "Married a niece of Julius II, which brought the palace back",
+     "row": 4,
+     "of": [
+      "oddone"
+     ],
+     "kind": "later",
+     "pal": "colonna",
+     "claim": "col-rovere"
+    },
+    {
+     "id": "marc2",
+     "name": "Marcantonio II Colonna",
+     "dates": "1535–1584",
+     "role": "Fought at Lepanto in 1571; Viceroy of Sicily",
+     "row": 5,
+     "of": [
+      "marc1"
+     ],
+     "kind": "later",
+     "claim": "col-lepanto"
+    },
+    {
+     "id": "anna",
+     "name": "Anna Colonna",
+     "dates": "",
+     "role": "Daughter of Filippo I; married Taddeo Barberini in 1627",
+     "row": 6,
+     "of": [
+      "marc2"
+     ],
+     "kind": "later",
+     "claim": "col-barberini"
+    },
+    {
+     "id": "girolamo",
+     "name": "Cardinal Girolamo I Colonna",
+     "dates": "",
+     "role": "Founded the Galleria in 1654",
+     "row": 6,
+     "of": [
+      "marc2"
+     ],
+     "kind": "later",
+     "pal": "colonna",
+     "claim": "col-galleria"
+    },
+    {
+     "id": "lorenzo",
+     "name": "Lorenzo Onofrio Colonna",
+     "dates": "died 1689",
+     "role": "Nephew of Girolamo I; built the Galleria with him",
+     "row": 7,
+     "of": [
+      "girolamo"
+     ],
+     "kind": "nephew",
+     "pal": "colonna",
+     "claim": "col-galleria"
+    },
+    {
+     "id": "filippo2",
+     "name": "Filippo II Colonna",
+     "dates": "",
+     "role": "Son of Lorenzo Onofrio; carried the work on. His descendants still live in the palace",
+     "row": 8,
+     "of": [
+      "lorenzo"
+     ],
+     "kind": "direct",
+     "pal": "colonna",
+     "claim": "col-today"
+    }
+   ],
+   "body": "The Colonna are the exception in this chapter: a family already settled in the hills outside Rome when the others were still merchants elsewhere. Tradition makes them a branch of the counts of Tusculum, and from Petrarch’s time they claimed a line running back to the gens Julia, a claim the Orsini made as well.{{c:col-julia}} What is documented begins with Pietro, called de Columna after the castle in the Alban Hills.{{c:col-tusculum}} Their pope came in 1417, when Oddone Colonna was elected at Constance as Martin V and the Western Schism ended.{{c:col-martin}}",
+   "claims": [
+    {
+     "id": "col-julia",
+     "text": "The family is, according to tradition, a branch of the Counts of Tusculum, and traces its lineage further back, ultimately claiming origins from the Julio-Claudian dynasty and the gens Julia. Wikipedia treats this as a claim rather than established fact, notes that the gens Julia’s own origin is lost, and says the family began claiming Julio-Claudian descent in Petrarch’s time. The Orsini make the same claim.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "fam-colonna",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "col-tusculum",
+     "text": "Pietro Colonna, dated 1078–1108, was the son of Gregory III, Count of Tusculum. He was called de Columna after the Columna Castle in the Alban Hills, and also held Monteporzio, Zagarolo and Gallicano.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-colonna",
+       "locator": "Lineage"
+      }
+     ]
+    },
+    {
+     "id": "col-martin",
+     "text": "Oddone Colonna (1369–1431) was elected on 14 November 1417 at the Council of Constance and reigned as Martin V until his death on 20 February 1431. His election ended the Western Schism.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-colonna",
+       "locator": "Pope Martin V"
+      }
+     ]
+    },
+    {
+     "id": "col-rovere",
+     "text": "After Martin V’s death, feuds led to the palace being sacked and the main property passed to the Della Rovere; it came back when Marcantonio I Colonna married Lucrezia Gara Franciotti Della Rovere, a niece of Pope Julius II.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-colonna",
+       "locator": "History"
+      }
+     ]
+    },
+    {
+     "id": "col-lepanto",
+     "text": "Marcantonio II Colonna the Younger (1535–1584), son of Ascanio Colonna and Juana de Aragón, was Duke of Tagliacozzo and Prince of Paliano, took part in the naval battle of Lepanto on 7 October 1571 and was Viceroy of Sicily from 1577 to 1584.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-colonna",
+       "locator": "Marcantonio II"
+      }
+     ]
+    },
+    {
+     "id": "col-barberini",
+     "text": "Taddeo Barberini married Anna Colonna in 1627, daughter of Filippo I Colonna, which began a process that eventually merged the Barberini with the Colonna family.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "Colonna marriage"
+      }
+     ]
+    },
+    {
+     "id": "col-galleria",
+     "text": "The Galleria was founded in 1654 by Cardinal Girolamo I Colonna and his nephew Lorenzo Onofrio. After Lorenzo Onofrio’s death in 1689 the work was continued by his son Filippo II.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-colonna",
+       "locator": "Galleria Colonna"
+      }
+     ]
+    },
+    {
+     "id": "col-today",
+     "text": "Filippo II Colonna’s descendants still live in the palace, which has belonged to the family for over twenty generations.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-colonna",
+       "locator": "The palace today"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-colonna",
+    "wp-colonna",
+    "fam-barberini"
+   ],
+   "gallery": [
+    "col-martin",
+    "col-marc2"
+   ],
+   "facts": [
+    "The Colonna and the Orsini, who fought each other across Rome for centuries, claimed descent from the same ancient family.{{c:col-julia}}",
+    "Their pope was elected in Germany, not Rome: Oddone Colonna became Martin V at the Council of Constance in 1417, and his election ended the Western Schism.{{c:col-martin}}",
+    "The palace left the family once and came back through a wedding, when Marcantonio I married a niece of Julius II.{{c:col-rovere}}",
+    "Filippo II’s descendants still live in the building, which has been Colonna property for more than twenty generations.{{c:col-today}}"
+   ],
+   "ancientClaim": true
+  },
+  {
+   "id": "massimo",
+   "name": "Massimo",
+   "origin": "Rome, by their own account since antiquity",
+   "palazzi": [
+    "massimo"
+   ],
+   "lede": "The family with the boldest claim in Rome, and the frankest answer when Napoleon asked about it.",
+   "claimed": {
+    "label": "Quintus Fabius Maximus",
+    "sub": "the Cunctator, died 203 BC — generally regarded as legendary",
+    "claim": "mas-fabius"
+   },
+   "people": [
+    {
+     "id": "leo",
+     "name": "Leo de Maximis",
+     "dates": "by 1012",
+     "role": "The earliest identified bearer of the name",
+     "row": 1,
+     "of": [
+      "__claimed"
+     ],
+     "kind": "later",
+     "claim": "mas-first"
+    },
+    {
+     "id": "cecco",
+     "name": "Cecco di Lello de Maximo",
+     "dates": "1347",
+     "role": "A tradesman in the wool guild; the asserted genealogy starts with him",
+     "row": 2,
+     "of": [
+      "leo"
+     ],
+     "kind": "later",
+     "claim": "mas-first"
+    },
+    {
+     "id": "lello",
+     "name": "Lello de Maximo",
+     "dates": "died 1420",
+     "role": "Conservatore of Rome in 1415",
+     "row": 3,
+     "of": [
+      "cecco"
+     ],
+     "kind": "direct",
+     "claim": "mas-first"
+    },
+    {
+     "id": "pietro",
+     "name": "Pietro Massimo",
+     "dates": "",
+     "role": "Had Baldassare Peruzzi build Palazzo Massimo alle Colonne after the 1527 sack",
+     "row": 4,
+     "of": [
+      "lello"
+     ],
+     "kind": "later",
+     "claim": "mas-colonne"
+    },
+    {
+     "id": "camillo",
+     "name": "Cardinal Camillo Massimo",
+     "dates": "1620–1677",
+     "role": "Humanist, collector and patron of Velázquez and Poussin",
+     "row": 5,
+     "of": [
+      "pietro"
+     ],
+     "kind": "later",
+     "claim": "mas-camillo"
+    },
+    {
+     "id": "massimiliano",
+     "name": "Massimiliano Camillo Massimo",
+     "dates": "1770–1840",
+     "role": "First Prince of Arsoli; married Princess Cristina of Saxony in 1796",
+     "row": 6,
+     "of": [
+      "camillo"
+     ],
+     "kind": "later",
+     "claim": "mas-arsoli"
+    },
+    {
+     "id": "mmax",
+     "name": "Massimiliano Massimo",
+     "dates": "",
+     "role": "The Jesuit priest who commissioned the school on the Villa Peretti site in 1883",
+     "row": 7,
+     "of": [
+      "massimiliano"
+     ],
+     "kind": "later",
+     "pal": "massimo",
+     "claim": "mas-school"
+    }
+   ],
+   "body": "Onofrio Panvinio put the family’s descent from the Fabii into print in 1556, and the claim has been attached to the Massimo ever since. Wikipedia calls it legendary, and the family’s own best-known answer is the one a prince gave Napoleon: he could not prove it, and it was a rumour that had run in the house for twelve hundred years.{{c:mas-fabius}} The documented line is shorter and more ordinary, starting with a wool tradesman in 1347.{{c:mas-first}} The palace in this guide is not their old house on the Corso but the Jesuit school a priest of the family paid for in the 1880s.{{c:mas-school}}",
+   "claims": [
+    {
+     "id": "mas-fabius",
+     "text": "Onofrio Panvinio, in De gente Maxima (1556), claimed the family descends from the Fabii and from Quintus Fabius Maximus Verrucosus, called Cunctator. Wikipedia calls the claim of descent from Fabius and from ancient Roman senators generally regarded as legendary. When Napoleon asked Prince Massimo about it, he replied that he could not prove it and that it was a rumour that had run in the family for twelve hundred years.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "fam-massimo",
+       "locator": "Claimed descent"
+      }
+     ]
+    },
+    {
+     "id": "mas-first",
+     "text": "A Massimo flourished about 950 AD and Leo de Maximis is identified by 1012. The asserted genealogy starts with Cecco di Lello de Maximo, a tradesman in the Arte della lana in 1347, whose son Lello died in 1420 and was Conservatore of Rome in 1415.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-massimo",
+       "locator": "First documented ancestors"
+      }
+     ]
+    },
+    {
+     "id": "mas-colonne",
+     "text": "Baldassare Peruzzi built Palazzo Massimo alle Colonne for Pietro Massimo on the ruins of an earlier palace destroyed in the sack of Rome of 1527.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-massimo",
+       "locator": "Palazzo Massimo alle Colonne"
+      }
+     ]
+    },
+    {
+     "id": "mas-camillo",
+     "text": "Cardinal Camillo Massimi (1620–1677) is noted for humanist scholarship, art patronage and a collection, and a Cardinal Camillo II Massimo is named as a 17th-century patron of Velázquez and Poussin. Wikipedia does not say the two are the same man.",
+     "certainty": "interpretation",
+     "citations": [
+      {
+       "source": "fam-massimo",
+       "locator": "Cardinal Camillo Massimo"
+      }
+     ]
+    },
+    {
+     "id": "mas-arsoli",
+     "text": "Massimiliano Camillo Massimo (1770–1840) was the first Prince of Arsoli, granted the title by Pope Leo XII with princely rank for all descendants in 1826, and married Princess Cristina of Saxony in 1796.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-massimo",
+       "locator": "Princely titles"
+      }
+     ]
+    },
+    {
+     "id": "mas-school",
+     "text": "Palazzo Massimo alle Terme was built between 1883 and 1887 by the architect Camillo Pistrucci, commissioned by the Jesuit priest Massimiliano Massimo to house the new Jesuit school, on the site of Villa Peretti.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "mnr-massimo",
+       "locator": "Palazzo Massimo"
+      },
+      {
+       "source": "tr-massimo-en",
+       "locator": "History"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-massimo",
+    "wp-massimo",
+    "mnr-massimo",
+    "tr-massimo-en"
+   ],
+   "gallery": [
+    "mas-camillo"
+   ],
+   "facts": [
+    "Asked by Napoleon whether the family really descended from Fabius Maximus, Prince Massimo said he could not prove it, and that it was a rumour that had run in the house for twelve hundred years.{{c:mas-fabius}}",
+    "The earliest Massimo anyone can document was not a senator but a wool tradesman, in 1347.{{c:mas-first}}",
+    "Their palace on the Corso was rebuilt by Peruzzi on the ruins of the one destroyed in the sack of Rome of 1527.{{c:mas-colonne}}",
+    "The Massimo in this guide is a school: a Jesuit priest of the family paid for it in 1883, and it is now the museum that holds Livia’s painted garden.{{c:mas-school}}"
+   ],
+   "ancientClaim": true
+  },
+  {
+   "id": "altieri",
+   "name": "Altieri",
+   "origin": "Rome, with a claimed ancient pedigree and a likely Germanic name",
+   "palazzi": [
+    "altieri"
+   ],
+   "lede": "An old Roman family that kept an urn as proof of an ancestor nobody can find.",
+   "claimed": {
+    "label": "Lucius Alterius",
+    "sub": "legendary founder of the gens Alteria; the family kept an urn with his name",
+    "claim": "alt-claim"
+   },
+   "people": [
+    {
+     "id": "corr",
+     "name": "Corraduccio de Mastronis",
+     "dates": "14th century",
+     "role": "Named as the founder of the documented family",
+     "row": 1,
+     "of": [
+      "__claimed"
+     ],
+     "kind": "later",
+     "claim": "alt-founder"
+    },
+    {
+     "id": "gianb",
+     "name": "Cardinal Giambattista Altieri",
+     "dates": "1589–1654",
+     "role": "Brother of Emilio; commissioned the palace in the Pigna rione",
+     "row": 2,
+     "of": [
+      "corr"
+     ],
+     "kind": "later",
+     "pal": "altieri",
+     "claim": "alt-gianb"
+    },
+    {
+     "id": "emilio",
+     "name": "Emilio Altieri",
+     "dates": "1590–1676",
+     "role": "Pope Clement X from 1670; son of Lorenzo Altieri and Vittoria Delfin",
+     "row": 2,
+     "of": [
+      "corr"
+     ],
+     "kind": "later",
+     "pal": "altieri",
+     "claim": "alt-clement"
+    },
+    {
+     "id": "laura",
+     "name": "Laura Caterina Altieri",
+     "dates": "",
+     "role": "The pope’s niece; her marriage carried the name and the property on",
+     "row": 3,
+     "of": [
+      "emilio"
+     ],
+     "kind": "direct",
+     "claim": "alt-albertoni"
+    },
+    {
+     "id": "gaspare",
+     "name": "Gaspare Paluzzi Altieri",
+     "dates": "1650–1720",
+     "role": "Married Laura Caterina and took the Altieri name; 1st Prince of Oriolo and Viano",
+     "row": 3,
+     "of": [
+      "corr"
+     ],
+     "kind": "later",
+     "claim": "alt-albertoni",
+     "spouse": "laura"
+    },
+    {
+     "id": "ludovico",
+     "name": "Prince Ludovico Altieri",
+     "dates": "1878–1955",
+     "role": "9th and last Prince of Oriolo; the princely family ended with him",
+     "row": 4,
+     "of": [
+      "gaspare"
+     ],
+     "kind": "later",
+     "claim": "alt-end"
+    }
+   ],
+   "body": "The Altieri claimed a founder called Lucius Alterius and kept an ancient urn bearing the name as proof, while one of their own writers preferred a link to the gens Hostilia and Tullus Hostilius. The name itself is likely Germanic, and in the Middle Ages the family was not high nobility.{{c:alt-claim}} Their moment came in 1670, when Emilio Altieri was elected Clement X at the age of eighty.{{c:alt-clement}} He was the last male of the line, so he arranged for the name, the arms and the property to pass to the Paluzzi Albertoni through his niece’s marriage, which ended one family to keep another going.{{c:alt-albertoni}}",
+   "claims": [
+    {
+     "id": "alt-claim",
+     "text": "The family claimed descent from Lucius Alterius, a legendary founder of the Roman gens Alteria, and kept an ancient urn bearing his name as proof. Marco Antonio Altieri’s Li Nuptiali instead links the family to the gens Hostilia and Tullus Hostilius. Wikipedia says the name was likely Germanic in origin and that in the Middle Ages the Altieri were not high nobility, though by the late 15th century they owned large estates in the Campagna.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "fam-altieri",
+       "locator": "Age and early origins"
+      }
+     ]
+    },
+    {
+     "id": "alt-founder",
+     "text": "The family is given as founded in the 14th century, with Corraduccio de Mastronis named as founder.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-altieri",
+       "locator": "Age and early origins"
+      }
+     ]
+    },
+    {
+     "id": "alt-gianb",
+     "text": "Giambattista Altieri the elder (1589–1654) was the brother of Emilio, helped prepare his younger brother’s rise to the papacy, and commissioned the family palazzo in the Pigna rione, replacing existing Altieri houses.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-altieri",
+       "locator": "Cardinal Giambattista Altieri"
+      }
+     ]
+    },
+    {
+     "id": "alt-clement",
+     "text": "Emilio Altieri was born in 1590 to Lorenzo Altieri and Vittoria Delfin, of a Venetian family, was bishop of Camerino in 1627 and nuncio in Naples from 1644 to 1652, was made cardinal in 1669 and was elected pope in 1670 as Clement X, reigning until his death in 1676.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-altieri",
+       "locator": "Emilio Altieri, Pope Clement X"
+      }
+     ]
+    },
+    {
+     "id": "alt-albertoni",
+     "text": "Clement X, the last male Altieri, arranged for his surname, property and arms to pass to the Paluzzi Albertoni through the marriage of Marquis Gaspare Paluzzi Albertoni and his niece Laura Caterina, and the family became Paluzzi Altieri degli Albertoni. The pope also persuaded Gaspare’s father Antonio Albertoni and his uncle Paluzzo to change their surname to Altieri, which ended the Albertoni family. Gaspare Altieri (1650–1720) was the 1st Prince of Oriolo and Viano.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-altieri",
+       "locator": "How the Albertoni line took the Altieri name"
+      }
+     ]
+    },
+    {
+     "id": "alt-end",
+     "text": "The princely family became extinct in 1955 with the death of Prince Ludovico Altieri (1878–1955), the ninth and last Prince of Oriolo, and Maria Augusta Altieri (1880–1976) was the last member of the princely family to bear the surname. Descendants of a cadet branch survive.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-altieri",
+       "locator": "The current family"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-altieri",
+    "wp-altieri"
+   ],
+   "gallery": [
+    "alt-clement"
+   ],
+   "facts": [
+    "The family kept an ancient urn inscribed with the name of Lucius Alterius, and offered it as proof of descent from a Roman gens.{{c:alt-claim}}",
+    "Clement X was elected at the age of eighty and was the last male of his line.{{c:alt-clement}}",
+    "Rather than let the name die, he had it transferred to his niece’s husband, and made the husband’s father and uncle change their surname too, which ended the Albertoni family.{{c:alt-albertoni}}",
+    "It bought the name 285 years: the princely line died out in 1955.{{c:alt-end}}"
+   ],
+   "ancientClaim": true
+  },
+  {
+   "id": "barberini",
+   "name": "Barberini",
+   "origin": "Barberino Val d’Elsa in Tuscany, then Florence",
+   "palazzi": [
+    "barberini"
+   ],
+   "lede": "Three bees on a Tuscan merchant family that took one generation to run Rome.",
+   "people": [
+    {
+     "id": "origin",
+     "name": "The Tuscan merchants",
+     "dates": "11th century on",
+     "role": "From Barberino Val d’Elsa; in Florence by the 11th century",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "bar-origin"
+    },
+    {
+     "id": "maffeo",
+     "name": "Maffeo Barberini",
+     "dates": "1568–1644",
+     "role": "Pope Urban VIII from 1623; bought the Quirinal site in 1625",
+     "row": 2,
+     "of": [
+      "origin"
+     ],
+     "kind": "later",
+     "pal": "barberini",
+     "claim": "bar-urban"
+    },
+    {
+     "id": "francesco",
+     "name": "Cardinal Francesco Barberini",
+     "dates": "1597–1679",
+     "role": "Nephew; one wing of the palace was meant for him",
+     "row": 3,
+     "of": [
+      "maffeo"
+     ],
+     "kind": "nephew",
+     "pal": "barberini",
+     "claim": "bar-nephews"
+    },
+    {
+     "id": "taddeo",
+     "name": "Taddeo Barberini",
+     "dates": "1603–1647",
+     "role": "Prince of Palestrina and Prefect of Rome; married Anna Colonna. Died in exile",
+     "row": 3,
+     "of": [
+      "maffeo"
+     ],
+     "kind": "nephew",
+     "pal": "barberini",
+     "claim": "bar-nephews"
+    },
+    {
+     "id": "antonio",
+     "name": "Cardinal Antonio Barberini",
+     "dates": "1607–1671",
+     "role": "Nephew, made cardinal by his uncle",
+     "row": 4,
+     "of": [
+      "maffeo"
+     ],
+     "kind": "nephew",
+     "claim": "bar-nephews"
+    },
+    {
+     "id": "maffeo2",
+     "name": "Maffeo Barberini",
+     "dates": "1631–1685",
+     "role": "Taddeo’s younger son; Prince of Palestrina",
+     "row": 5,
+     "of": [
+      "taddeo"
+     ],
+     "kind": "direct",
+     "claim": "bar-maffeo2"
+    },
+    {
+     "id": "urbano",
+     "name": "Urbano Barberini",
+     "dates": "1664–1722",
+     "role": "The last legitimate male heir of the line",
+     "row": 6,
+     "of": [
+      "maffeo2"
+     ],
+     "kind": "direct",
+     "claim": "bar-end"
+    },
+    {
+     "id": "cornelia",
+     "name": "Cornelia Barberini",
+     "dates": "",
+     "role": "Urbano’s daughter; her marriage in 1728 to Giulio Cesare Colonna di Sciarra carried the name into the Colonna",
+     "row": 7,
+     "of": [
+      "urbano"
+     ],
+     "kind": "direct",
+     "claim": "bar-colonna"
+    }
+   ],
+   "body": "Everything the Barberini are in Rome dates from one election. The family were Tuscan merchants from Barberino Val d’Elsa who had settled in Florence.{{c:bar-origin}} In 1623 Maffeo Barberini became Urban VIII, and two years later he bought the slope on the Quirinal where the palace went up.{{c:bar-urban}} Two nephews were made cardinals and a third was given Palestrina, the prefecture of Rome and command of Sant’Angelo, and the wings of the new palace were laid out for them.{{c:bar-nephews}}{{c:bar-wings}} The male line ran out in 1722, and the name went on through a marriage into the Colonna.{{c:bar-end}}{{c:bar-colonna}}",
+   "claims": [
+    {
+     "id": "bar-origin",
+     "text": "The family came from the Tuscan town of Barberino Val d’Elsa and settled in Florence in the early 11th century. The three bees are the Barberini arms.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "Origin"
+      }
+     ]
+    },
+    {
+     "id": "bar-urban",
+     "text": "Maffeo Barberini (1568–1644) was elected pope in 1623 as Urban VIII. He bought a sloping site on the Quirinal hill from Alessandro Sforza, Duke of Segni, on 18 December 1625.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "Maffeo Barberini"
+      },
+      {
+       "source": "wp-barberini",
+       "locator": "Purchase of the site"
+      }
+     ]
+    },
+    {
+     "id": "bar-nephews",
+     "text": "Urban VIII made his nephews Francesco Barberini (1597–1679) and Antonio Barberini (1607–1671) cardinals, and gave Taddeo Barberini (1603–1647) the principality of Palestrina, the office of Gonfalonier of the Church, the Prefecture of Rome and command of Sant’Angelo. Taddeo died in exile.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "The nephews"
+      }
+     ]
+    },
+    {
+     "id": "bar-wings",
+     "text": "The side wings of Palazzo Barberini were first meant for the pope’s nephews Taddeo and Francesco Barberini, and are reached by grand staircases from the salone.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-barberini",
+       "locator": "Plan"
+      }
+     ]
+    },
+    {
+     "id": "bar-maffeo2",
+     "text": "Maffeo Barberini (1631–1685), Taddeo’s younger son, married Olimpia Giustiniani and received the title Prince of Palestrina.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "Maffeo Barberini, later prince"
+      }
+     ]
+    },
+    {
+     "id": "bar-end",
+     "text": "Urbano Barberini (1664–1722) is called the last legitimate male Barberini heir.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "End of the male line"
+      }
+     ]
+    },
+    {
+     "id": "bar-colonna",
+     "text": "Taddeo married Anna Colonna in 1627, daughter of Filippo I Colonna, which began a process that eventually merged the Barberini with the Colonna. In 1728 Giulio Cesare Colonna di Sciarra married Cornelia Barberini, daughter of Urbano Barberini, and the Carbognano branch added the Barberini name.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-barberini",
+       "locator": "Colonna marriage"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-barberini",
+    "wp-barberini"
+   ],
+   "gallery": [
+    "bar-urban",
+    "bar-francesco"
+   ],
+   "facts": [
+    "The three bees on half the fountains in Rome are the arms of a Tuscan merchant family from Barberino Val d’Elsa.{{c:bar-origin}}",
+    "Urban VIII bought the hillside for the palace in December 1625, two years after his election.{{c:bar-urban}}",
+    "The two wings were laid out for two different nephews, each with its own grand staircase, so neither had to use the other’s.{{c:bar-wings}}",
+    "Taddeo Barberini, Prefect of Rome and Prince of Palestrina, died in exile.{{c:bar-nephews}}",
+    "The male line ended in 1722 and the name survived by marriage into the Colonna.{{c:bar-end}}{{c:bar-colonna}}"
+   ]
+  },
+  {
+   "id": "borghese",
+   "name": "Borghese",
+   "origin": "Siena, from a 13th-century wool merchant",
+   "palazzi": [
+    "borghese"
+   ],
+   "lede": "Sienese wool money, a papal election, and a nephew who collected everything.",
+   "people": [
+    {
+     "id": "tiezzo",
+     "name": "Tiezzo da Monticiano",
+     "dates": "13th century",
+     "role": "A Sienese wool merchant; his nephew Borghese named the family",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "bor-origin"
+    },
+    {
+     "id": "marcantonio",
+     "name": "Marcantonio Borghese",
+     "dates": "1504–1574",
+     "role": "Moved the family to Rome in 1541; lawyer in papal service",
+     "row": 2,
+     "of": [
+      "tiezzo"
+     ],
+     "kind": "later",
+     "claim": "bor-rome"
+    },
+    {
+     "id": "camillo",
+     "name": "Camillo Borghese",
+     "dates": "1550–1621",
+     "role": "Pope Paul V from 1605; bought the palace in 1604",
+     "row": 3,
+     "of": [
+      "marcantonio"
+     ],
+     "kind": "direct",
+     "pal": "borghese",
+     "claim": "bor-paul"
+    },
+    {
+     "id": "giambattista",
+     "name": "Giambattista Borghese",
+     "dates": "1554–1609",
+     "role": "Brother of the pope; castellan of Castel Sant’Angelo",
+     "row": 3,
+     "of": [
+      "marcantonio"
+     ],
+     "kind": "direct",
+     "claim": "bor-brothers"
+    },
+    {
+     "id": "francesco",
+     "name": "Francesco Borghese",
+     "dates": "1556–1620",
+     "role": "Brother of the pope; Duke of Rignano and general of the papal army",
+     "row": 4,
+     "of": [
+      "marcantonio"
+     ],
+     "kind": "direct",
+     "claim": "bor-brothers"
+    },
+    {
+     "id": "scipione",
+     "name": "Cardinal Scipione Borghese",
+     "dates": "1577–1633",
+     "role": "Born Caffarelli, son of the pope’s sister; took the name and made the collection",
+     "row": 4,
+     "of": [
+      "camillo"
+     ],
+     "kind": "nephew",
+     "pal": "borghese",
+     "claim": "bor-scipione"
+    },
+    {
+     "id": "marc2",
+     "name": "Marcantonio II Borghese",
+     "dates": "1598–1658",
+     "role": "Son of Giambattista; Prince of Sulmona in 1610",
+     "row": 5,
+     "of": [
+      "giambattista"
+     ],
+     "kind": "direct",
+     "claim": "bor-marc2"
+    },
+    {
+     "id": "paolo",
+     "name": "Paolo Borghese",
+     "dates": "1624–1646",
+     "role": "Married Olimpia Aldobrandini, opening a claim to her family’s legacy",
+     "row": 6,
+     "of": [
+      "marc2"
+     ],
+     "kind": "direct",
+     "claim": "bor-aldobrandini"
+    },
+    {
+     "id": "camillo2",
+     "name": "Camillo Filippo Ludovico Borghese",
+     "dates": "1775–1832",
+     "role": "Married Pauline Bonaparte in 1803",
+     "row": 7,
+     "of": [
+      "paolo"
+     ],
+     "kind": "later",
+     "claim": "bor-pauline"
+    }
+   ],
+   "body": "The Borghese were Sienese before they were Roman, descended from a wool merchant whose nephew gave the family its name, and they moved to Rome in 1541.{{c:bor-origin}}{{c:bor-rome}} Camillo Borghese’s election as Paul V in 1605 turned a lawyer’s family into princes, and Wikipedia calls him an unabashed nepotist: two brothers were provided for, and his sister’s son Scipione Caffarelli was adopted, renamed and made a cardinal.{{c:bor-paul}}{{c:bor-brothers}}{{c:bor-scipione}} A marriage to Olimpia Aldobrandini later opened a claim to another family’s fortune, which took court battles until 1769 to secure.{{c:bor-aldobrandini}}",
+   "claims": [
+    {
+     "id": "bor-origin",
+     "text": "The family descends from Tiezzo da Monticiano, a 13th-century wool merchant in Siena, whose nephew Borghese gave the family its name.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Origin in Siena"
+      }
+     ]
+    },
+    {
+     "id": "bor-rome",
+     "text": "Marcantonio, head of the family and Patrician of Siena, moved to Rome in 1541. Marcantonio Borghese (1504–1574) was a politician and lawyer in papal service and the father of Camillo Borghese.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Move to Rome"
+      }
+     ]
+    },
+    {
+     "id": "bor-paul",
+     "text": "Camillo Borghese (1550–1621) was elected pope in 1605 and reigned until 1621 as Paul V. Wikipedia calls him an unabashed nepotist. He bought the structure of Palazzo Borghese in 1604 and acquired adjacent properties toward the river.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Camillo Borghese, Pope Paul V"
+      },
+      {
+       "source": "wp-borghese",
+       "locator": "Construction and patrons"
+      }
+     ]
+    },
+    {
+     "id": "bor-brothers",
+     "text": "Francesco Borghese (1556–1620) was named Duke of Rignano and general of the papal army. Giambattista Borghese (1554–1609) was named Governor of the Borgo and castellan of Castel Sant’Angelo, and was the father of Marcantonio II.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Brothers Francesco and Giambattista"
+      }
+     ]
+    },
+    {
+     "id": "bor-scipione",
+     "text": "Scipione Caffarelli (1577–1633) was the son of Paul V’s sister Ortensia. He took the name Scipione Borghese on his adoption, became a cardinal and was Paul V’s adoptive son. He moved into the palace at his uncle’s death and turned the garden into a loggia and hanging garden.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Nephew Scipione Caffarelli"
+      },
+      {
+       "source": "wp-borghese",
+       "locator": "Construction and patrons"
+      }
+     ]
+    },
+    {
+     "id": "bor-marc2",
+     "text": "Marcantonio II Borghese (1598–1658), son of Giambattista, was named Prince of Sulmona in 1610 through Paul V’s influence with Philip III of Spain, and in 1619 married Camilla Orsini.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Marcantonio II Borghese"
+      }
+     ]
+    },
+    {
+     "id": "bor-aldobrandini",
+     "text": "Paolo Borghese (1624–1646) married Olimpia Aldobrandini, Princess of Rossano. The marriage let the family claim the Aldobrandini legacy, though the right was recognised only in 1769 after long court battles.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "The Aldobrandini inheritance"
+      }
+     ]
+    },
+    {
+     "id": "bor-pauline",
+     "text": "Camillo Filippo Ludovico Borghese (1775–1832) married Napoleon’s sister Pauline Bonaparte in 1803 and was later named Duke of Guastalla in 1806.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-borghese",
+       "locator": "Camillo and Pauline Bonaparte"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-borghese",
+    "wp-borghese"
+   ],
+   "gallery": [
+    "bor-paul",
+    "bor-scipione"
+   ],
+   "facts": [
+    "Wikipedia’s own word for Paul V is an unabashed nepotist.{{c:bor-paul}}",
+    "The cardinal who built the Borghese collection was born Scipione Caffarelli; he was the pope’s sister’s son, adopted, renamed and given a hat.{{c:bor-scipione}}",
+    "One brother got a duchy and the army, the other got Castel Sant’Angelo.{{c:bor-brothers}}",
+    "A marriage to Olimpia Aldobrandini opened a claim to her family’s fortune that took until 1769 and a long run of court cases to make good.{{c:bor-aldobrandini}}",
+    "Camillo Borghese married Napoleon’s sister Pauline in 1803.{{c:bor-pauline}}"
+   ]
+  },
+  {
+   "id": "pamphilj",
+   "name": "Pamphilj and Doria Pamphilj",
+   "origin": "Gubbio, in Umbria",
+   "palazzi": [
+    "pamphilj-navona",
+    "doria-pamphilj"
+   ],
+   "lede": "Two palaces, one pope, and a widow who married the right heiress out of a cardinal’s hat.",
+   "people": [
+    {
+     "id": "gubbio",
+     "name": "The Gubbio family",
+     "dates": "",
+     "role": "From Gubbio; in Rome under Innocent VIII",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "pam-origin"
+    },
+    {
+     "id": "innocent",
+     "name": "Giovanni Battista Pamphilj",
+     "dates": "",
+     "role": "Pope Innocent X; rebuilt the family house on Piazza Navona",
+     "row": 2,
+     "of": [
+      "gubbio"
+     ],
+     "kind": "later",
+     "pal": "pamphilj-navona",
+     "claim": "pam-innocent"
+    },
+    {
+     "id": "olimpia",
+     "name": "Olimpia Maidalchini",
+     "dates": "",
+     "role": "The pope’s sister-in-law and closest adviser",
+     "row": 2,
+     "of": [
+      "gubbio"
+     ],
+     "kind": "later",
+     "claim": "pam-olimpia"
+    },
+    {
+     "id": "camillo",
+     "name": "Camillo Pamphilj",
+     "dates": "died 1666",
+     "role": "The pope’s nephew; gave up a cardinal’s hat to marry",
+     "row": 3,
+     "of": [
+      "olimpia"
+     ],
+     "kind": "direct",
+     "pal": "doria-pamphilj",
+     "claim": "pam-camillo"
+    },
+    {
+     "id": "olimpiaa",
+     "name": "Olimpia Aldobrandini",
+     "dates": "",
+     "role": "Widow of Paolo Borghese; her marriage brought the Palazzo Aldobrandini in",
+     "row": 3,
+     "of": [],
+     "kind": "direct",
+     "pal": "doria-pamphilj",
+     "claim": "pam-aldo",
+     "spouse": "camillo"
+    },
+    {
+     "id": "benedetto",
+     "name": "Cardinal Benedetto Pamphilj",
+     "dates": "",
+     "role": "Son of Camillo and Olimpia; made cardinal in 1681",
+     "row": 4,
+     "of": [
+      "camillo"
+     ],
+     "kind": "direct",
+     "claim": "pam-benedetto"
+    },
+    {
+     "id": "anna",
+     "name": "Anna Pamphilj",
+     "dates": "",
+     "role": "Camillo’s daughter; married Giovanni Andrea III Doria Landi in 1671",
+     "row": 4,
+     "of": [
+      "camillo"
+     ],
+     "kind": "direct",
+     "claim": "pam-doria"
+    },
+    {
+     "id": "andrea",
+     "name": "Andrea IV Doria Pamphilj Landi",
+     "dates": "",
+     "role": "Combined the names in 1763, after the Pamphilj line ended",
+     "row": 5,
+     "of": [
+      "anna"
+     ],
+     "kind": "direct",
+     "pal": "doria-pamphilj",
+     "claim": "pam-doria"
+    }
+   ],
+   "body": "The Pamphilj came from Gubbio and moved to Rome in the late 15th century.{{c:pam-origin}} Their pope, Innocent X, rebuilt the family house on Piazza Navona into something fit for the rank, and the woman everyone dealt with was his sister-in-law Olimpia Maidalchini.{{c:pam-innocent}}{{c:pam-olimpia}} Her son Camillo gave up a cardinal’s hat to marry Olimpia Aldobrandini, the widow of Paolo Borghese, and her Palazzo Aldobrandini on the Corso came with her; it is the Doria Pamphilj gallery today.{{c:pam-camillo}}{{c:pam-aldo}} A daughter’s marriage to a Genoese Doria in 1671 explains the double name, fixed in 1763 once the Roman line had died out.{{c:pam-doria}}",
+   "claims": [
+    {
+     "id": "pam-origin",
+     "text": "The surname originated in Gubbio and the family moved to Rome under Pope Innocent VIII (1484–1492).",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-pamphilj",
+       "locator": "Family origin"
+      }
+     ]
+    },
+    {
+     "id": "pam-innocent",
+     "text": "Giovanni Battista Pamphilj was elected pope and reigned as Innocent X from 1644 to 1655. His new rank created a wish for a larger family residence, and Girolamo Rainaldi received the commission for the palace on Piazza Navona, which absorbed the earlier Pamphilj palace and the Palazzo Cibo.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-pamphilj",
+       "locator": "Innocent X"
+      },
+      {
+       "source": "wp-pamphilj",
+       "locator": "History"
+      }
+     ]
+    },
+    {
+     "id": "pam-olimpia",
+     "text": "Olimpia Maidalchini was the pope’s sister-in-law and close adviser, and the mother of Camillo Francesco Maria Pamphili.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-pamphilj",
+       "locator": "Olimpia Maidalchini"
+      }
+     ]
+    },
+    {
+     "id": "pam-camillo",
+     "text": "Camillo Pamphili, the pope’s nephew and Olimpia Maidalchini’s son, renounced his cardinalate to marry Olimpia Aldobrandini, widow of Paolo Borghese.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-pamphilj",
+       "locator": "Camillo Pamphili"
+      }
+     ]
+    },
+    {
+     "id": "pam-aldo",
+     "text": "Camillo Pamphilj married the widowed Olimpia Borghese, born an Aldobrandini, who brought the Palazzo Aldobrandini into the Pamphilj family. From 1654 Camillo enlarged it considerably, and he died in 1666 with building going on under his sons.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-palazzo-doria",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "pam-benedetto",
+     "text": "Benedetto Pamphili, son of Camillo Pamphili and Olimpia Aldobrandini, was created cardinal by Innocent XI in 1681.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-pamphilj",
+       "locator": "Benedetto Pamphili"
+      }
+     ]
+    },
+    {
+     "id": "pam-doria",
+     "text": "Camillo’s daughter Anna married Giovanni Andrea III Doria Landi in 1671; the Roman Pamphilj line ended in 1760 and in 1763 Andrea IV combined the names into Doria-Pamphilj-Landi.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-palazzo-doria",
+       "locator": "The names"
+      },
+      {
+       "source": "fam-pamphilj",
+       "locator": "End of the male line"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-pamphilj",
+    "wp-pamphilj",
+    "wp-palazzo-doria"
+   ],
+   "gallery": [
+    "pam-innocent",
+    "pam-olimpia",
+    "ald-olimpia"
+   ],
+   "facts": [
+    "The most powerful person at Innocent X’s court was his sister-in-law, Olimpia Maidalchini.{{c:pam-olimpia}}",
+    "Her son Camillo gave up a cardinal’s hat in order to marry, and the woman he married brought a palace with her.{{c:pam-camillo}}{{c:pam-aldo}}",
+    "That is why one family ended up with two palaces often called by the same name, which confused Romans for a century.{{c:pam-aldo}}",
+    "The double name is a Genoese marriage of 1671, made official in 1763 once the Roman line had died out.{{c:pam-doria}}"
+   ]
+  },
+  {
+   "id": "farnese",
+   "name": "Farnese",
+   "origin": "Castrum Farneti in Tuscia, north of Rome",
+   "palazzi": [
+    "farnese"
+   ],
+   "lede": "A mistress, a cardinal’s hat, and a duchy carved out for the pope’s own son.",
+   "people": [
+    {
+     "id": "ranuccio",
+     "name": "Ranuccio Farnese the Elder",
+     "dates": "1390–1450",
+     "role": "Expanded the family’s land toward Lake Bolsena and Montalto",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "far-origin"
+    },
+    {
+     "id": "pierluigi0",
+     "name": "Pier Luigi Farnese",
+     "dates": "",
+     "role": "Ranuccio’s son; married into the Caetani family",
+     "row": 2,
+     "of": [
+      "ranuccio"
+     ],
+     "kind": "direct",
+     "claim": "far-giulia"
+    },
+    {
+     "id": "giulia",
+     "name": "Giulia Farnese",
+     "dates": "",
+     "role": "Mistress of Alexander VI; persuaded the pope to make her brother a cardinal",
+     "row": 3,
+     "of": [
+      "pierluigi0"
+     ],
+     "kind": "direct",
+     "claim": "far-giulia"
+    },
+    {
+     "id": "alessandro",
+     "name": "Alessandro Farnese",
+     "dates": "1468–1549",
+     "role": "Pope Paul III from 1534; built the palace on Campo de’ Fiori",
+     "row": 3,
+     "of": [
+      "pierluigi0"
+     ],
+     "kind": "direct",
+     "pal": "farnese",
+     "claim": "far-paul"
+    },
+    {
+     "id": "pierluigi",
+     "name": "Pier Luigi Farnese",
+     "dates": "1503–1547",
+     "role": "The pope’s son; Duke of Castro, then of Parma in 1545. Assassinated",
+     "row": 4,
+     "of": [
+      "alessandro"
+     ],
+     "kind": "direct",
+     "claim": "far-pierluigi"
+    },
+    {
+     "id": "card",
+     "name": "Cardinal Alessandro Farnese",
+     "dates": "1520–1589",
+     "role": "Made cardinal at fourteen, two months after the election; patron of the arts",
+     "row": 5,
+     "of": [
+      "pierluigi"
+     ],
+     "kind": "direct",
+     "pal": "farnese",
+     "claim": "far-cardinal"
+    },
+    {
+     "id": "ottavio",
+     "name": "Ottavio Farnese",
+     "dates": "1524–1586",
+     "role": "Pier Luigi’s son; Duke of Parma and Piacenza. Married Margaret of Austria",
+     "row": 5,
+     "of": [
+      "pierluigi"
+     ],
+     "kind": "direct",
+     "claim": "far-ottavio"
+    },
+    {
+     "id": "odoardo",
+     "name": "Cardinal Odoardo Farnese",
+     "dates": "",
+     "role": "Great-great-grandson of Paul III; commissioned Annibale Carracci’s gallery from 1597",
+     "row": 6,
+     "of": [
+      "ottavio"
+     ],
+     "kind": "later",
+     "pal": "farnese",
+     "claim": "far-odoardo"
+    },
+    {
+     "id": "antonio",
+     "name": "Antonio Farnese",
+     "dates": "1679–1731",
+     "role": "The eighth and last Farnese Duke of Parma; died without direct heirs",
+     "row": 7,
+     "of": [
+      "odoardo"
+     ],
+     "kind": "later",
+     "claim": "far-end"
+    },
+    {
+     "id": "elisabetta",
+     "name": "Elisabetta Farnese",
+     "dates": "1692–1766",
+     "role": "Queen of Spain; her sons inherited, and the palace went to the Bourbons of Naples",
+     "row": 8,
+     "of": [
+      "antonio"
+     ],
+     "kind": "direct",
+     "pal": "farnese",
+     "claim": "far-bourbon"
+    }
+   ],
+   "body": "The Farnese were minor feudatories in Tuscia who rose through a woman and a pope. Giulia Farnese, mistress of Alexander VI, persuaded him to make her brother Alessandro a cardinal; forty years later that brother was Paul III.{{c:far-giulia}}{{c:far-paul}} He carved a duchy out of papal land for his illegitimate son Pier Luigi and made a fourteen-year-old grandson a cardinal two months after his election.{{c:far-pierluigi}}{{c:far-cardinal}} When the last duke died in 1731 the inheritance passed through a niece who was Queen of Spain, which is how a Roman palace ended up belonging to the Bourbon kings of Naples, and then to France.{{c:far-end}}{{c:far-bourbon}}",
+   "claims": [
+    {
+     "id": "far-origin",
+     "text": "The family claimed origins around AD 984 and took its name from Castrum Farneti. In the 12th century they were minor feudatories near Tuscania and Orvieto, returning to Tuscia in 1319 and acquiring Farnese and Ischia di Castro. Ranuccio Farnese the Elder (1390–1450) expanded their territory toward Lake Bolsena and Montalto.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "far-giulia",
+     "text": "Ranuccio’s son Pier Luigi married into the Caetani family. His daughter Giulia Farnese became a mistress of Pope Alexander VI and persuaded the pope to make her brother Alessandro a cardinal.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Giulia Farnese and Alexander VI"
+      }
+     ]
+    },
+    {
+     "id": "far-paul",
+     "text": "Alessandro Farnese (1468–1549) became cardinal through Giulia’s influence, was elected pope in 1534 as Paul III and died in 1549.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Alessandro Farnese, Pope Paul III"
+      }
+     ]
+    },
+    {
+     "id": "far-pierluigi",
+     "text": "Paul III’s illegitimate son Pier Luigi (1503–1547) received the title of gonfaloniere, the town of Castro and the Duchy of Castro, and in 1545 territory that became the Duchy of Parma. He was assassinated in 1547 by his new subjects under a Spanish mandate.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Pier Luigi Farnese"
+      }
+     ]
+    },
+    {
+     "id": "far-cardinal",
+     "text": "Two months after his election Paul III made his fourteen-year-old grandson Alessandro a cardinal deacon. Cardinal Alessandro (1520–1589) remained influential in the Curia and as a patron of the arts until his death.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Cardinal Alessandro"
+      }
+     ]
+    },
+    {
+     "id": "far-ottavio",
+     "text": "Ottavio (1524–1586), Pier Luigi’s son, was established on the ducal throne by Paul III, married Margaret, Charles V’s eldest illegitimate daughter, and received the title Duke of Piacenza.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Ottavio"
+      }
+     ]
+    },
+    {
+     "id": "far-odoardo",
+     "text": "Cardinal Odoardo Farnese, a great-great-grandson of Paul III, commissioned Annibale Carracci and his workshop to decorate the barrel-vaulted gallery on the piano nobile. Work began in 1597 and was not wholly finished until 1608.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-farnese-gallery",
+       "locator": "Commission"
+      }
+     ]
+    },
+    {
+     "id": "far-end",
+     "text": "Antonio Farnese (1679–1731), the eighth and last Farnese Duke of Parma, died without direct heirs in 1731 and the family lost Parma and Piacenza that year.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "End of the male line"
+      }
+     ]
+    },
+    {
+     "id": "far-bourbon",
+     "text": "When the last Farnese duke died in 1731, his niece Elizabeth Farnese, Queen of Spain (1692–1766), passed her claim to her sons Don Carlos, later Carlos III of Spain, and Filippo. The Bourbon kings of Naples inherited the palace from the Farnese and the French government bought it from them in 1874.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-farnese",
+       "locator": "Elisabetta Farnese"
+      },
+      {
+       "source": "wp-farnese",
+       "locator": "Later owners"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-farnese",
+    "wp-farnese",
+    "wp-farnese-gallery"
+   ],
+   "gallery": [
+    "far-paul",
+    "far-cardinal"
+   ],
+   "facts": [
+    "The family’s rise began with a pope’s mistress: Giulia Farnese persuaded Alexander VI to make her brother a cardinal, and the brother became Paul III.{{c:far-giulia}}{{c:far-paul}}",
+    "Two months after his election Paul III made his fourteen-year-old grandson a cardinal.{{c:far-cardinal}}",
+    "He carved the Duchy of Parma out of papal territory for his illegitimate son, who was murdered by his own subjects two years later.{{c:far-pierluigi}}",
+    "The Roman palace left Italy’s greatest collection behind: the Farnese marbles are in Naples, because the inheritance went there with a Bourbon king.{{c:far-bourbon}}"
+   ]
+  },
+  {
+   "id": "chigi",
+   "name": "Chigi",
+   "origin": "Siena, bankers to the popes",
+   "palazzi": [
+    "chigi"
+   ],
+   "lede": "The bank that financed Julius II, and the name that now means the Italian government.",
+   "claimed": {
+    "label": "Counts of Ardenghesca",
+    "sub": "a claimed descent, not a documented one",
+    "claim": "chi-ardenghesca"
+   },
+   "people": [
+    {
+     "id": "alemanno",
+     "name": "Alemanno Chigi",
+     "dates": "13th century",
+     "role": "Counsellor of Siena; the earliest sure mention of the name",
+     "row": 1,
+     "of": [
+      "__claimed"
+     ],
+     "kind": "later",
+     "claim": "chi-alemanno"
+    },
+    {
+     "id": "mariano",
+     "name": "Mariano Chigi",
+     "dates": "1439–1504",
+     "role": "Sienese banker and ambassador; founded the Roman branch",
+     "row": 2,
+     "of": [
+      "alemanno"
+     ],
+     "kind": "later",
+     "claim": "chi-mariano"
+    },
+    {
+     "id": "agostino",
+     "name": "Agostino Chigi",
+     "dates": "1465–1520",
+     "role": "Built the villa now called the Farnesina; Julius II’s banker",
+     "row": 3,
+     "of": [
+      "mariano"
+     ],
+     "kind": "direct",
+     "claim": "chi-agostino"
+    },
+    {
+     "id": "fabio",
+     "name": "Fabio Chigi",
+     "dates": "",
+     "role": "Pope Alexander VII from 1655; gave the family the Roman patriciate",
+     "row": 4,
+     "of": [
+      "agostino"
+     ],
+     "kind": "later",
+     "claim": "chi-alexander"
+    },
+    {
+     "id": "flavio",
+     "name": "Cardinal Flavio I Chigi",
+     "dates": "1631–1693",
+     "role": "The cardinal-nephew; the library hall was built for his books",
+     "row": 5,
+     "of": [
+      "fabio"
+     ],
+     "kind": "nephew",
+     "pal": "chigi",
+     "claim": "chi-flavio"
+    },
+    {
+     "id": "agostino2",
+     "name": "Agostino Chigi",
+     "dates": "",
+     "role": "Prince of the Holy Roman Empire, 1659; married a Borghese",
+     "row": 5,
+     "of": [
+      "fabio"
+     ],
+     "kind": "nephew",
+     "pal": "chigi",
+     "claim": "chi-prince"
+    },
+    {
+     "id": "ludovico",
+     "name": "Prince Ludovico Chigi Albani della Rovere",
+     "dates": "1866–1951",
+     "role": "Grand Master of the Order of Malta, 1931 to 1951",
+     "row": 6,
+     "of": [
+      "agostino2"
+     ],
+     "kind": "later",
+     "claim": "chi-later"
+    }
+   ],
+   "body": "The Chigi were Sienese bankers who claimed descent from the counts of Ardenghesca, a claim Wikipedia marks as such.{{c:chi-ardenghesca}} Mariano Chigi founded the Roman branch, and his son Agostino became rich enough to act as Julius II’s finance minister and to build the villa on the Tiber that is now called the Farnesina.{{c:chi-mariano}}{{c:chi-agostino}} The papacy came later, with Fabio Chigi’s election as Alexander VII in 1655; the family bought the palace on Piazza Colonna four years later.{{c:chi-alexander}}{{c:chi-palace}}",
+   "claims": [
+    {
+     "id": "chi-ardenghesca",
+     "text": "The family is described as Sienese, descended from the counts of Ardenghesca, who held castles in the Maremma in southern Tuscany. Wikipedia calls this descent a claim, not a documented fact.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "chi-alemanno",
+     "text": "The earliest authentic mention of the family is Alemanno, a counsellor of the Republic of Siena, in the 13th century.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "chi-mariano",
+     "text": "Mariano Chigi (1439–1504), a banker and twice Sienese ambassador to Popes Alexander VI and Julius II, founded the Roman branch.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "chi-agostino",
+     "text": "Agostino Chigi (1465–1520) was an immensely rich banker and the builder of the palace and gardens later known as the Farnesina, decorated by Raphael, Sebastiano del Piombo, Giulio Romano and Il Sodoma. Julius II made him practically his finance minister.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "Agostino Chigi"
+      }
+     ]
+    },
+    {
+     "id": "chi-alexander",
+     "text": "Cardinal Fabio Chigi was elected pope as Alexander VII at the conclave of 1655 and conferred the Roman patriciate on his family.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "Fabio Chigi"
+      }
+     ]
+    },
+    {
+     "id": "chi-palace",
+     "text": "In 1659 the House of Chigi, a family of bankers from Siena, bought the palace on Piazza Colonna, and Felice della Greca and Giovanni Battista Contini remodelled it.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-chigi",
+       "locator": "Chigi purchase"
+      }
+     ]
+    },
+    {
+     "id": "chi-flavio",
+     "text": "Flavio I Chigi (1631–1693) was the cardinal-nephew and an art collector, and built Villa Cetinale in 1680. Agostino Chigi commissioned the Library Hall at the end of the 17th century to house Cardinal Flavio Chigi’s library.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "The nephews"
+      },
+      {
+       "source": "wp-chigi",
+       "locator": "Library Hall"
+      }
+     ]
+    },
+    {
+     "id": "chi-prince",
+     "text": "Agostino, son of Prince Augusto, was made a prince of the Holy Roman Empire by Leopold I in 1659, married Maria Virginia Borghese and acquired the principalities of Farnese in 1658, Campagnano in 1661 and Ariccia.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "The nephews"
+      }
+     ]
+    },
+    {
+     "id": "chi-later",
+     "text": "Prince Ludovico Chigi Albani della Rovere (1866–1951) was Grand Master of the Sovereign Military Order of Malta from 1931 to 1951, and his son Prince Sigismondo Chigi (1894–1982) was the last Hereditary Marshal of the Holy Roman Church, an office abolished in 1968.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-chigi",
+       "locator": "The Chigi-Albani line"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-chigi",
+    "wp-chigi"
+   ],
+   "gallery": [
+    "chi-alexander",
+    "chi-agostino"
+   ],
+   "facts": [
+    "Agostino Chigi was rich enough to serve as Julius II’s finance minister in all but name, and he hired Raphael to decorate his villa.{{c:chi-agostino}}",
+    "The family bought the palace on Piazza Colonna in 1659, four years after one of them became pope.{{c:chi-alexander}}{{c:chi-palace}}",
+    "The library built for Cardinal Flavio’s books eventually went to the Vatican.{{c:chi-flavio}}",
+    "A Chigi was Grand Master of the Order of Malta from 1931 to 1951, and another held the last hereditary marshalship of the Holy Roman Church until the office was abolished in 1968.{{c:chi-later}}"
+   ]
+  },
+  {
+   "id": "medici",
+   "name": "Medici",
+   "origin": "The Mugello, north of Florence",
+   "palazzi": [
+    "madama",
+    "cancelleria"
+   ],
+   "lede": "Florence’s bankers kept a house in Rome, and it is still the Italian Senate.",
+   "people": [
+    {
+     "id": "mugello",
+     "name": "The Mugello family",
+     "dates": "from 1230",
+     "role": "First mentioned in a document of 1230; the name is the plural of medico",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "med-origin"
+    },
+    {
+     "id": "lorenzo",
+     "name": "Lorenzo the Magnificent",
+     "dates": "1449–1492",
+     "role": "Put his son in the church early",
+     "row": 2,
+     "of": [
+      "mugello"
+     ],
+     "kind": "later",
+     "claim": "med-lorenzo"
+    },
+    {
+     "id": "giovanni",
+     "name": "Giovanni de’ Medici",
+     "dates": "",
+     "role": "Pope Leo X, 1513–1521; Palazzo Madama is tied to him",
+     "row": 3,
+     "of": [
+      "lorenzo"
+     ],
+     "kind": "direct",
+     "pal": "madama",
+     "claim": "med-leo"
+    },
+    {
+     "id": "giulio",
+     "name": "Giulio de’ Medici",
+     "dates": "1478–1535",
+     "role": "Pope Clement VII, 1523–1534; held the Cancelleria as Vice-Chancellor",
+     "row": 3,
+     "of": [
+      "lorenzo"
+     ],
+     "kind": "direct",
+     "pal": "cancelleria",
+     "claim": "med-clement"
+    },
+    {
+     "id": "alessandro",
+     "name": "Alessandro de’ Medici",
+     "dates": "died 1537",
+     "role": "Duke of Florence; inherited Palazzo Madama in 1534",
+     "row": 4,
+     "of": [
+      "giulio"
+     ],
+     "kind": "later",
+     "pal": "madama",
+     "claim": "med-alessandro"
+    },
+    {
+     "id": "margaret",
+     "name": "Margaret of Austria",
+     "dates": "",
+     "role": "Natural daughter of Charles V, called la Madama. The palace is named for her",
+     "row": 4,
+     "of": [],
+     "kind": "direct",
+     "pal": "madama",
+     "claim": "med-margaret",
+     "spouse": "alessandro"
+    },
+    {
+     "id": "giangastone",
+     "name": "Gian Gastone de’ Medici",
+     "dates": "died 1737",
+     "role": "The last Medici Grand Duke; at his death the palace went to the Lorraine",
+     "row": 5,
+     "of": [
+      "alessandro"
+     ],
+     "kind": "later",
+     "pal": "madama",
+     "claim": "med-end"
+    }
+   ],
+   "body": "The Medici of this guide are the Roman end of a Florentine business. Two of them were popes within ten years of each other, Leo X and Clement VII, and both had held the house on Piazza Navona that became Palazzo Madama.{{c:med-leo}}{{c:med-clement}} The name on the building belongs to Margaret of Austria, the emperor’s natural daughter, who married Alessandro de’ Medici in 1536 and was left a widow a year later.{{c:med-alessandro}}{{c:med-margaret}} When the Tuscan line ran out in 1737 the palace followed the Grand Duchy to the house of Lorraine, and the papacy bought it in 1755.{{c:med-end}}",
+   "claims": [
+    {
+     "id": "med-origin",
+     "text": "The family came from the agricultural Mugello region north of Florence and is first mentioned in a document of 1230. The origin of the name is uncertain; Medici is the plural of medico, meaning medical doctor.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-medici",
+       "locator": "Origin"
+      }
+     ]
+    },
+    {
+     "id": "med-lorenzo",
+     "text": "Lorenzo de’ Medici (1449–1492) was called the Magnificent, and his son Giovanni was placed in the church at an early age.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-medici",
+       "locator": "Lorenzo the Magnificent"
+      }
+     ]
+    },
+    {
+     "id": "med-leo",
+     "text": "Giovanni de’ Medici, son of Lorenzo the Magnificent, became Pope Leo X and reigned 1513–1521. Palazzo Madama is tied to him, and when he died in 1521 it passed to his cousin Giulio de’ Medici.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-medici",
+       "locator": "Giovanni, Pope Leo X"
+      },
+      {
+       "source": "senato-madama-ground",
+       "locator": "Ground floor"
+      }
+     ]
+    },
+    {
+     "id": "med-clement",
+     "text": "Lorenzo adopted his brother Giuliano’s illegitimate son Giulio de’ Medici (1478–1535), who became Pope Clement VII and reigned 1523–1534. In 1517 Leo X gave the Palazzo della Cancelleria to his cousin Cardinal Giulio de’ Medici, the Vice-Chancellor, which is how that palace got its name.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-medici",
+       "locator": "Giulio de’ Medici"
+      },
+      {
+       "source": "wp-cancelleria",
+       "locator": "Seizure"
+      }
+     ]
+    },
+    {
+     "id": "med-alessandro",
+     "text": "Alessandro de’ Medici was made Duke in 1531 and married Charles V’s daughter Margaret of Austria in 1536; his cousin Lorenzino assassinated him in 1537. Wikipedia reports his parentage as uncertain, calling him the illegitimate nephew of Clement VII, reputedly his son, while a table lists him as the illegitimate son of Lorenzo II, Duke of Urbino, or of Clement VII. He inherited Palazzo Madama in 1534.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "fam-medici",
+       "locator": "Alessandro de’ Medici"
+      },
+      {
+       "source": "senato-madama-ground",
+       "locator": "Ground floor"
+      }
+     ]
+    },
+    {
+     "id": "med-margaret",
+     "text": "Alessandro de’ Medici died in 1537 and the palace was assigned in usufruct to his widow Margaret of Austria, called the Madama, natural daughter of Charles V and Duchess of Parma and Piacenza, who lived in it for about thirty years.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "tr-madama-en",
+       "locator": "History"
+      },
+      {
+       "source": "senato-madama-margaret",
+       "locator": "The Madama of Rome"
+      }
+     ]
+    },
+    {
+     "id": "med-end",
+     "text": "Gian Gastone de’ Medici, the last Medici Grand Duke, died on 9 July 1737 and Tuscany passed to the Habsburg-Lorraine dynasty. Palazzo Madama passed with the Grand Duchy from the Medici to the Lorraine family, and in 1755 Pope Benedict XIV bought it.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-medici",
+       "locator": "End of the main line"
+      },
+      {
+       "source": "senato-madama-intro",
+       "locator": "Storia"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-medici",
+    "senato-madama-ground",
+    "senato-madama-margaret",
+    "senato-madama-intro",
+    "tr-madama-en",
+    "wp-cancelleria"
+   ],
+   "gallery": [
+    "med-leo",
+    "med-clement",
+    "med-margaret"
+   ],
+   "facts": [
+    "Two Medici popes within a decade: Leo X from 1513 and Clement VII from 1523.{{c:med-leo}}{{c:med-clement}}",
+    "Palazzo Madama takes its name from a woman who was married into the family at fourteen and widowed at fifteen.{{c:med-alessandro}}{{c:med-margaret}}",
+    "Wikipedia cannot settle whether Alessandro de’ Medici was Clement VII’s nephew or his son.{{c:med-alessandro}}",
+    "When the Tuscan line ended in 1737 the palace went with the Grand Duchy to the house of Lorraine, and the papacy had to buy it back in 1755.{{c:med-end}}"
+   ]
+  },
+  {
+   "id": "riario",
+   "name": "Riario",
+   "origin": "Savona, near Genoa",
+   "palazzi": [
+    "cancelleria",
+    "altemps",
+    "corsini"
+   ],
+   "lede": "A sister’s marriage to the future Sixtus IV, and three palaces in this guide.",
+   "people": [
+    {
+     "id": "paolo",
+     "name": "Paolo Riario",
+     "dates": "",
+     "role": "Married Bianca della Rovere, sister of Francesco della Rovere, the future Sixtus IV",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "ria-rovere"
+    },
+    {
+     "id": "bianca",
+     "name": "Bianca della Rovere",
+     "dates": "",
+     "role": "Sister of the future Pope Sixtus IV",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "ria-rovere",
+     "spouse": "paolo"
+    },
+    {
+     "id": "girolamo",
+     "name": "Girolamo Riario",
+     "dates": "1443–1488",
+     "role": "Lord of Imola and Forlì; built the first palace on the Altemps site",
+     "row": 2,
+     "of": [
+      "paolo"
+     ],
+     "kind": "direct",
+     "pal": "altemps",
+     "claim": "ria-girolamo"
+    },
+    {
+     "id": "pietro",
+     "name": "Cardinal Pietro Riario",
+     "dates": "1445–1474",
+     "role": "One of the family’s two prominent cardinals",
+     "row": 2,
+     "of": [
+      "paolo"
+     ],
+     "kind": "later",
+     "claim": "ria-cardinals"
+    },
+    {
+     "id": "raffaele",
+     "name": "Cardinal Raffaele Riario",
+     "dates": "1461–1521",
+     "role": "Camerlengo; built the Cancelleria, and the villa on the Corsini site",
+     "row": 2,
+     "of": [
+      "paolo"
+     ],
+     "kind": "later",
+     "pal": "cancelleria",
+     "claim": "ria-raffaele"
+    },
+    {
+     "id": "caterina",
+     "name": "Caterina Sforza",
+     "dates": "1463–1509",
+     "role": "Married Girolamo in 1477; illegitimate daughter of the Duke of Milan",
+     "row": 3,
+     "of": [
+      "girolamo"
+     ],
+     "kind": "direct",
+     "claim": "ria-sforza",
+     "spouse": "girolamo"
+    },
+    {
+     "id": "sforza",
+     "name": "The Riario Sforza branch",
+     "dates": "",
+     "role": "Cardinals Tommaso and Sisto; a cadet branch took the Barberini title of Carbognano",
+     "row": 4,
+     "of": [
+      "caterina"
+     ],
+     "kind": "later",
+     "claim": "ria-sforza2"
+    }
+   ],
+   "body": "The Riario owed everything to one marriage: Paolo Riario married Bianca della Rovere, and her brother Francesco became Sixtus IV.{{c:ria-rovere}} Three buildings in this guide started as Riario property. Girolamo began the palace that the Altemps later bought, Raffaele built the Cancelleria with stone taken from the Theatre of Pompey, and the villa that became Palazzo Corsini was his too.{{c:ria-girolamo}}{{c:ria-raffaele}} Girolamo’s support for the Pazzi conspiracy in 1478 shows what kind of family it was.{{c:ria-pazzi}}",
+   "claims": [
+    {
+     "id": "ria-rovere",
+     "text": "The family came from Savona near Genoa and was closely associated with the Papal States. Its ascent came through the marriage of Paolo Riario to Bianca della Rovere, the sister of Francesco della Rovere, the future Pope Sixtus IV.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-riario",
+       "locator": "Origin"
+      }
+     ]
+    },
+    {
+     "id": "ria-girolamo",
+     "text": "Girolamo Riario (1443–1488), Paolo’s son, was Lord of Imola and then of Forlì. Palazzo Altemps was built for Girolamo Riario, a nephew of Pope Sixtus IV, with construction beginning in 1477.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-riario",
+       "locator": "Girolamo Riario"
+      },
+      {
+       "source": "wp-altemps",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "ria-cardinals",
+     "text": "The family’s two prominent cardinals were Pietro Riario (1445–1474) and Raffaele Riario (1461–1521). Wikipedia’s family page does not state their relationship to Paolo.",
+     "certainty": "interpretation",
+     "citations": [
+      {
+       "source": "fam-riario",
+       "locator": "Cardinals"
+      }
+     ]
+    },
+    {
+     "id": "ria-raffaele",
+     "text": "The Palazzo della Cancelleria was built between 1489 and 1513 for Cardinal Raffaele Riario, Camerlengo of the Holy Roman Church. The first building on the Corsini site was a villa of the Riario family, commissioned by Cardinal Raffaele Riario.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-cancelleria",
+       "locator": "Built and funded"
+      },
+      {
+       "source": "wp-palazzo-corsini",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "ria-pazzi",
+     "text": "In 1478 Girolamo supported the Pazzi conspiracy against the Medici.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-riario",
+       "locator": "Girolamo Riario"
+      }
+     ]
+    },
+    {
+     "id": "ria-sforza",
+     "text": "In 1477 Girolamo married Caterina Sforza (1463–1509), the illegitimate daughter of Galeazzo Maria Sforza, Duke of Milan. After the marriage he was also Lord of Forlì.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-riario",
+       "locator": "Girolamo and Caterina Sforza"
+      }
+     ]
+    },
+    {
+     "id": "ria-sforza2",
+     "text": "The family is sometimes referred to as Riario-Sforza, with Cardinal Tommaso Riario Sforza (1782–1857) and Cardinal Sisto Riario Sforza (1810–1877). The current head holds the title Prince of Ardore, and a cadet branch inherited the title Prince of Carbognano from the Barberini.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-riario",
+       "locator": "Riario Sforza branch"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-riario",
+    "wp-cancelleria",
+    "wp-altemps",
+    "wp-palazzo-corsini"
+   ],
+   "gallery": [
+    "ria-sixtus",
+    "ria-raffaele",
+    "ria-caterina"
+   ],
+   "facts": [
+    "Everything the family had came from one marriage: Paolo Riario married the sister of the man who became Sixtus IV.{{c:ria-rovere}}",
+    "Three buildings in this guide began as Riario property: the Cancelleria, the palace the Altemps later bought, and the villa that became Palazzo Corsini.{{c:ria-girolamo}}{{c:ria-raffaele}}",
+    "Girolamo Riario backed the Pazzi conspiracy against the Medici in 1478.{{c:ria-pazzi}}",
+    "He married Caterina Sforza, who held Forlì against Cesare Borgia after his death.{{c:ria-sforza}}"
+   ]
+  },
+  {
+   "id": "aldobrandini",
+   "name": "Aldobrandini",
+   "origin": "Florence",
+   "palazzi": [
+    "chigi",
+    "doria-pamphilj"
+   ],
+   "lede": "One heiress carried this family’s fortune into two others.",
+   "people": [
+    {
+     "id": "florence",
+     "name": "The Florentine family",
+     "dates": "",
+     "role": "Held the great civic offices of medieval Florence",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "ald-origin"
+    },
+    {
+     "id": "ippolito",
+     "name": "Ippolito Aldobrandini",
+     "dates": "",
+     "role": "Pope Clement VIII; the family’s Roman fortune was made here",
+     "row": 2,
+     "of": [
+      "florence"
+     ],
+     "kind": "later",
+     "claim": "ald-clement"
+    },
+    {
+     "id": "cinzio",
+     "name": "Cardinal Cinzio Passeri Aldobrandini",
+     "dates": "",
+     "role": "Cardinal-nephew, raised to the cardinalate in 1593",
+     "row": 3,
+     "of": [
+      "ippolito"
+     ],
+     "kind": "nephew",
+     "claim": "ald-nephews"
+    },
+    {
+     "id": "pietro",
+     "name": "Cardinal Pietro Aldobrandini",
+     "dates": "1571–1621",
+     "role": "Cardinal-nephew from 1593; bought the family house back in 1616",
+     "row": 3,
+     "of": [
+      "ippolito"
+     ],
+     "kind": "nephew",
+     "pal": "chigi",
+     "claim": "ald-pietro"
+    },
+    {
+     "id": "olimpia",
+     "name": "Olimpia Aldobrandini",
+     "dates": "",
+     "role": "Married Paolo Borghese, then Camillo Pamphilj, carrying the fortune to both",
+     "row": 4,
+     "of": [
+      "pietro"
+     ],
+     "kind": "later",
+     "pal": "doria-pamphilj",
+     "claim": "ald-olimpia"
+    },
+    {
+     "id": "camillo",
+     "name": "Prince Camillo Aldobrandini",
+     "dates": "born 1945",
+     "role": "Head of the family today",
+     "row": 5,
+     "of": [
+      "olimpia"
+     ],
+     "kind": "later",
+     "claim": "ald-today"
+    }
+   ],
+   "body": "The Aldobrandini were Florentines who rose in Rome with the election of Clement VIII in 1592, and two nephews were made cardinals in a single year.{{c:ald-origin}}{{c:ald-clement}}{{c:ald-nephews}} Cardinal Pietro bought back the family house on Piazza Colonna in 1616 and resumed building it, which is the palace the Chigi later bought.{{c:ald-pietro}} The family’s real legacy in this guide is Olimpia Aldobrandini, whose two marriages moved the inheritance first toward the Borghese and then into the Pamphilj, where the collection still hangs.{{c:ald-olimpia}}",
+   "claims": [
+    {
+     "id": "ald-origin",
+     "text": "The family is originally from Florence, where it held the most important municipal offices in the Middle Ages, and is now based in Rome.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-aldobrandini",
+       "locator": "Origin"
+      }
+     ]
+    },
+    {
+     "id": "ald-clement",
+     "text": "Ippolito Aldobrandini became pope as Clement VIII, dated 1592 to 1605, and the family’s Roman fortunes were made at that time.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-aldobrandini",
+       "locator": "Clement VIII"
+      }
+     ]
+    },
+    {
+     "id": "ald-nephews",
+     "text": "Cinzio Passeri Aldobrandini was a cardinal-nephew of Clement VIII, raised to the cardinalate in 1593, and Pietro Aldobrandini (1571–1621) was also raised to the cardinalate in 1593.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-aldobrandini",
+       "locator": "Nephews"
+      }
+     ]
+    },
+    {
+     "id": "ald-pietro",
+     "text": "In 1616 Cardinal Pietro Aldobrandini, Clement VIII’s nephew, bought the family home on the Corso back and resumed building. Cardinal Pietro also had the Frascati villa rebuilt by Giacomo della Porta from 1598 to 1602, completed by Carlo Maderno and Giovanni Fontana.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-chigi",
+       "locator": "Origins and construction"
+      },
+      {
+       "source": "fam-aldobrandini",
+       "locator": "Villa Aldobrandini"
+      }
+     ]
+    },
+    {
+     "id": "ald-olimpia",
+     "text": "Olimpia Aldobrandini married Paolo Borghese, and the Borghese-Aldobrandini branch descends from that marriage. She later married Camillo Pamphilj, bringing the Palazzo Aldobrandini into the Pamphilj family. The Doria, Pamphilj, Landi and Aldobrandini families merged under the surname Doria Pamphilj.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-aldobrandini",
+       "locator": "Olimpia Aldobrandini"
+      },
+      {
+       "source": "wp-palazzo-doria",
+       "locator": "Origins"
+      }
+     ]
+    },
+    {
+     "id": "ald-today",
+     "text": "Prince Camillo Aldobrandini, born 1945, is the head of the family, and his heir is Don Clemente Aldobrandini, born 1982.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-aldobrandini",
+       "locator": "Current family"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-aldobrandini",
+    "wp-chigi",
+    "wp-palazzo-doria"
+   ],
+   "gallery": [
+    "ald-clement",
+    "ald-olimpia"
+   ],
+   "facts": [
+    "Clement VIII made two nephews cardinals in the same year, 1593.{{c:ald-nephews}}",
+    "Cardinal Pietro bought the family house on Piazza Colonna back in 1616, which is the palace the Chigi later took over.{{c:ald-pietro}}",
+    "Olimpia Aldobrandini married into the Borghese and then into the Pamphilj, carrying the family fortune into both.{{c:ald-olimpia}}",
+    "The surname Doria Pamphilj, the end point of those marriages, became extinct in 2000.{{c:ald-olimpia}}"
+   ]
+  },
+  {
+   "id": "corsini",
+   "name": "Corsini",
+   "origin": "Poggibonsi and the Pesa valley, then Florence",
+   "palazzi": [
+    "corsini",
+    "consulta"
+   ],
+   "lede": "A Florentine family with a saint, a pope, and the nephew who did the building.",
+   "people": [
+    {
+     "id": "poggi",
+     "name": "The Corsini of the Pesa valley",
+     "dates": "from the late 12th century",
+     "role": "From Poggibonsi; in Florence by the late 12th century",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "cor-origin"
+    },
+    {
+     "id": "andrea",
+     "name": "Saint Andrea Corsini",
+     "dates": "1302–1373",
+     "role": "Bishop of Fiesole from 1349; made a saint in 1629",
+     "row": 2,
+     "of": [
+      "poggi"
+     ],
+     "kind": "later",
+     "claim": "cor-saint"
+    },
+    {
+     "id": "lorenzo",
+     "name": "Lorenzo Corsini",
+     "dates": "",
+     "role": "Pope Clement XII; founded the Capitoline Museums, built the Trevi Fountain",
+     "row": 3,
+     "of": [
+      "andrea"
+     ],
+     "kind": "later",
+     "pal": "capitolini",
+     "claim": "cor-clement"
+    },
+    {
+     "id": "neri",
+     "name": "Cardinal Neri Maria Corsini",
+     "dates": "1685–1770",
+     "role": "Bought the Riario villa in 1736 and had Fuga rebuild it",
+     "row": 4,
+     "of": [
+      "lorenzo"
+     ],
+     "kind": "nephew",
+     "pal": "corsini",
+     "claim": "cor-neri"
+    },
+    {
+     "id": "bartolomeo",
+     "name": "Bartolomeo Corsini",
+     "dates": "1683–1752",
+     "role": "First Prince of Sismano; viceroy of Sicily",
+     "row": 4,
+     "of": [
+      "lorenzo"
+     ],
+     "kind": "later",
+     "claim": "cor-bartolomeo"
+    },
+    {
+     "id": "filippo",
+     "name": "Prince Filippo Corsini",
+     "dates": "born 1937",
+     "role": "The ninth and present Prince of Sismano",
+     "row": 5,
+     "of": [
+      "bartolomeo"
+     ],
+     "kind": "later",
+     "claim": "cor-today"
+    }
+   ],
+   "body": "The Corsini came to Florence from the Pesa valley at the end of the 12th century and produced a bishop who became a saint.{{c:cor-origin}}{{c:cor-saint}} Lorenzo Corsini’s election as Clement XII in 1730 brought the family to Rome in force: he founded the Capitoline Museums and commissioned the Trevi Fountain, while the Palazzo della Consulta went up for his administration.{{c:cor-clement}} The building work on the family’s own house was his nephew’s, Cardinal Neri Maria, who bought the old Riario villa on the Lungara in 1736 and had Ferdinando Fuga turn it into the long palace that stands there now.{{c:cor-neri}}",
+   "claims": [
+    {
+     "id": "cor-origin",
+     "text": "The Corsini came from Poggibonsi and the Pesa valley, between Siena and Florence, and arrived in Florence toward the end of the 12th century.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-corsini",
+       "locator": "Origin in Florence"
+      }
+     ]
+    },
+    {
+     "id": "cor-saint",
+     "text": "Andrea Corsini (1302–1373) was Bishop of Fiesole from 1349 until his death and was made a saint in 1629. His brother Neri was also Bishop of Fiesole.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-corsini",
+       "locator": "Saint Andrea Corsini"
+      }
+     ]
+    },
+    {
+     "id": "cor-clement",
+     "text": "Lorenzo Corsini reigned as Pope Clement XII from 1730 to 1740. He founded the Capitoline Museums and commissioned the Trevi Fountain, the façade of San Giovanni in Laterano and the Corsini chapel there.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-corsini",
+       "locator": "Lorenzo Corsini, Pope Clement XII"
+      }
+     ]
+    },
+    {
+     "id": "cor-neri",
+     "text": "In 1736 Cardinal Neri Maria Corsini, nephew of Pope Clement XII, bought the Riario palace and its land and commissioned the Palazzo Corsini alla Lungara, which Ferdinando Fuga rebuilt.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-corsini",
+       "locator": "Nephews"
+      },
+      {
+       "source": "lincei-corsini",
+       "locator": "The seat of the Academy"
+      }
+     ]
+    },
+    {
+     "id": "cor-bartolomeo",
+     "text": "Bartolomeo Corsini (1683–1752) was commander in chief of the Roman Chivalry, president of the cabinet of King Charles of Naples and viceroy of Sicily, and the first Prince of Sismano and Duke of Casigliano. Wikipedia does not state his relationship to Clement XII.",
+     "certainty": "interpretation",
+     "citations": [
+      {
+       "source": "fam-corsini",
+       "locator": "Nephews"
+      }
+     ]
+    },
+    {
+     "id": "cor-today",
+     "text": "Filippo Corsini, born 1937, is listed as the ninth and present Prince of Sismano, with Duccio, born 1964, Duke of Casigliano, as his heir.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-corsini",
+       "locator": "Princes of Sismano"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-corsini",
+    "lincei-corsini",
+    "wp-palazzo-corsini"
+   ],
+   "gallery": [
+    "cor-clement"
+   ],
+   "facts": [
+    "The family produced a saint before it produced a pope: Andrea Corsini, Bishop of Fiesole, canonised in 1629.{{c:cor-saint}}",
+    "Clement XII founded the Capitoline Museums, the oldest public museum in the world, and commissioned the Trevi Fountain.{{c:cor-clement}}",
+    "The cardinal-nephew bought the old Riario villa in 1736 and had Fuga rebuild it into the long palace on the Lungara.{{c:cor-neri}}",
+    "A Corsini still holds the title of Prince of Sismano.{{c:cor-today}}"
+   ]
+  },
+  {
+   "id": "ludovisi",
+   "name": "Ludovisi",
+   "origin": "Bologna",
+   "palazzi": [
+    "montecitorio"
+   ],
+   "lede": "Two years of papacy, and a cardinal-nephew who spent them well.",
+   "people": [
+    {
+     "id": "orazio",
+     "name": "Orazio Ludovisi",
+     "dates": "",
+     "role": "Brother of the pope; patrician of Bologna and soldier",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "lud-orazio"
+    },
+    {
+     "id": "alessandro",
+     "name": "Alessandro Ludovisi",
+     "dates": "",
+     "role": "Pope Gregory XV; two years that made the family",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "lud-gregory"
+    },
+    {
+     "id": "ludovico",
+     "name": "Cardinal Ludovico Ludovisi",
+     "dates": "",
+     "role": "The cardinal-nephew; Bernini designed Montecitorio for him",
+     "row": 2,
+     "of": [
+      "orazio"
+     ],
+     "kind": "direct",
+     "pal": "montecitorio",
+     "claim": "lud-ludovico"
+    },
+    {
+     "id": "niccolo",
+     "name": "Niccolò Ludovisi",
+     "dates": "",
+     "role": "Orazio’s son; Prince of Piombino",
+     "row": 2,
+     "of": [
+      "orazio"
+     ],
+     "kind": "direct",
+     "claim": "lud-niccolo"
+    },
+    {
+     "id": "giovan",
+     "name": "Giovan Battista Ludovisi",
+     "dates": "",
+     "role": "Niccolò’s son; also Prince of Piombino",
+     "row": 3,
+     "of": [
+      "niccolo"
+     ],
+     "kind": "direct",
+     "claim": "lud-niccolo"
+    },
+    {
+     "id": "boncompagni",
+     "name": "The Boncompagni Ludovisi",
+     "dates": "",
+     "role": "The two names later joined; their casino now houses the US embassy",
+     "row": 4,
+     "of": [
+      "giovan"
+     ],
+     "kind": "later",
+     "claim": "lud-villa"
+    }
+   ],
+   "body": "Gregory XV reigned for barely two years, which was long enough. His brother Orazio was a Bolognese patrician and soldier, and Orazio’s son Ludovico became the cardinal-nephew.{{c:lud-orazio}}{{c:lud-gregory}} Bernini’s first design for the palace on Monte Citorio was made for that young cardinal, and the work stopped when his uncle died.{{c:lud-ludovico}}{{c:lud-bernini}} The Villa Ludovisi, built for him too, was broken up in the 19th century and gave its name to the quarter.{{c:lud-villa}}",
+   "claims": [
+    {
+     "id": "lud-orazio",
+     "text": "Orazio Ludovisi, Pope Gregory XV’s brother, was an Italian military commander and a patrician of Bologna.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-ludovisi",
+       "locator": "Origin"
+      }
+     ]
+    },
+    {
+     "id": "lud-gregory",
+     "text": "Alessandro Ludovisi was a cardinal before becoming Pope Gregory XV.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-ludovisi",
+       "locator": "Alessandro Ludovisi"
+      }
+     ]
+    },
+    {
+     "id": "lud-ludovico",
+     "text": "Ludovico Ludovisi was the pope’s cardinal-nephew and Orazio’s son. He commissioned the Villa Ludovisi and the Palazzo Ludovisi in Rome, both built in the 17th century.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-ludovisi",
+       "locator": "Cardinal-nephew Ludovico"
+      }
+     ]
+    },
+    {
+     "id": "lud-bernini",
+     "text": "Gian Lorenzo Bernini first designed Palazzo Montecitorio for the young Cardinal Ludovico Ludovisi, nephew of Pope Gregory XV. Work stopped after Gregory XV died, by 1623, and resumed under Innocent XII.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-montecitorio",
+       "locator": "Design and construction"
+      }
+     ]
+    },
+    {
+     "id": "lud-niccolo",
+     "text": "Niccolò Ludovisi was Orazio’s son and Prince of Piombino, and Giovan Battista Ludovisi was Niccolò’s son and also Prince of Piombino.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-ludovisi",
+       "locator": "Niccolò Ludovisi"
+      }
+     ]
+    },
+    {
+     "id": "lud-villa",
+     "text": "The Villa Ludovisi was a suburban villa built in the 17th century for Cardinal Ludovico and destroyed in the 19th century; its grounds became the Ludovisi rione. Two surviving parts are the Casino di Villa Boncompagni Ludovisi, which houses the United States embassy in Italy, and the Palazzo Boncompagni Ludovisi.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-ludovisi",
+       "locator": "Villa Ludovisi"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-ludovisi",
+    "wp-montecitorio"
+   ],
+   "gallery": [
+    "lud-gregory",
+    "lud-ludovico"
+   ],
+   "facts": [
+    "Gregory XV reigned for about two years, which was long enough to found a family fortune.{{c:lud-gregory}}",
+    "Bernini’s first design for Palazzo Montecitorio was made for the pope’s nephew, and the work stopped the moment the pope died.{{c:lud-bernini}}",
+    "The Villa Ludovisi was broken up in the 19th century and gave its name to a whole quarter of Rome.{{c:lud-villa}}",
+    "What is left of it is the building that now houses the United States embassy.{{c:lud-villa}}"
+   ]
+  },
+  {
+   "id": "peretti",
+   "name": "Peretti",
+   "origin": "Grottammare in the Marche, from a gardener’s household",
+   "palazzi": [
+    "massimo"
+   ],
+   "lede": "The poorest start of any pope in this book, and a villa where Termini station now stands.",
+   "people": [
+    {
+     "id": "francesco",
+     "name": "Francesco Piergentile",
+     "dates": "",
+     "role": "Called Peretto di Montalto; a gardener in Grottammare",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "per-origin"
+    },
+    {
+     "id": "felice",
+     "name": "Felice Peretti",
+     "dates": "1521–1590",
+     "role": "Born Felice Piergentile; Pope Sixtus V from 1585",
+     "row": 2,
+     "of": [
+      "francesco"
+     ],
+     "kind": "direct",
+     "claim": "per-sixtus"
+    },
+    {
+     "id": "villa",
+     "name": "Villa Montalto",
+     "dates": "from 1576",
+     "role": "Fontana built it on the Esquiline; Palazzo Massimo stands on the ground",
+     "row": 3,
+     "of": [
+      "felice"
+     ],
+     "kind": "direct",
+     "pal": "massimo",
+     "claim": "per-villa"
+    },
+    {
+     "id": "alessandro",
+     "name": "Cardinal Alessandro Peretti di Montalto",
+     "dates": "",
+     "role": "The pope’s grandnephew, created cardinal during his pontificate",
+     "row": 3,
+     "of": [
+      "felice"
+     ],
+     "kind": "nephew",
+     "claim": "per-nephew"
+    }
+   ],
+   "body": "Sixtus V is the outlier in this chapter: no bank, no Florentine office, no claimed ancestor. He was born Felice Piergentile in 1521 at Grottammare, where his father had taken refuge and worked as a gardener, and Wikipedia calls him the last pope from such a poor background until Pius X in 1903.{{c:per-origin}}{{c:per-sixtus}} The family villa Domenico Fontana built for him on the Esquiline was enlarged after his election and swallowed three centuries later; Palazzo Massimo alle Terme stands on its ground.{{c:per-villa}}{{c:per-site}}",
+   "claims": [
+    {
+     "id": "per-origin",
+     "text": "Felice Piergentile was born on 13 December 1521 in Grottammare in the Papal States, to Francesco Piergentile, also known as Peretto di Montalto, and Mariana da Frontillo. His father had taken refuge in Grottammare to escape the oppression of the duke of Urbino and worked as a gardener.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-sixtus",
+       "locator": "Birth and origins"
+      }
+     ]
+    },
+    {
+     "id": "per-sixtus",
+     "text": "He adopted Peretti as his family name in 1551, was elected pope on 24 April 1585, crowned on 1 May, and died on 27 August 1590 aged 68. Wikipedia says he was the last pope from such a poor background until Pius X was elected in 1903.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-sixtus",
+       "locator": "Dates"
+      }
+     ]
+    },
+    {
+     "id": "per-villa",
+     "text": "The Villa Montalto was erected by Domenico Fontana close to the cardinal’s church on the Esquiline Hill, overlooking the Baths of Diocletian; the first phase ran from 1576 to 1580 and was enlarged after Peretti became pope.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-sixtus",
+       "locator": "Villa Montalto"
+      }
+     ]
+    },
+    {
+     "id": "per-nephew",
+     "text": "His grandnephew Alessandro Peretti di Montalto was created a cardinal during his pontificate, among the 33 cardinals Sixtus created.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "fam-sixtus",
+       "locator": "Relatives"
+      }
+     ]
+    },
+    {
+     "id": "per-site",
+     "text": "Palazzo Massimo alle Terme stands where Villa Peretti once stood, a villa built by Pope Sixtus V and later the home of the Massimo family; Wikipedia calls the site Villa Montalto-Peretti.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "tr-massimo-en",
+       "locator": "History"
+      },
+      {
+       "source": "wp-massimo",
+       "locator": "Building history"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "fam-sixtus",
+    "tr-massimo-en",
+    "wp-massimo"
+   ],
+   "gallery": [
+    "per-sixtus"
+   ],
+   "facts": [
+    "Sixtus V was born Felice Piergentile, the son of a gardener, and took the name Peretti only in 1551.{{c:per-origin}}{{c:per-sixtus}}",
+    "Wikipedia calls him the last pope from such a poor background until Pius X was elected in 1903.{{c:per-sixtus}}",
+    "His villa on the Esquiline was begun while he was still a cardinal and enlarged once he was pope.{{c:per-villa}}",
+    "Nothing of it survives: Palazzo Massimo alle Terme and Termini station stand on its ground.{{c:per-site}}"
+   ]
+  },
+  {
+   "id": "barbo",
+   "name": "Barbo",
+   "origin": "Venice",
+   "palazzi": [
+    "venezia"
+   ],
+   "lede": "A Venetian cardinal built himself a palace, then had to enlarge it for a pope.",
+   "people": [
+    {
+     "id": "eugenius",
+     "name": "Pope Eugenius IV",
+     "dates": "",
+     "role": "A Venetian; his nephew began the palace",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "barb-pietro"
+    },
+    {
+     "id": "pietro",
+     "name": "Pietro Barbo",
+     "dates": "1417–1471",
+     "role": "Cardinal of San Marco; began the palace, and was elected Paul II in 1464",
+     "row": 2,
+     "of": [
+      "eugenius"
+     ],
+     "kind": "nephew",
+     "pal": "venezia",
+     "claim": "barb-pietro"
+    },
+    {
+     "id": "marco",
+     "name": "Marco Barbo",
+     "dates": "",
+     "role": "Patriarch of Aquileia; finished the palace after 1471",
+     "row": 3,
+     "of": [
+      "pietro"
+     ],
+     "kind": "later",
+     "pal": "venezia",
+     "claim": "barb-marco"
+    }
+   ],
+   "body": "Pietro Barbo was a Venetian and a nephew of Eugenius IV, and he began his palace beside San Marco, the Venetians’ church in Rome, while still a cardinal.{{c:barb-pietro}} His election as Paul II in 1464 turned a cardinal’s house into a papal one: the Palazzetto went up between 1466 and 1469, the building became a papal residence, and the tower followed in 1470. Marco Barbo finished it after his death.{{c:barb-marco}} The name of the palace comes from what happened next: in 1564 Pius IV gave it to the embassy of the Republic of Venice.{{c:barb-embassy}}",
+   "claims": [
+    {
+     "id": "barb-pietro",
+     "text": "Pietro Barbo (1417–1471), a Venetian and a nephew of Pope Eugenius IV, began the palace while still a cardinal, the titular holder of the basilica of San Marco. Wikipedia says it was rebuilt in 1451 under him, while a Danish encyclopedia says work began in 1455.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "wp-venezia",
+       "locator": "History"
+      },
+      {
+       "source": "lex-venezia",
+       "locator": "Introduction"
+      }
+     ]
+    },
+    {
+     "id": "barb-marco",
+     "text": "Barbo became Pope Paul II in 1464. Between 1466 and 1469 he added the Palazzetto, in 1469 the building became a papal residence after a major extension, and the tower went up in 1470. After his death in 1471 Marco Barbo, Patriarch of Aquileia, completed it.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-venezia",
+       "locator": "Pope Paul II"
+      }
+     ]
+    },
+    {
+     "id": "barb-embassy",
+     "text": "In 1564 Pope Pius IV gave the palace to the Venetian embassy, while part of it remained a residence for the cardinals of the basilica of San Marco.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-venezia",
+       "locator": "Venice embassy"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "wp-venezia",
+    "lex-venezia"
+   ],
+   "gallery": [
+    "barb-paul2"
+   ],
+   "facts": [
+    "Pietro Barbo began the palace as a cardinal, then had to enlarge it when he was elected pope in 1464.{{c:barb-pietro}}{{c:barb-marco}}",
+    "The tower went up in 1470, a year before he died.{{c:barb-marco}}",
+    "The palace is called Venezia because a later pope handed it to the Venetian embassy in 1564, a century after the Venetian who built it.{{c:barb-embassy}}"
+   ]
+  },
+  {
+   "id": "altemps",
+   "name": "Altemps",
+   "origin": "Hohenems in Austria, by way of Milan",
+   "palazzi": [
+    "altemps"
+   ],
+   "lede": "An Austrian name italianised, a cardinal at twenty-seven, and a son beheaded by a pope.",
+   "people": [
+    {
+     "id": "pius",
+     "name": "Pope Pius IV",
+     "dates": "",
+     "role": "Of the Milanese Medici; his sister’s son came south",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "alt-marco"
+    },
+    {
+     "id": "marco",
+     "name": "Cardinal Marco Sittico Altemps",
+     "dates": "",
+     "role": "Nephew of Pius IV; bought the palace in 1568 and built most of it",
+     "row": 2,
+     "of": [
+      "pius"
+     ],
+     "kind": "nephew",
+     "pal": "altemps",
+     "claim": "alt-marco"
+    },
+    {
+     "id": "roberto",
+     "name": "Roberto Altemps",
+     "dates": "died 1586",
+     "role": "Duke of Gallese; beheaded for adultery on the orders of Sixtus V",
+     "row": 3,
+     "of": [
+      "marco"
+     ],
+     "kind": "direct",
+     "pal": "altemps",
+     "claim": "alt-roberto"
+    },
+    {
+     "id": "cornelia",
+     "name": "Cornelia Orsini",
+     "dates": "",
+     "role": "The roof tower joins the Altemps ibex to her family’s rose",
+     "row": 3,
+     "of": [],
+     "kind": "direct",
+     "claim": "alt-crest",
+     "spouse": "roberto"
+    },
+    {
+     "id": "giovanni",
+     "name": "Giovanni Angelo Altemps",
+     "dates": "",
+     "role": "Built the church of Sant’Aniceto inside the palace",
+     "row": 4,
+     "of": [
+      "marco"
+     ],
+     "kind": "nephew",
+     "pal": "altemps",
+     "claim": "alt-aniceto"
+    }
+   ],
+   "body": "The Altemps are Hohenems, italianised. Marco Sittico, an Austrian-born nephew of Pius IV, bought the palace from the Soderini in 1568 and built most of the complex that survives.{{c:alt-soderini}}{{c:alt-marco}} The crest on the roof tower records his son Roberto’s marriage to an Orsini, which is as close as the family came to joining the old Roman nobility; Roberto was beheaded for adultery in 1586 on Sixtus V’s orders.{{c:alt-crest}}{{c:alt-roberto}} A nephew later built a church inside the house to hold the relics of Pope Anicetus, the first such remains in Rome allowed in private hands.{{c:alt-aniceto}}",
+   "claims": [
+    {
+     "id": "alt-soderini",
+     "text": "In 1511 the palace passed to Cardinal Francesco Soderini, who commissioned extensions from Antonio da Sangallo the Elder and then Baldassarre Peruzzi, who laid out the courtyard; from 1523 it served as a diplomatic residence.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-altemps",
+       "locator": "Soderini"
+      }
+     ]
+    },
+    {
+     "id": "alt-marco",
+     "text": "In 1568 the Austrian-born Cardinal Marco Sittico Altemps, nephew of Pope Pius IV, bought the palace, made it his residence and enlarged and decorated it; most of the complex was built in this period.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-altemps",
+       "locator": "Altemps purchase"
+      }
+     ]
+    },
+    {
+     "id": "alt-crest",
+     "text": "The crest on the altana joins the Altemps ibex with the Orsini rose, recalling the marriage of the cardinal’s son Roberto to Cornelia Orsini.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-altemps",
+       "locator": "Altana"
+      }
+     ]
+    },
+    {
+     "id": "alt-roberto",
+     "text": "The cardinal’s son Roberto, Duke of Gallese, was executed for adultery in 1586 on the orders of Sixtus V.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-altemps",
+       "locator": "Roberto Altemps"
+      }
+     ]
+    },
+    {
+     "id": "alt-aniceto",
+     "text": "Giovanni Angelo Altemps, the cardinal’s nephew, built the church of Sant’Aniceto in the 17th century to house the relics of Pope Anicetus, granted by Pope Clement VIII; they were the first such remains in Rome allowed to be held privately.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-altemps",
+       "locator": "Sant’Aniceto"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "wp-altemps"
+   ],
+   "gallery": [],
+   "facts": [
+    "Altemps is Hohenems, an Austrian name worn down into an Italian one.{{c:alt-marco}}",
+    "The cardinal bought the palace in 1568 and built most of what you walk through today.{{c:alt-marco}}",
+    "His son Roberto was beheaded for adultery in 1586 on the orders of Sixtus V.{{c:alt-roberto}}",
+    "A nephew built a church inside the house for the relics of Pope Anicetus, the first such remains in Rome allowed to stay in private hands.{{c:alt-aniceto}}"
+   ]
+  },
+  {
+   "id": "spada",
+   "name": "Capodiferro and Spada",
+   "origin": "Rome, then Brisighella in Romagna",
+   "palazzi": [
+    "spada"
+   ],
+   "lede": "One cardinal built the stucco front, another bought it and added an optical trick.",
+   "people": [
+    {
+     "id": "girolamo",
+     "name": "Cardinal Girolamo Capodiferro",
+     "dates": "",
+     "role": "Commissioned the palace on ground his family already held",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "pal": "spada",
+     "claim": "spa-capodiferro"
+    },
+    {
+     "id": "mignanelli",
+     "name": "The Mignanelli",
+     "dates": "",
+     "role": "Held the palace briefly between the two families",
+     "row": 2,
+     "of": [
+      "girolamo"
+     ],
+     "kind": "later",
+     "claim": "spa-mignanelli"
+    },
+    {
+     "id": "bernardino",
+     "name": "Cardinal Bernardino Spada",
+     "dates": "1594–1661",
+     "role": "Bought the palace in 1632; thirty years of work, and the collection",
+     "row": 3,
+     "of": [
+      "mignanelli"
+     ],
+     "kind": "later",
+     "pal": "spada",
+     "claim": "spa-bernardino"
+    },
+    {
+     "id": "virgilio",
+     "name": "Virgilio Spada",
+     "dates": "",
+     "role": "Bernardino’s brother; helped him with the building",
+     "row": 3,
+     "of": [
+      "bernardino"
+     ],
+     "kind": "direct",
+     "pal": "spada",
+     "claim": "spa-virgilio"
+    },
+    {
+     "id": "fabrizio",
+     "name": "Cardinal Fabrizio Spada",
+     "dates": "",
+     "role": "Bernardino’s grandnephew; added to the collection",
+     "row": 4,
+     "of": [
+      "bernardino"
+     ],
+     "kind": "later",
+     "pal": "spada",
+     "claim": "spa-virgilio"
+    }
+   ],
+   "body": "Two cardinals, ninety years apart, made this palace. Girolamo Capodiferro commissioned the stuccoed front in the 1540s on ground his family already held.{{c:spa-capodiferro}} After a short spell with the Mignanelli, Bernardino Spada bought it in 1632 and spent thirty years on it, with his brother Virgilio helping and a grandnephew later adding to the pictures.{{c:spa-bernardino}}{{c:spa-virgilio}} Borromini’s forced-perspective colonnade belongs to those decades.",
+   "claims": [
+    {
+     "id": "spa-capodiferro",
+     "text": "Cardinal Girolamo Capodiferro commissioned the palace from Bartolomeo Baronino of Casale Monferrato, on buildings his family already owned; Wikipedia dates the commission to 1540, while Turismo Roma says building began at the end of 1548.",
+     "certainty": "disputed",
+     "citations": [
+      {
+       "source": "wp-spada",
+       "locator": "Commission"
+      },
+      {
+       "source": "tr-spada-en",
+       "locator": "History"
+      }
+     ]
+    },
+    {
+     "id": "spa-mignanelli",
+     "text": "The palace briefly belonged to the Mignanelli family before Cardinal Bernardino Spada bought it.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-spada",
+       "locator": "Purchase"
+      }
+     ]
+    },
+    {
+     "id": "spa-bernardino",
+     "text": "Cardinal Bernardino Spada (1594–1661) bought the palace in 1632 and began works that lasted thirty years.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-spada",
+       "locator": "Purchase"
+      }
+     ]
+    },
+    {
+     "id": "spa-virgilio",
+     "text": "Bernardino’s brother Virgilio helped him with the building, and the cardinal began the picture collection in the 17th century; his grandnephew Cardinal Fabrizio Spada added to it.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-galleria-spada",
+       "locator": "The collection"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "wp-spada",
+    "wp-galleria-spada",
+    "tr-spada-en"
+   ],
+   "gallery": [
+    "spa-bernardino"
+   ],
+   "facts": [
+    "The palace had two makers ninety years apart, and the second one’s name stuck.{{c:spa-capodiferro}}{{c:spa-bernardino}}",
+    "Bernardino Spada bought it in 1632 and worked on it for thirty years.{{c:spa-bernardino}}",
+    "His brother Virgilio helped with the building, and a grandnephew went on adding to the pictures.{{c:spa-virgilio}}"
+   ]
+  },
+  {
+   "id": "braschi",
+   "name": "Braschi",
+   "origin": "Cesena, in Romagna",
+   "palazzi": [
+    "braschi"
+   ],
+   "lede": "The last palace a pope built for his family, and the family ran out of money finishing it.",
+   "people": [
+    {
+     "id": "pius",
+     "name": "Giovanni Angelo Braschi",
+     "dates": "",
+     "role": "Pope Pius VI; papal funds helped buy the site in 1790",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "pal": "braschi",
+     "claim": "bra-pius"
+    },
+    {
+     "id": "giulia",
+     "name": "Giulia Braschi",
+     "dates": "",
+     "role": "The pope’s sister; married Count Girolamo Onesti",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "bra-giulia"
+    },
+    {
+     "id": "luigi",
+     "name": "Luigi Braschi Onesti",
+     "dates": "died 1816",
+     "role": "Duke of Nemi and mayor of Rome in 1809; left the palace unfinished",
+     "row": 2,
+     "of": [
+      "giulia"
+     ],
+     "kind": "direct",
+     "pal": "braschi",
+     "claim": "bra-luigi"
+    },
+    {
+     "id": "heirs",
+     "name": "The Braschi Onesti heirs",
+     "dates": "",
+     "role": "Sold the palace to the Italian State in 1871",
+     "row": 3,
+     "of": [
+      "luigi"
+     ],
+     "kind": "direct",
+     "pal": "braschi",
+     "claim": "bra-sold"
+    }
+   ],
+   "body": "Palazzo Braschi is the last of its kind, a palace built for a pope’s family in Rome. Pius VI’s sister Giulia had married Count Girolamo Onesti, and their son Luigi took the Braschi name and the building money.{{c:bra-pius}}{{c:bra-giulia}} The French occupation stopped the work, Luigi moved in only in 1809 when Napoleon made him mayor of Rome, and he died in 1816 with the house unfinished and the family funds gone.{{c:bra-luigi}} His heirs sold it to the new Italian state in 1871.{{c:bra-sold}}",
+   "claims": [
+    {
+     "id": "bra-pius",
+     "text": "Construction began in 1790 for Luigi Braschi Onesti, to a design by Cosimo Morelli, and papal funds helped finance the site, which was bought in 1790.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-braschi",
+       "locator": "General information"
+      }
+     ]
+    },
+    {
+     "id": "bra-giulia",
+     "text": "Luigi was the son of Count Girolamo Onesti and Giulia Braschi, the sister of Pope Pius VI.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-braschi",
+       "locator": "Nephew Luigi Braschi Onesti"
+      }
+     ]
+    },
+    {
+     "id": "bra-luigi",
+     "text": "Pius VI made his nephew Duke of Nemi. Luigi moved into the palace in 1809, when Napoleon declared Rome an imperial city and he was named mayor, and he died in 1816, leaving the palace unfinished and the family funds depleted.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-braschi",
+       "locator": "Nephew Luigi Braschi Onesti"
+      }
+     ]
+    },
+    {
+     "id": "bra-sold",
+     "text": "In 1871 the Braschi Onesti heirs sold the building to the Italian State, which made it the seat of the Ministry of the Interior.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-braschi",
+       "locator": "Later uses"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "wp-braschi"
+   ],
+   "gallery": [
+    "bra-pius"
+   ],
+   "facts": [
+    "This is the last palace a pope built for his family in Rome.{{c:bra-pius}}",
+    "The pope’s nephew took the name Braschi through his mother, who was the pope’s sister.{{c:bra-giulia}}",
+    "He moved in only in 1809, when Napoleon declared Rome an imperial city and made him its mayor.{{c:bra-luigi}}",
+    "He died in 1816 with the house unfinished and the family money gone, and his heirs sold it in 1871.{{c:bra-luigi}}{{c:bra-sold}}"
+   ]
+  },
+  {
+   "id": "bonelli",
+   "name": "Bonelli and Imperiali",
+   "origin": "Lombardy, in the shadow of Pius V",
+   "palazzi": [
+    "valentini"
+   ],
+   "lede": "A cardinal-nephew’s house that changed families three times before it got its name.",
+   "people": [
+    {
+     "id": "pius5",
+     "name": "Pope Pius V",
+     "dates": "",
+     "role": "His nephew built the palace by Trajan’s Column",
+     "row": 1,
+     "of": [],
+     "kind": "direct",
+     "claim": "bon-michele"
+    },
+    {
+     "id": "michele",
+     "name": "Cardinal Michele Bonelli",
+     "dates": "",
+     "role": "Nephew of Pius V; bought the site and built the palace in 1585",
+     "row": 2,
+     "of": [
+      "pius5"
+     ],
+     "kind": "nephew",
+     "pal": "valentini",
+     "claim": "bon-michele"
+    },
+    {
+     "id": "carlo",
+     "name": "Cardinal Carlo Bonelli",
+     "dates": "",
+     "role": "The palace was renovated and expanded for him in the 17th century",
+     "row": 3,
+     "of": [
+      "michele"
+     ],
+     "kind": "later",
+     "pal": "valentini",
+     "claim": "bon-17c"
+    },
+    {
+     "id": "ferdinando",
+     "name": "Cardinal Michele Ferdinando Bonelli",
+     "dates": "",
+     "role": "Also had work done on the palace",
+     "row": 3,
+     "of": [
+      "michele"
+     ],
+     "kind": "later",
+     "pal": "valentini",
+     "claim": "bon-17c"
+    },
+    {
+     "id": "renato",
+     "name": "Cardinal Renato Imperiali",
+     "dates": "",
+     "role": "Rebuilt much of it, and kept a library of 24,000 volumes",
+     "row": 4,
+     "of": [
+      "ferdinando"
+     ],
+     "kind": "later",
+     "pal": "valentini",
+     "claim": "bon-17c"
+    },
+    {
+     "id": "vincenzo",
+     "name": "Vincenzo Valentini",
+     "dates": "",
+     "role": "Prussian banker; bought the palace in 1827 and gave it his name",
+     "row": 5,
+     "of": [
+      "renato"
+     ],
+     "kind": "later",
+     "pal": "valentini",
+     "claim": "bon-valentini"
+    }
+   ],
+   "body": "The palace by Trajan’s Column is named after its last private owner, not its builder. Cardinal Michele Bonelli, a nephew of Pius V, bought the ground in 1585 and had it rebuilt within three years.{{c:bon-michele}} Two more Bonelli cardinals and then Cardinal Renato Imperiali worked on it through the 17th century, Imperiali filling it with a library of some 24,000 volumes.{{c:bon-17c}} The name on the door today belongs to Vincenzo Valentini, a Prussian banker who bought it in 1827.{{c:bon-valentini}}",
+   "claims": [
+    {
+     "id": "bon-michele",
+     "text": "The palace was built by Cardinal Michele Bonelli, nephew of Pope Pius V, who in 1585 acquired a pre-existing palazzo from Giacomo Boncompagni. The architect was Domenico Paganelli, and it was completed within three years of starting.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-valentini",
+       "locator": "Origins and construction"
+      }
+     ]
+    },
+    {
+     "id": "bon-17c",
+     "text": "In the 17th century the palace was renovated and expanded for cardinals Carlo Bonelli and Michele Ferdinando Bonelli, then partly demolished and rebuilt by Francesco Peparelli for Cardinal Renato Imperiali, who organised a family library of around 24,000 volumes.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-valentini",
+       "locator": "17th century"
+      }
+     ]
+    },
+    {
+     "id": "bon-valentini",
+     "text": "In 1827 the Prussian banker and consul general Vincenzo Valentini acquired the palace and gave it his name. It was expanded by Filippo Navone and Giovanni Battista Benedetti, then from 1861 to 1865 by Gioacchino Valentini with the architect Luigi Gabet.",
+     "certainty": "established",
+     "citations": [
+      {
+       "source": "wp-valentini",
+       "locator": "19th century owners"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "wp-valentini"
+   ],
+   "gallery": [
+    "bon-michele"
+   ],
+   "facts": [
+    "The palace is named after a Prussian banker who bought it in 1827, not after the cardinal who built it.{{c:bon-valentini}}",
+    "Cardinal Michele Bonelli, a nephew of Pius V, had it built in three years from 1585.{{c:bon-michele}}",
+    "Cardinal Renato Imperiali kept a library of some 24,000 volumes in it.{{c:bon-17c}}"
+   ]
+  }
+ ]
+}

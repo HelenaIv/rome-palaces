@@ -1,0 +1,448 @@
+{
+ "note": "Portraits and coats of arms, hot-linked from Wikimedia Commons.",
+ "portraits": [
+  {
+   "id": "col-martin",
+   "caption": "Martin V, the Colonna pope who ended the Western Schism",
+   "file": "Portret van paus Martin V, RP-P-1874-12-112-2.jpg",
+   "author": "Rijksmuseum",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "col-marc2",
+   "caption": "Marcantonio II Colonna, who fought at Lepanto",
+   "file": "Marcantonio II Colonna by Scipione Pulzone.jpg",
+   "author": "Scipione Pulzone",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "mas-camillo",
+   "caption": "Cardinal Camillo Massimo, painted by Velázquez in Rome",
+   "file": "Camillo Massimo by Diego Velázquez.jpg",
+   "author": "Diego Velázquez",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "alt-clement",
+   "caption": "Clement X, the last male Altieri",
+   "file": "Portrait of Pope Clement X, by Giovanni Battista Gaulli (Baciccio) - Metropolitan Museum of Art.jpg",
+   "author": "Giovanni Battista Gaulli (Baciccio)",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "bar-urban",
+   "caption": "Maffeo Barberini before he was Urban VIII",
+   "file": "Portrait of Pope Urban VIII-Caravaggio (Maffeo Barberini).jpg",
+   "author": "Caravaggio",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "bar-francesco",
+   "caption": "Cardinal Francesco Barberini, the elder nephew",
+   "file": "Francesco Barberini.jpg",
+   "author": "Ottavio Leoni",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "bor-paul",
+   "caption": "Paul V, in the gallery his nephew founded",
+   "file": "Portrait of Pope Paul V Borghese (1550–1621), attributed to Ludovico Leoni called Paduanino (1542–1612) - Galleria Borghese, Rome.jpg",
+   "author": "Attributed to Caravaggio",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "bor-scipione",
+   "caption": "Bernini’s bust of Cardinal Scipione Borghese, 1632",
+   "file": "Scipione Borghese by Gian Lorenzo Bernini, item CCLXVI, 1632, marble - Galleria Borghese - Rome, Italy - DSC04641.jpg",
+   "author": "Daderot",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "pam-innocent",
+   "caption": "Innocent X, after the Velázquez portrait that still hangs in the palace",
+   "file": "Portrait of Pope Innocent X (by Circle of Diego Velázquez) - National Gallery of Art.jpg",
+   "author": "Circle of Diego Velázquez",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "pam-olimpia",
+   "caption": "Olimpia Maidalchini, the pope’s sister-in-law",
+   "file": "Olimpia maidalchini-sothebys.jpg",
+   "author": "Diego Velázquez",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "ald-olimpia",
+   "caption": "Said to be Olimpia Aldobrandini, whose two marriages moved a fortune",
+   "file": "So-called portrait of Olimpia Aldobrandini - Palazzo Doria Pamphilj.png",
+   "author": "Unidentified painter",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "far-paul",
+   "caption": "Titian’s Paul III",
+   "file": "Pope Paul III (Titian - National Museum of Capodimonte).jpg",
+   "author": "Titian",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "far-cardinal",
+   "caption": "Alessandro Farnese, made a cardinal at fourteen",
+   "file": "Rafael - Alessandro Farnese.jpg",
+   "author": "Raphael",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "chi-alexander",
+   "caption": "Alexander VII, the Chigi pope",
+   "file": "Portrait of Pope Alexander VII Chigi (by Giovanni Battista Gaulli - Baciccio).jpg",
+   "author": "Giovanni Battista Gaulli (Baciccio)",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "chi-agostino",
+   "caption": "Agostino Chigi, the banker, on a medallion",
+   "file": "Agostino chigi medaillon.jpg",
+   "author": "Zello",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "med-leo",
+   "caption": "Raphael’s Leo X",
+   "file": "Portrait of Pope Leo X (Raphael) - brightened.jpg",
+   "author": "Raphael",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "med-clement",
+   "caption": "Clement VII, who held the Cancelleria as Vice-Chancellor",
+   "file": "El papa Clemente VII, por Sebastiano del Piombo.jpg",
+   "author": "Sebastiano del Piombo",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "med-margaret",
+   "caption": "Margaret of Austria, la Madama",
+   "file": "Margaret of Austria Duchess of Parma 1570.jpg",
+   "author": "Attributed to the Master of the Countess of Warwick",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "ria-sixtus",
+   "caption": "Sixtus IV with his nephews, among them Raffaele Riario; fresco by Melozzo da Forlì, 1477",
+   "file": "Melozzo da Forli, Pope Sixtus IV Appointing Bartolomeo Platina to the Prefectory of the Vatican Library, 1477; Vatican Museums (2) (48758616558).jpg",
+   "author": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "ria-raffaele",
+   "caption": "Raffaele Riario, who built the Cancelleria",
+   "file": "Raffaele Riario by Andrea Bregno-Bode Museum.jpg",
+   "author": "Yair Haklai",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "ria-caterina",
+   "caption": "Caterina Sforza, who married Girolamo Riario in 1477",
+   "file": "Caterina Sforza incut.jpg",
+   "author": "Lorenzo di Credi",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "ald-clement",
+   "caption": "Clement VIII, who made the Aldobrandini fortune",
+   "file": "Portrait of Pope Clement VIII Aldobrandini (by Jacopo Ligozzi) - The J. Paul Getty Museum.jpg",
+   "author": "Jacopo Ligozzi",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "cor-clement",
+   "caption": "Clement XII, who founded the Capitoline Museums",
+   "file": "Portrait of Pope Clement XII Corsini (Vatican Museums - Musei Vaticani, Vatican).jpg",
+   "author": "After Agostino Masucci",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "lud-gregory",
+   "caption": "Guercino’s Gregory XV, 1622",
+   "file": "Gregorius XV, by Guercino, 1622.jpg",
+   "author": "Guercino",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "lud-ludovico",
+   "caption": "Cardinal Ludovico Ludovisi, who commissioned Bernini’s design",
+   "file": "Portrait of Ludovico Ludovisi.jpg",
+   "author": "Ottavio Leoni",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "per-sixtus",
+   "caption": "Sixtus V, born in a gardener’s household",
+   "file": "Filippo Bellini, Portrait of Pope Sixtus V – Château de Pau.jpg",
+   "author": "Filippo Bellini",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "barb-paul2",
+   "caption": "Paul II on a medal; he began the palace as a cardinal",
+   "file": "Girolamo Paladino, Paul II (Pietro Barbo, 1417-1471), Pope 1464 (obverse), 1667-1682, NGA 103277.jpg",
+   "author": "Girolamo Paladino",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "spa-bernardino",
+   "caption": "Guido Reni’s Cardinal Bernardino Spada",
+   "file": "Guido Reni - Portrait of Bernardino Spada.jpg",
+   "author": "Guido Reni",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "bra-pius",
+   "caption": "Batoni’s Pius VI",
+   "file": "Pompeo Batoni - Ritratto di Papa Pio VI (National Gallery of Ireland).jpg",
+   "author": "Pompeo Batoni",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "id": "bon-michele",
+   "caption": "Cardinal Michele Bonelli, nephew of Pius V",
+   "file": "Portrait of Cardinal Michele Bonelli (by Scipione Pulzone) - Harvard Art Museums.jpg",
+   "author": "Scipione Pulzone",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  }
+ ],
+ "arms": [
+  {
+   "family": "colonna",
+   "caption": "Arms of the Colonna: the column",
+   "file": "Coa fam ITA colonna.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "massimo",
+   "caption": "Arms of the Massimo",
+   "file": "Coat of arms of the House of Massimo.svg",
+   "author": "Commons contributors",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "altieri",
+   "caption": "Arms of the Altieri: six stars",
+   "file": "Coa fam ITA altieri.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "barberini",
+   "caption": "Arms of the Barberini: the three bees",
+   "file": "Coa fam ITA barberini.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "borghese",
+   "caption": "Arms of the Borghese: the dragon and the eagle",
+   "file": "Coat of arms of the House of Borghese.svg",
+   "author": "F l a n k e r",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "pamphilj",
+   "caption": "Arms of the Pamphilj: the dove with an olive branch",
+   "file": "Coa fam ITA pamphili.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "farnese",
+   "caption": "Arms of the Farnese: six lilies",
+   "file": "Coa fam ITA farnese.jpg",
+   "author": "Marco zafferini",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "chigi",
+   "caption": "Arms of the Chigi: the mounts and the star",
+   "file": "Coa fam ITA chigi.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "medici",
+   "caption": "Arms of the Medici: the palle",
+   "file": "Coa fam ITA medici.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "riario",
+   "caption": "Arms of the Riario: the rose and the oak",
+   "file": "CoA Riario.svg",
+   "author": "Delta-9, Madboy74 and Mess",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "aldobrandini",
+   "caption": "Arms of the Aldobrandini: the bend and the stars",
+   "file": "Coa fam ITA aldobrandini.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "corsini",
+   "caption": "Arms of the Corsini",
+   "file": "Coa fam ITA corsini.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "ludovisi",
+   "caption": "Arms of the Ludovisi: the three bends",
+   "file": "Coa fam ITA ludovisi.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "peretti",
+   "caption": "Arms of Sixtus V: the lion with the pear branch",
+   "file": "C o a Sisto V.svg",
+   "author": "Odejea",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "barbo",
+   "caption": "Arms of the Barbo of Venice",
+   "file": "Coa fam ITA barbo2.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "altemps",
+   "caption": "Arms of the Altemps: the ibex",
+   "file": "Coa fam ITA altemps.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "spada",
+   "caption": "Arms of the Spada: the sword",
+   "file": "Coa fam ITA spada3.jpg",
+   "author": "Massimop",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "braschi",
+   "caption": "Arms of the Braschi",
+   "file": "Coa fam ITA braschi.jpg",
+   "author": "Unknown author",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  },
+  {
+   "family": "bonelli",
+   "caption": "Arms of Pius V, whose nephew Michele Bonelli built the palace",
+   "file": "C o a Pio V.svg",
+   "author": "Odejea",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the thumbnail looked at in the browser, 2026-12-25"
+  }
+ ]
+}

@@ -63,6 +63,16 @@ def load_anatomy():
     return json.loads((CONTENT / "anatomy.json").read_text(encoding="utf-8"))
 
 
+def load_dynasties():
+    path = CONTENT / "dynasties.json"
+    return json.loads(path.read_text(encoding="utf-8"))["dynasties"] if path.exists() else []
+
+
+def load_pictures():
+    path = CONTENT / "pictures.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"portraits": [], "arms": []}
+
+
 def load_schemas():
     path = CONTENT / "schemas.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"note": "", "schemas": {}}
@@ -217,6 +227,51 @@ def validate():
             errors.append(f"photos.json: duplicate id '{ph.get('id')}'")
         pids.add(ph.get("id"))
     entry_claims = {e.get("id"): {c.get("id") for c in e.get("claims", [])} for e in entries}
+    pics = load_pictures()
+    por = {x["id"] for x in pics.get("portraits", [])}
+    for x in pics.get("portraits", []) + pics.get("arms", []):
+        for key in ("caption", "file", "author", "license", "checked"):
+            if not x.get(key):
+                errors.append(f"pictures.json: an entry is missing '{key}'")
+    for d in load_dynasties():
+        where = f"dynasties.json:{d['id']}"
+        cl = {c["id"] for c in d["claims"]}
+        pid = {p["id"] for p in d["people"]}
+        for c in d["claims"]:
+            if c["certainty"] not in CERTAINTY:
+                errors.append(f"{where}: unknown certainty {c['certainty']}")
+            for ci in c["citations"]:
+                if ci["source"] not in sources:
+                    errors.append(f"{where}: unknown source {ci['source']}")
+        for s_ in d["sources"]:
+            if s_ not in sources:
+                errors.append(f"{where}: unknown source {s_}")
+        for pp in d["people"]:
+            if pp.get("claim") and pp["claim"] not in cl:
+                errors.append(f"{where}: {pp['id']} cites unknown claim {pp['claim']}")
+            if pp.get("pal") and pp["pal"] not in seen_ids:
+                errors.append(f"{where}: {pp['id']} points to unknown entry {pp['pal']}")
+            for o in pp["of"]:
+                if o != "__claimed" and o not in pid:
+                    errors.append(f"{where}: {pp['id']} has unknown parent {o}")
+            if pp.get("spouse") and pp["spouse"] not in pid:
+                errors.append(f"{where}: {pp['id']} has unknown spouse {pp['spouse']}")
+        for g in d.get("gallery", []):
+            if g not in por:
+                errors.append(f"{where}: unknown portrait {g}")
+        for f_ in d.get("facts", []):
+            for m in MARKER.findall(f_):
+                if m not in cl:
+                    errors.append(f"{where}: a fact cites unknown claim {m}")
+        for pal in d["palazzi"]:
+            if pal not in seen_ids:
+                errors.append(f"{where}: unknown palazzo {pal}")
+        for m in MARKER.findall(d["body"]):
+            if m not in cl:
+                errors.append(f"{where}: body cites unknown claim {m}")
+        if d.get("claimed") and d["claimed"]["claim"] not in cl:
+            errors.append(f"{where}: claimed ancestor cites unknown claim")
+
     for sid, sp in load_schemas()["schemas"].items():
         if sid not in seen_ids:
             errors.append(f"schemas.json: unknown entry '{sid}'")
