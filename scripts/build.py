@@ -174,6 +174,19 @@ def place(e):
     return e["area"].split(",")[0]
 
 
+def maps_url(e):
+    from urllib.parse import quote_plus
+    name = re.sub(r"\s*\(.*?\)", "", e["title"]).split(" and ")[0].strip()
+    return ("https://www.google.com/maps/search/?api=1&query="
+            + quote_plus(f'{name}, {e["address"]}, Roma, Italia'))
+
+
+EXT_ICON = ('<svg class="ext" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" '
+            'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M14 4h6v6M20 4l-8.5 8.5"/>'
+            '<path d="M18 14.5V19a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 19V8a1.5 1.5 0 0 1 1.5-1.5H10"/></svg>')
+
+
 def tags(e):
     cls = "open" if e["access"] == "open" else "closed"
     return f'<span class="tag {cls}">{esc(ACCESS[e["access"]])}</span><span class="tag">{esc(e["visit"])}</span>'
@@ -421,7 +434,9 @@ def render_entry(e, entries, mp, sources):
     <p class="tags">{tags(e)}</p>
     <h1>{esc(e["title"])}</h1>
     <p class="intro">{esc(e["summary"])}</p>
-    <p class="plaque small addr"><span>{esc(place(e))}</span></p>
+    <a class="plaque small addr" href="{maps_url(e)}" target="_blank" rel="noopener"
+       aria-label="Open {esc(e["title"])}, {esc(e["address"])}, on Google Maps"><span>{esc(place(e))}</span>{EXT_ICON}</a>
+    <p class="addr-line">{esc(e["address"])} · <span class="muted">opens in Google Maps</span></p>
   </div>
   <figure class="entry-art">{hero_art}</figure>
 </section>
