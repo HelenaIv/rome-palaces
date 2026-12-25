@@ -434,8 +434,8 @@ def render_entry(e, entries, mp, sources):
     <p class="tags">{tags(e)}</p>
     <h1>{esc(e["title"])}</h1>
     <p class="intro">{esc(e["summary"])}</p>
-    <a class="plaque small addr" href="{maps_url(e)}" target="_blank" rel="noopener"
-       aria-label="Open {esc(e["title"])}, {esc(e["address"])}, on Google Maps"><span>{esc(place(e))}</span>{EXT_ICON}</a>
+    <a class="addr-link" href="{maps_url(e)}" target="_blank" rel="noopener"
+       aria-label="Open {esc(e["title"])}, {esc(e["address"])}, on Google Maps"><span class="plaque small addr"><span>{esc(place(e))}</span></span>{EXT_ICON}</a>
     <p class="addr-line">{esc(e["address"])} · <span class="muted">opens in Google Maps</span></p>
   </div>
   <figure class="entry-art">{hero_art}</figure>
