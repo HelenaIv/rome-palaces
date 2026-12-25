@@ -524,8 +524,18 @@ def dyn_card(d, by_id):
     pals = " · ".join(esc(by_id[x]["title"]) for x in d["palazzi"] if x in by_id)
     arms = (f'<img class="arms" src="{photo_src(ARMS[d["id"]], 300)}" alt="Arms of the {esc(d["name"])}" loading="lazy">'
             if d["id"] in ARMS else '')
-    return (f'<a class="dyn-card" href="famiglie/{d["id"]}.html">{arms}'
-            f'<h3>{esc(d["name"])}</h3><p class="dyn-from">{esc(d["origin"])}</p>'
+    face = ""
+    gal = [x for x in d.get("gallery", []) if x in PORTRAITS]
+    if gal:
+        g = PORTRAITS[gal[0]]
+        who = re.split(r"[;,]", g["caption"])[0]
+        face = (f'<span class="dc-face"><img src="{photo_src(g, 260)}" alt="{esc(g["caption"])}" '
+                f'loading="lazy" decoding="async"></span>')
+        who_html = f'<p class="dc-who">{esc(who)}</p>'
+    else:
+        who_html = ""
+    return (f'<a class="dyn-card" href="famiglie/{d["id"]}.html">{arms}{face}'
+            f'<h3>{esc(d["name"])}</h3><p class="dyn-from">{esc(d["origin"])}</p>{who_html}'
             f'<p class="sum">{esc(d["lede"])}</p><p class="meta">{pals}</p></a>')
 
 
@@ -622,6 +632,7 @@ def render_dynasty(d, dyns, entries, sources):
 
     body = f"""
 <article class="entry">
+<div class="fam-wrap">
 <header class="entry-head">
   <nav class="crumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../dynasties.html">Family trees</a></nav>
   <h1>{esc(d["name"])}</h1>
@@ -655,6 +666,7 @@ def render_dynasty(d, dyns, entries, sources):
   <ol class="evidence">{"".join(ev)}</ol></details>
   <details class="acc"><summary><span>Sources</span><small>{len(d["sources"])} listed</small></summary><ul>{srcs}</ul></details>
 </section>
+</div>
 <nav class="pager" aria-label="Other families">{pager}</nav>
 </article>
 """
