@@ -84,11 +84,19 @@ sources: [wp-cancelleria, tr-cancelleria-en, tr-cancelleria-it, tr-leonardo, cna
 
 ## A cardinal with expensive habits
 
-Raffaele Riario was Camerlengo of the Holy Roman Church and had Baccio Pontelli and Antonio da Sangallo the Elder build him a palace between 1489 and 1513. Rome enjoyed a story about how he paid for it, that the money came from a single night’s winnings at the gaming table, and the story has never been more than hearsay.{{c:cancelleria-build}}
+**Raffaele Riario** was Camerlengo of the Holy Roman Church and had **Baccio Pontelli** and **Antonio da Sangallo the Elder** build him a palace between 1489 and 1513. Rome enjoyed a story about how he paid for it, that the money came from a single night’s winnings at the gaming table, and the story has never been more than hearsay.{{c:cancelleria-build}}
+
+
+
+{{img:cancelleria-p10}}
 
 ### Stone with a previous life
 
 The pale travertine was quarried out of the ruins of the Theatre of Pompey next door, and the 44 Egyptian granite columns of the courtyard came from the theatre’s upper porticoes by way of an older church. For the shape of that courtyard the likely model is the Palazzo Ducale in Urbino, where several of the early planners came from.{{c:cancelleria-stone}} Domenico Fontana added the grand portal in the 16th century, and the three-tiered courtyard behind it is now attributed, at least in design, to Bramante.{{c:cancelleria-bramante}}
+
+
+
+{{img:cancelleria-p06}}
 
 ## A church inside a palace
 
@@ -96,6 +104,8 @@ The long front hides something older. San Lorenzo in Damaso, the cardinal’s ow
 
 ## Confiscated, frescoed, and still Vatican ground
 
-Riario barely got to enjoy it. In 1517 Leo X seized the newly finished palace on suspicion that its owner had plotted to poison him, and handed it to his cousin Cardinal Giulio de’ Medici, the Vice-Chancellor, whose office gave the building the name it still has.{{c:cancelleria-seizure}} Thirty years later Vasari frescoed the Salone d’Onore in a hundred days, earning both the room’s nickname and Michelangelo’s two-word review.{{c:cancelleria-vasari}}
+**Riario** barely got to enjoy it. In 1517 Leo X seized the newly finished palace on suspicion that its owner had plotted to poison him, and handed it to his cousin Cardinal Giulio de’ Medici, the Vice-Chancellor, whose office gave the building the name it still has.{{c:cancelleria-seizure}} Thirty years later **Vasari** frescoed the Salone d’Onore in a hundred days, earning both the room’s nickname and Michelangelo’s two-word review.{{c:cancelleria-vasari}}
 
-The palace is still Holy See property with extraterritorial status, a World Heritage Site, and the home of the Curia’s tribunals.{{c:cancelleria-status}} In September 2023 the Vatican let accredited journalists into rooms normally shut, including those of the Roman Rota.{{c:cancelleria-courts}} For an ordinary visitor the courtyard is the draw, open mornings to evening when no event is being held, and the palace also hosts a long-running exhibition of machines built from Leonardo’s drawings, among them a two-ton armoured tank.{{c:cancelleria-visit}}{{c:cancelleria-leonardo}}
+{{img:cancelleria-p02}}
+
+The palace is still **Holy See** property with extraterritorial status, a World Heritage Site, and the home of the Curia’s tribunals.{{c:cancelleria-status}} In September 2023 the Vatican let accredited journalists into rooms normally shut, including those of the Roman Rota.{{c:cancelleria-courts}} For an ordinary visitor the courtyard is the draw, open mornings to evening when no event is being held, and the palace also hosts a long-running exhibition of machines built from Leonardo’s drawings, among them a two-ton armoured tank.{{c:cancelleria-visit}}{{c:cancelleria-leonardo}}

@@ -86,7 +86,7 @@ sources: [wp-valentini, tr-valentini-en, tr-valentini-news, wir-valentini]
 
 ## A cardinal builds by the column
 
-Michele Bonelli, nephew of Pius V, bought a palace already standing on this ground from Giacomo Boncompagni in 1585 and had Domenico Paganelli rebuild it on a trapezoidal plan, finished within three years.{{c:valentini-bonelli}} The next century brought more cardinals and more building, with Francesco Peparelli pulling down part of it and raising it again for Renato Imperiali, who filled it with a library of some 24,000 volumes.{{c:valentini-17c}}
+Michele Bonelli, nephew of Pius V, bought a palace already standing on this ground from Giacomo Boncompagni in 1585 and had **Domenico Paganelli** rebuild it on a trapezoidal plan, finished within three years.{{c:valentini-bonelli}} The next century brought more cardinals and more building, with **Francesco Peparelli** pulling down part of it and raising it again for Renato Imperiali, who filled it with a library of some 24,000 volumes.{{c:valentini-17c}}
 
 ### Music on the piano nobile
 
@@ -96,8 +96,14 @@ For a few years in the early 18th century the palace was rented to Marchese Fran
 
 The name on the building today belongs to Vincenzo Valentini, a Prussian banker and consul general who bought it in 1827, after which the family went on enlarging it until the 1860s.{{c:valentini-name}} In 1873 the province of Rome took it over, and it has been an administrative building ever since, with a library of its own founded in 1912.{{c:valentini-province}} In the courtyard and halls stand modern works, a Ulysses by Ugo Attardi and two pieces by Sandro Chia made for the administration’s 135th anniversary.{{c:valentini-art}}
 
+
+
+{{img:valentini-p02}}
+
 ## What was under the floor
 
-The reason most people come has nothing to do with any of that. Excavation under the palace uncovered Roman houses, with a small 2nd-century baths complex about seven metres below the street, on a site long thought to hold the temple of the deified Trajan, though no trace of that temple has turned up.{{c:valentini-baths}} Digging out the fill that had been dumped before the palace was built also exposed a stretch of 1st-century paved road, its blocks thirty centimetres thick.{{c:valentini-road}}
+The reason most people come has nothing to do with any of that. Excavation under the palace uncovered **Roman houses**, with a small 2nd-century baths complex about seven metres below the street, on a site long thought to hold the temple of the deified Trajan, though no trace of that temple has turned up.{{c:valentini-baths}} Digging out the fill that had been dumped before the palace was built also exposed a stretch of 1st-century paved road, its blocks thirty centimetres thick.{{c:valentini-road}}
+
+{{img:valentini-p04}}
 
 The excavations have been permanently open since the work finished in 2010.{{c:valentini-found}} The visit is a staged one, with projections, animation and computer graphics devised by Piero Angela and Paco Lanciano rebuilding the rooms over the ruins, renewed in 2023 with individual headphones, and it ends at a model of the whole quarter as it was.{{c:valentini-multimedia}}{{c:valentini-road}}

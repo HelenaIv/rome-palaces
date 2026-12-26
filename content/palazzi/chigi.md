@@ -75,11 +75,15 @@ sources: [wp-chigi]
 
 ## A house bought twice by the same family
 
-Building on this corner of Piazza Colonna started in 1562 under Giacomo della Porta.{{c:chigi-begin}} The patron who shaped it was Pietro Aldobrandini, a consistorial lawyer and brother of the future Clement VIII, who bought a house on Via del Corso in January 1578 and handed the work to Matteo Bartolini. The property slipped out of the family after his death, was carried on by its new owner Paolo Fossano, and came back in 1616 when Cardinal Pietro Aldobrandini repurchased it and resumed building.{{c:chigi-aldobrandini}}
+Building on this corner of Piazza Colonna started in 1562 under **Giacomo della Porta**.{{c:chigi-begin}} The patron who shaped it was Pietro Aldobrandini, a consistorial lawyer and brother of the future Clement VIII, who bought a house on Via del Corso in January 1578 and handed the work to **Matteo Bartolini**. The property slipped out of the family after his death, was carried on by its new owner Paolo Fossano, and came back in 1616 when Cardinal Pietro Aldobrandini repurchased it and resumed building.{{c:chigi-aldobrandini}}
+
+
+
+{{img:chigi-p01}}
 
 ## Bankers from Siena
 
-The Chigi, bankers from Siena, bought the palace in 1659 and had Felice della Greca and Giovanni Battista Contini rework it into the five-storey building with its broad stair to the living rooms.{{c:chigi-chigi}} In the courtyard stands a fountain by Giacomo della Porta that proved popular enough to be copied across Rome and other Italian cities.{{c:chigi-court}}
+The Chigi, bankers from Siena, bought the palace in 1659 and had **Felice della Greca** and **Giovanni Battista Contini** rework it into the five-storey building with its broad stair to the living rooms.{{c:chigi-chigi}} In the courtyard stands a fountain by **Giacomo della Porta** that proved popular enough to be copied across Rome and other Italian cities.{{c:chigi-court}}
 
 ### A library that went to the Vatican
 
@@ -88,3 +92,6 @@ At the end of the 17th century Agostino Chigi had Contini build a hall for Cardi
 ## Embassy, ministry, government
 
 From 1878 the building housed the Austro-Hungarian ambassador, and Romans gave it a sour nickname, the “Austrian-Vatican mole”, with irredentist crowds demonstrating outside in the early 20th century.{{c:chigi-austria}} Italy bought it in 1916 for the Minister for Colonial Affairs, and from 1922 it was the foreign minister’s official residence.{{c:chigi-state}} Since 1961 the Council of Ministers has met here, which makes the name of the palace a shorthand for the Italian government itself.{{c:chigi-pm}}
+
+
+{{img:chigi-p02}}

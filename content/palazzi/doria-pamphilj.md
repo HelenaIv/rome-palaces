@@ -86,19 +86,23 @@ sources: [wp-palazzo-doria, wp-galleria-doria]
 
 ## A pope’s nephew buys his way into a block of the Corso
 
-The palace began as the Palazzo Aldobrandini. It entered the Pamphilj family when Camillo Pamphilj, the nephew of Pope Innocent X, married Olimpia Borghese, a widow born an Aldobrandini, and from 1654 Camillo set about enlarging it, buying up the neighbouring houses and a convent and pulling them down.{{c:doria-origin}} Antonio Del Grande directed the building and Gabriele Valvassori drew the long façade on Via del Corso, next to the church of Santa Maria in Via Lata.{{c:doria-architects}}
+The palace began as the Palazzo Aldobrandini. It entered the Pamphilj family when Camillo Pamphilj, the nephew of Pope **Innocent X**, married Olimpia Borghese, a widow born an **Aldobrandini**, and from 1654 Camillo set about enlarging it, buying up the neighbouring houses and a convent and pulling them down.{{c:doria-origin}} Antonio Del Grande directed the building and **Gabriele Valvassori** drew the long façade on Via del Corso, next to the church of Santa Maria in Via Lata.{{c:doria-architects}}
 
 ### How three names became one
 
-Camillo’s daughter Anna married Giovanni Andrea III Doria Landi in 1671. When the Roman Pamphilj line died out in 1760 the inheritance passed to the Doria, and in 1763 Andrea IV joined the names into Doria-Pamphilj-Landi.{{c:doria-names}} In 1767 he renovated the palace for his marriage to Leopoldina Maria of Savoy, and the state-room ceilings were frescoed that year.{{c:doria-1767}}
+Camillo’s daughter Anna married Giovanni Andrea III **Doria** Landi in 1671. When the Roman Pamphilj line died out in 1760 the inheritance passed to the **Doria**, and in 1763 Andrea IV joined the names into Doria-Pamphilj-Landi.{{c:doria-names}} In 1767 he renovated the palace for his marriage to Leopoldina Maria of Savoy, and the state-room ceilings were frescoed that year.{{c:doria-1767}}
 
 ## A collection four families deep
 
-The pictures were put together from the 16th century onward by the Doria, Pamphilj, Landi and Aldobrandini, and include things from Innocent X’s palace on Piazza Navona.{{c:doria-collection}} They hang in four gilded galleries around a courtyard, with the family chapel and the state rooms. The second gallery, the Galleria degli Specchi, holds the pope’s portraits.{{c:doria-galleries}}
+The pictures were put together from the 16th century onward by the Doria, Pamphilj, Landi and Aldobrandini, and include things from **Innocent X**’s palace on Piazza Navona.{{c:doria-collection}} They hang in four gilded galleries around a courtyard, with the family chapel and the state rooms. The second gallery, the Galleria degli Specchi, holds the pope’s portraits.{{c:doria-galleries}}
+
+
+
+{{img:doria-pamphilj-p01}}
 
 ### The pope and his portrait
 
-Velázquez’s Portrait of Innocent X, painted around 1650, is the masterpiece of the collection. Since 1927 it has hung in a small room with Bernini’s bust of the same pope.{{c:doria-velazquez}}
+**Velázquez**’s Portrait of Innocent X, painted around 1650, is the masterpiece of the collection. Since 1927 it has hung in a small room with Bernini’s bust of the same pope.{{c:doria-velazquez}}
 
 {{img:art-doria-velazquez}}
 
@@ -115,3 +119,6 @@ Elsewhere are Raphael’s double portrait, Titian’s Salome, Claude’s landsca
 ## A palace that is still a home
 
 Unlike most palaces in this guide, this one has not been taken over by a ministry or a museum. It belongs to the family. Princess Orietta Pogson Doria Pamphilj first opened the collection to the public and restored it with her husband, and after she died in 2000 her adopted children Jonathan and Gesine took over, and they still live in the palace.{{c:doria-living}}
+
+
+{{img:doria-pamphilj-p03}}

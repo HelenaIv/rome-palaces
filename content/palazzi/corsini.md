@@ -104,18 +104,24 @@ Across the Tiber from the old centre, along Via della Lungara, Cardinal Raffaele
 
 ## The queen who would not stay in Sweden
 
-The villa’s most famous resident arrived long after the Riario had gone. Christina of Sweden had given up her throne, converted to Catholicism and moved to Rome in 1655, and from 1659 until 1689 she lived here, altering the house to suit her.{{c:corsini-christina}} Under her patronage the first meetings of the Roman Accademia dell’Arcadia took place in these rooms.{{c:corsini-arcadia}}
+The villa’s most famous resident arrived long after the **Riario** had gone. **Christina** of Sweden had given up her throne, converted to Catholicism and moved to Rome in 1655, and from 1659 until 1689 she lived here, altering the house to suit her.{{c:corsini-christina}} Under her patronage the first meetings of the Roman Accademia dell’Arcadia took place in these rooms.{{c:corsini-arcadia}}
+
+{{img:corsini-p02}}
 
 
 Some of her house is still there. The Queen’s Alcove keeps its 16th-century frescoes,{{c:corsini-christina}} and visitors can see the Alcove room where she died in 1689.{{c:corsini-alcove}}
 
 ## A pope’s nephew rebuilds it
 
-In 1736 Cardinal Neri Corsini, nephew of Pope Clement XII, bought the old Riario palace.{{c:corsini-purchase}} He gave the job to the architect Ferdinando Fuga, and the sources give different spans for the work, from 1730 to 1740 at the widest.{{c:corsini-fuga}}
+In 1736 Cardinal Neri Corsini, nephew of Pope Clement XII, bought the old Riario palace.{{c:corsini-purchase}} He gave the job to the architect **Ferdinando Fuga**, and the sources give different spans for the work, from 1730 to 1740 at the widest.{{c:corsini-fuga}}
+
+
+
+{{img:corsini-p01}}
 
 ### Three buildings, one long façade
 
-Fuga kept the old house as one wing, added a mirror-image wing beside it, and put a central block between them with a monumental staircase. The long front on Via della Lungara ties the three together, with a triple-arched portal under a balcony carrying the Corsini arms, while the back, more broken up, opens onto a garden climbing the Janiculum hill.{{c:corsini-plan}}
+Fuga kept the old house as one wing, added a mirror-image wing beside it, and put a central block between them with a monumental staircase. The long front on Via della Lungara ties the three together, with a triple-arched portal under a balcony carrying the **Corsini** arms, while the back, more broken up, opens onto a garden climbing the Janiculum hill.{{c:corsini-plan}}
 
 
 The street front is plain, and the Lincei Academy calls it almost monotonous, but the entrance makes up for it, opening into an atrium of great pillars staged like a piece of theatre.{{c:corsini-atrium}}
@@ -123,5 +129,7 @@ The street front is plain, and the Lincei Academy calls it almost monotonous, bu
 ## Books, pictures and a garden
 
 The Corsini filled the palace with art and books. Pope Clement XII and his nephew built up the picture collection, and in the 1920s part of it moved to the new museum of Palazzo Venezia.{{c:corsini-collection}} The palace hosted Joseph Bonaparte during the French occupation, and in 1883 the palace and its contents were sold to the state.{{c:corsini-state}}
+
+{{img:corsini-p04}}
 
 Today the first floor holds the Galleria Corsini, the rest of the palace is the seat of the Accademia dei Lincei and its library, and the garden behind is part of Rome’s botanical garden.{{c:corsini-today}}

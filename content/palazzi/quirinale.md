@@ -96,13 +96,19 @@ sources: [wp-quirinale, quirinale-percorsi, tr-quirinale-visite, tr-quirinale-en
 
 Rome’s popes had a problem that money could not fix: the city by the river was unhealthy in summer, and the Lateran was worse. In 1583 Gregory XIII began building on the Quirinal, the highest of the historic hills, to escape the humidity and the smell of the Tiber, and when he died two years later the palace was still unfinished, so Paul V took up the work.{{c:quirinale-begin}} The site already had a long history of its own, with houses and public buildings since antiquity and the Temple of Serapis that Caracalla raised in 217 AD.{{c:quirinale-site}}
 
+
+
+{{img:quirinale-p04}}
+
 ### Four architects and a long sleeve
 
-Ottaviano Mascherino began it, Domenico Fontana gave it its façade, Carlo Maderno built the Great Chapel and worked with Borromini on a bell tower, and Ferdinando Fuga later added the Coffee House in the garden.{{c:quirinale-architects}} The result is less a single building than a small town: 110,500 square metres, 1,200 rooms and four hectares of garden, which makes the grounds of the Élysée Palace look like a courtyard.{{c:quirinale-size}} Along Via del Quirinale runs the Manica Lunga, the “long sleeve”, whose imperial apartments were fitted out for two visits by Kaiser Wilhelm II and now house visiting heads of state, while the president himself works at the far end of it.{{c:quirinale-manica}}
+**Ottaviano Mascherino** began it, **Domenico Fontana** gave it its façade, **Carlo Maderno** built the Great Chapel and worked with Borromini on a bell tower, and **Ferdinando Fuga** later added the Coffee House in the garden.{{c:quirinale-architects}} The result is less a single building than a small town: 110,500 square metres, 1,200 rooms and four hectares of garden, which makes the grounds of the Élysée Palace look like a courtyard.{{c:quirinale-size}} Along Via del Quirinale runs the Manica Lunga, the “long sleeve”, whose imperial apartments were fitted out for two visits by Kaiser Wilhelm II and now house visiting heads of state, while the president himself works at the far end of it.{{c:quirinale-manica}}
 
 ## Popes, kings, presidents
 
-The chapel tells you what the palace was for. The Pauline Chapel was built to the measurements of the Sistine, and four popes are said to have been elected in it, while the Salone dei Corazzieri, once the papal throne room, is still where the state receives people.{{c:quirinale-chapel}} Conclaves met here in 1823, 1829, 1831 and 1846.{{c:quirinale-conclaves}}
+The chapel tells you what the palace was for. The **Pauline Chapel** was built to the measurements of the Sistine, and four popes are said to have been elected in it, while the Salone dei Corazzieri, once the papal throne room, is still where the state receives people.{{c:quirinale-chapel}} Conclaves met here in 1823, 1829, 1831 and 1846.{{c:quirinale-conclaves}}
+
+{{img:quirinale-p02}}
 
 That ended in September 1870, when the Papal States were annexed and the palace passed to the Kingdom of Italy as a royal residence, used by four kings, though Victor Emmanuel III preferred to live elsewhere.{{c:quirinale-1870}} With the monarchy abolished in 1946 it became the home and office of the presidents of the Republic.{{c:quirinale-republic}}
 
@@ -110,4 +116,4 @@ That ended in September 1870, when the Papal States were annexed and the palace 
 
 Behind the building lies a formal 17th-century garden with a romantic one of the later 18th century grown into it, Fuga’s Coffee House with its paintings by Batoni and Pannini, and a water organ fed by an 18-metre waterfall.{{c:quirinale-gardens}}
 
-For most of its life this was a closed house. In June 2015 President Mattarella opened it widely, so that the gardens, the carriages, the stables and the porcelain rooms, once reserved, became part of the visit.{{c:quirinale-open}} Two booked itineraries are offered, one artistic and institutional through the Courtyard of Honour and the state rooms, the other taking in the porcelain, the gardens and the carriages, each about an hour and twenty minutes.{{c:quirinale-visit}}
+For most of its life this was a closed house. In June 2015 **President** Mattarella opened it widely, so that the gardens, the carriages, the stables and the porcelain rooms, once reserved, became part of the visit.{{c:quirinale-open}} Two booked itineraries are offered, one artistic and institutional through the Courtyard of Honour and the state rooms, the other taking in the porcelain, the gardens and the carriages, each about an hour and twenty minutes.{{c:quirinale-visit}}

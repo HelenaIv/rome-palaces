@@ -945,7 +945,10 @@ body.colli .section.tint{background:#e9e0cfcc}
 .bl.st-ruin .bl-st{color:var(--giallo-d)}.bl.st-lost .bl-st{color:#7d756c}
 .bl strong{display:block;font:700 18px/1.25 var(--display)}
 .bl-yr{display:block;color:var(--muted);font-size:14.5px;margin-top:3px}
-.bl-ev{position:absolute;right:14px;top:12px;font-size:12px;color:var(--muted);text-decoration:underline}
+.bl-links{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:10px;font-size:14px}
+.bl-map{display:inline-flex;align-items:center;gap:5px;font-weight:600;color:var(--night);border-bottom:2px solid var(--rosso)}
+.bl-map svg{width:13px;height:13px}
+.bl-ev{font-size:12.5px;color:var(--muted);text-decoration:underline}
 .hgallery{margin-top:50px}
 .hgal-grid{display:grid;gap:14px;grid-template-columns:1fr}
 .hgal-grid .pic{aspect-ratio:4/3;border-radius:8px}
@@ -995,3 +998,12 @@ body.colli .backing{margin-top:40px}
 .hgal-grid .pic{overflow:hidden;width:100%}
 .hgal-grid .pic img{display:block}
 .hgal-grid{grid-auto-flow:row dense}
+
+/* photos placed inside the stories */
+.artwork.photo{max-width:640px}
+.artwork.photo .frame img{max-height:520px;object-fit:cover;background:var(--tint)}
+.artwork.wide{max-width:none}
+.prose strong{font-weight:700;color:var(--ink)}
+body.colli .prose strong{color:var(--night)}
+@media (min-width:1000px){.prose .artwork.photo:not(.wide){float:right;width:46%;margin:6px 0 18px 28px}}
+.prose h2,.prose h3{clear:both}

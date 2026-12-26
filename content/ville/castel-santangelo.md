@@ -75,20 +75,29 @@ sources: [wp-castel, tr-castel]
 
 ## A tomb built like a fort, which saved everyone’s trouble later
 
-Hadrian wanted a mausoleum for himself and his family, and between about 134 and 139 he got one: a drum of concrete and travertine on the right bank, a garden planted on the roof, a gilded four-horse chariot on top, reached from the city over a bridge he built for the purpose.{{c:cs-built}}{{c:cs-bridge}} Antoninus Pius finished it the year after Hadrian died.
+**Hadrian** wanted a mausoleum for himself and his family, and between about 134 and 139 he got one: a drum of concrete and travertine on the right bank, a garden planted on the roof, a gilded four-horse chariot on top, reached from the city over a bridge he built for the purpose.{{c:cs-built}}{{c:cs-bridge}} Antoninus Pius finished it the year after **Hadrian** died.
 
 What made it useful to the Middle Ages was not the decoration, which went, but the shape. The drum was effectively a keep that happened to be standing already, on the right side of the river, next to the one thing in Rome worth defending.
 
 ### The angel on the roof
 
-The name came from a vision. In 590, during a plague procession, Gregory the Great is said to have seen the Archangel Michael above the building.{{c:cs-angel}} A bronze angel still stands where the chariot used to.
+The name came from a vision. In 590, during a plague procession, Gregory the Great is said to have seen the Archangel Michael above the building.{{c:cs-angel}} A bronze **angel** still stands where the chariot used to.
+
+
+
+{{img:castel-santangelo-p10}}
 
 ## The escape route
 
-From the fourteenth century the popes made the tomb into a castle, a residence and a prison.{{c:cs-fortress}} The decisive piece of engineering came earlier: in 1277 Nicholas III ran a covered fortified corridor along the top of a wall from the Vatican to the castle, the Passetto di Borgo.{{c:cs-passetto}}
+From the fourteenth century the popes made the tomb into a castle, a residence and a prison.{{c:cs-fortress}} The decisive piece of engineering came earlier: in 1277 Nicholas III ran a covered fortified corridor along the top of a wall from the Vatican to the castle, the **Passetto** di Borgo.{{c:cs-passetto}}
 
-It was used in earnest in 1527. When the imperial troops broke into Rome, Clement VII went down the Passetto and stayed inside the castle through the sack.{{c:cs-clement}} Benvenuto Cellini, who claimed in his autobiography to have fired the guns from the ramparts, was later a prisoner in the same building.{{c:cs-cellini}}
+{{img:castel-santangelo-p07}}
+
+It was used in earnest in 1527. When the imperial troops broke into Rome, Clement VII went down the **Passetto** and stayed inside the castle through the sack.{{c:cs-clement}} Benvenuto Cellini, who claimed in his autobiography to have fired the guns from the ramparts, was later a prisoner in the same building.{{c:cs-cellini}}
 
 ## Going up through it
 
 The whole thing is now a national museum.{{c:cs-museum}} The route is the building’s history in order: the spiral ramp of the Roman tomb, the burial chamber, then the medieval levels, the papal apartments painted in the sixteenth century, the old prison cells, and the terrace at the top, which has the best view of Rome that does not involve climbing a dome.
+
+
+{{img:castel-santangelo-p03}}

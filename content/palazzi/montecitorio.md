@@ -73,19 +73,31 @@ sources: [wp-montecitorio]
 
 ## A palace Bernini drew and a pope would not give away
 
-The building started as a favour to a family. Bernini designed it for Cardinal Ludovico Ludovisi, nephew of Gregory XV, and when the pope died the money stopped with him, so the shell stood unfinished from about 1623 until Innocent XII revived it.{{c:montecitorio-bernini}} That pope disliked nepotism, which decided what the palace would become: Carlo Fontana completed it, adding the bell gable over the door, and the building was assigned to public use rather than to a family.{{c:montecitorio-fontana}} In 1696 the papal law courts moved in.{{c:montecitorio-courts}}
+The building started as a favour to a family. **Bernini** designed it for Cardinal Ludovico Ludovisi, nephew of Gregory XV, and when the pope died the money stopped with him, so the shell stood unfinished from about 1623 until Innocent XII revived it.{{c:montecitorio-bernini}} That pope disliked nepotism, which decided what the palace would become: **Carlo Fontana** completed it, adding the bell gable over the door, and the building was assigned to public use rather than to a family.{{c:montecitorio-fontana}} In 1696 the papal law courts moved in.{{c:montecitorio-courts}}
+
+
+
+{{img:montecitorio-p01}}
 
 ### The obelisk on the square
 
-Pius VI had the obelisk of the Solarium Augusti dug out and raised in front of the palace in 1789, so the courts, and later the parliament, got an Egyptian needle for a doorstep.{{c:montecitorio-obelisk}}
+Pius VI had the **obelisk** of the Solarium Augusti dug out and raised in front of the palace in 1789, so the courts, and later the parliament, got an Egyptian needle for a doorstep.{{c:montecitorio-obelisk}}
+
+
+
+{{img:montecitorio-p06}}
 
 ## How a courtyard became a parliament
 
-With Rome made capital in 1870, the new state took the palace for the Chamber of Deputies. Paolo Comotto roofed the internal courtyard and shaped it into a semi-circular hall, and the Chamber was inaugurated on 21 November 1871.{{c:montecitorio-chamber}} The improvised solution did not last: water damage had the building condemned in 1900, a replacement on Via Nazionale came to nothing, and the deputies sat in a temporary hall on Via della Missione.{{c:montecitorio-condemned}}
+With Rome made capital in 1870, the new state took the palace for the Chamber of Deputies. **Paolo Comotto** roofed the internal courtyard and shaped it into a semi-circular hall, and the Chamber was inaugurated on 21 November 1871.{{c:montecitorio-chamber}} The improvised solution did not last: water damage had the building condemned in 1900, a replacement on Via Nazionale came to nothing, and the deputies sat in a temporary hall on Via della Missione.{{c:montecitorio-condemned}}
 
 ### Basile’s rebuilding
 
-The answer was to keep the face and replace the body. Ernesto Basile cut back the courtyard, pulled down the wings and the rear, and raised a new building with four corner towers of red brick and travertine, and the Chamber came back for good in 1918.{{c:montecitorio-basile}}
+The answer was to keep the face and replace the body. **Ernesto Basile** cut back the courtyard, pulled down the wings and the rear, and raised a new building with four corner towers of red brick and travertine, and the Chamber came back for good in 1918.{{c:montecitorio-basile}}
+
+
+
+{{img:montecitorio-p02}}
 
 ## Inside the hall
 

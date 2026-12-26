@@ -25,9 +25,9 @@ events:
   - { year: 1924, label: "The opposition’s ‘Aventine’ walkout against Mussolini", claim: av-secession, certainty: established, kind: event }
   - { year: 1932, label: "Raffaele De Vico lays out the Orange Garden", claim: av-aranci, certainty: established, kind: built }
 buildings:
-  - { name: "Temple of Diana", years: "late regal period", status: lost, claim: av-diana }
-  - { name: "Temple of Ceres, Liber and Libera", years: "c. 493 BC", status: lost, claim: av-ceres }
-  - { name: "Temple of Juno Regina", years: "392 BC", status: lost, claim: av-juno }
+  - { name: "Temple of Diana", maps: "Santa Prisca, Aventino, Roma", years: "late regal period", status: lost, claim: av-diana }
+  - { name: "Temple of Ceres, Liber and Libera", maps: "Circo Massimo, Roma", years: "c. 493 BC", status: lost, claim: av-ceres }
+  - { name: "Temple of Juno Regina", maps: "Santa Sabina, Roma", years: "392 BC", status: lost, claim: av-juno }
   - { name: "Santa Sabina", years: "422–432", status: standing, claim: av-sabina }
   - { name: "Savelli fortress, now the Orange Garden", years: "1285–1287; garden 1932", status: standing, claim: av-aranci }
   - { name: "Piazza dei Cavalieri di Malta and Santa Maria del Priorato", years: "1765", status: standing, claim: av-piranesi }
@@ -110,27 +110,48 @@ claims:
     certainty: established
     citations:
       - { source: wp-aventine-secession, locator: "Lead" }
-sources: [wp-aventine, tr-aventino, tr-savello, tr-savello-it, ao-santa-sabina, tr-aventino-q, ao-keyhole, wp-aventine-secession]
+  - id: av-doors
+    text: "Santa Sabina’s carved cypress doors are generally agreed to be the originals of 430–432; eighteen of their twenty-eight panels survive, and one small panel at the top is the first known publicly displayed image of the Crucifixion."
+    certainty: established
+    citations:
+      - { source: wp-santa-sabina, locator: "Doors" }
+sources: [wp-aventine, tr-aventino, tr-savello, tr-savello-it, ao-santa-sabina, tr-aventino-q, ao-keyhole, wp-aventine-secession, wp-santa-sabina]
 ---
+## The hill of the losing twin
 
-## The other twin’s hill
+Every Roman knew that the Aventine was **Remus’s hill**. When the twins quarrelled over where to found their city, each watched the sky for birds from his own hilltop: Romulus from the Palatine, Remus from the Aventine. Romulus won, and the city was his.{{c:av-remus}}
 
-Two summits, a cleft between them and the Tiber at their feet: the Aventine was named, the Romans said, after a king Aventinus.{{c:av-shape}} When the twins argued over where to found their city, Remus climbed this hill to watch for his birds while Romulus watched from the Palatine. Romulus won.{{c:av-remus}}
+The hill kept that outsider air for centuries. It stood **outside the city’s sacred boundary**, and Livy says King Ancus Marcius settled conquered Latins here.{{c:av-pomerium}} It has two summits, split by a steep cleft: the big Aventine above the river and the little one behind it.{{c:av-shape}}
 
-The losing side of the story stuck to the hill. It stayed outside the first sacred boundary of Rome, and the early kings settled newcomers here.{{c:av-pomerium}} King Servius Tullius gave it a temple of Diana for the Latin League.{{c:av-diana}}
 
-## The people’s hill
+## The hill of the common people
 
-Around 493 BC the plebeians got their own temple here, to Ceres, Liber and Libera,{{c:av-ceres}} and around 456 BC a law let them own land on the hill.{{c:av-icilia}} The Aventine became the place the common people of Rome thought of as theirs, so much so that in 1924, when the opposition deputies walked out of Parliament after Matteotti’s murder, the protest took the hill’s name.{{c:av-secession}}
+When Rome’s patricians held the city, the **plebeians** made the Aventine their own. Around 493 BC the Senate gave them a temple here to Ceres, Liber and Libera, their own gods.{{c:av-ceres}} A law of about 456 BC let them own land on the hill, and their magistrates worked from here.{{c:av-icilia}} When they wanted to bring the state to its knees, they **walked out and camped on the Aventine** until the patricians gave in.
 
-Camillus added a temple of Juno Regina in 392 BC.{{c:av-juno}} Very little of the ancient hill survived the Goths, who probably laid it waste in 410.{{c:av-410}}
+That walk-out was still remembered in 1924. After the fascists murdered the socialist deputy **Giacomo Matteotti**, the opposition deputies left parliament in protest and called themselves the **Aventine Secession**. Mussolini stripped them of their seats two years later.{{c:av-secession}}
 
-## Monks, barons and an orange tree
+There were older temples too: a temple of Diana built by King Servius Tullius for the Latin League,{{c:av-diana}} and one of Juno Regina, brought here by Camillus in 392 BC.{{c:av-juno}} Alaric’s Goths in 410 probably wrecked much of it.{{c:av-410}}
 
-What came after was quieter. Peter of Illyria built Santa Sabina in the 420s, and it is still there, the best-preserved early Christian basilica in the city, with its golden inscription over the door.{{c:av-sabina}} In the 1280s the Savelli family built a fortress beside it;{{c:av-savelli}} in 1932 the architect Raffaele De Vico turned its walled enclosure into the Orange Garden, a terrace of orange trees looking across the river to the Janiculum and Monte Mario.{{c:av-aranci}}
+## A church with its original doors
 
-### The keyhole
+Then the hill turned quiet and holy. **Santa Sabina** went up in the 420s and 430s, built by a priest from Illyria, and it is often called the best-preserved early Christian basilica in Rome, with its light, its columns and its golden inscription still in place.{{c:av-sabina}}
 
-A few steps further on is the square Piranesi designed for the Knights of Malta in 1765; he rebuilt their church too.{{c:av-piranesi}} He is buried in it.{{c:av-piranesi-tomb}} The priory gate stays shut, and people queue at it anyway, because through its keyhole you see the dome of St Peter’s.
+{{img:colle-aventino-p03}}
 
-The rest of the hill is churches, cloisters, crypts and even Mithraic shrines, behind walled gardens.{{c:av-churches}}
+Look closely at the **doors**. They are carved cypress wood, the originals from about 430. Eighteen of the twenty-eight panels survive, and one small panel at the top shows the **Crucifixion**, the earliest public image of it that anyone knows.{{c:av-doors}}
+
+### Oranges in a fortress
+
+Next door the **Savelli** family built a fortress in the 1280s, on top of an older castle.{{c:av-savelli}} Its walls now hold the **Orange Garden**, laid out in 1932 with a central avenue running straight to a terrace that hangs over the Tiber, with the Janiculum and Monte Mario across the water.{{c:av-aranci}}
+
+{{img:colle-aventino-p09}}
+
+## The most famous keyhole in the world
+
+Walk a few steps further to the square of the **Knights of Malta**, designed in 1765 by **Giovanni Battista Piranesi**, the engraver of Rome’s ruins, who also rebuilt the knights’ church.{{c:av-piranesi}} Then join the queue at the big door and bend down.
+
+{{img:colle-aventino-p02}}
+
+Through the **keyhole** you see a tunnel of clipped hedges, and at the end of it, perfectly framed, the dome of St Peter’s. Piranesi is buried inside, and the garden behind the door houses the Order’s embassy.{{c:av-piranesi-tomb}}
+
+The other churches of the hill, from Santi Bonifacio e Alessio to Santa Prisca with its mithraeum, hide crypts and cloisters behind plain walls.{{c:av-churches}}

@@ -90,7 +90,11 @@ sources: [wp-massimo, mnr-massimo, tr-massimo-en]
 
 ## A pope’s villa, a Jesuit school
 
-Before the palace there was a villa. Villa Peretti had been built by Pope Sixtus V, born Felice Peretti, and was later the home of the Massimo family.{{c:massimo-site}} In 1883 work began on its replacement, a palace for the new Jesuit school, commissioned by the Jesuit priest Massimiliano Massimo and designed by Camillo Pistrucci. It was finished in 1886 or 1887, depending on the source.{{c:massimo-built}}
+Before the palace there was a villa. Villa Peretti had been built by Pope Sixtus V, born Felice Peretti, and was later the home of the Massimo family.{{c:massimo-site}} In 1883 work began on its replacement, a palace for the new Jesuit school, commissioned by the Jesuit priest Massimiliano Massimo and designed by **Camillo Pistrucci**. It was finished in 1886 or 1887, depending on the source.{{c:massimo-built}}
+
+
+
+{{img:massimo-p09}}
 
 ### A palace in the style of the 16th century
 
@@ -100,7 +104,9 @@ Pistrucci took the great palaces of the 16th century as his model, so a building
 
 The state bought the palace in 1981 and turned it into a museum, with the ground floor opening in 1995 and the upper floors and basement in 1998.{{c:massimo-state}} It is now the main building of the Museo Nazionale Romano, the museum founded in 1889 that is spread across four sites.{{c:massimo-museum}}
 
-The best-loved room is on the second floor. It holds the frescoes from the underground nymphaeum of Livia’s villa at Prima Porta, painted as a garden of fruit trees and birds on all four walls.{{c:massimo-livia}}
+{{img:massimo-p05}}
+
+The best-loved room is on the second floor. It holds the frescoes from the underground nymphaeum of **Livia**’s villa at Prima Porta, painted as a garden of fruit trees and birds on all four walls.{{c:massimo-livia}}
 
 {{img:art-massimo-livia}}
 
@@ -108,4 +114,7 @@ The best-loved room is on the second floor. It holds the frescoes from the under
 
 ## The rest of the museum
 
-Near Livia’s garden are reconstructed rooms from the Farnesina villa, inaugurated in 2010, and panels from the basilica of Junius Bassus.{{c:massimo-farnesina}} Downstairs are the statues and bronzes, among them the Boxer at Rest from the Quirinal and a portrait of Augustus as pontifex maximus, and the basement holds coins, goldwork and the Grottarossa mummy.{{c:massimo-ground}}{{c:massimo-basement}}
+Near Livia’s garden are reconstructed rooms from the Farnesina villa, inaugurated in 2010, and panels from the basilica of Junius Bassus.{{c:massimo-farnesina}} Downstairs are the statues and bronzes, among them the **Boxer** at Rest from the Quirinal and a portrait of Augustus as pontifex maximus, and the basement holds coins, goldwork and the Grottarossa mummy.{{c:massimo-ground}}{{c:massimo-basement}}
+
+
+{{img:massimo-p02}}

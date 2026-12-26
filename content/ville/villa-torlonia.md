@@ -78,7 +78,9 @@ sources: [wp-villa-torlonia, mvt-torlonia, tr-torlonia-musei]
 
 ## New money on the Nomentana
 
-The Torlonia were bankers, and they bought their way into the Roman nobility within two generations. The land on the Via Nomentana had been Pamphilj farm country, orchards and vines, until Giovanni Torlonia hired Giuseppe Valadier in 1806 to turn it into something that could stand beside the villas of families who had been princes for three hundred years: a Casino Nobile, a Casino dei Principi, stables.{{c:vt-valadier}}
+The Torlonia were bankers, and they bought their way into the Roman nobility within two generations. The land on the Via Nomentana had been **Pamphilj** farm country, orchards and vines, until Giovanni Torlonia hired **Giuseppe Valadier** in 1806 to turn it into something that could stand beside the villas of families who had been princes for three hundred years: a Casino Nobile, a Casino dei Principi, stables.{{c:vt-valadier}}
+
+{{img:villa-torlonia-p01}}
 
 What went in between the buildings mattered as much. Winding avenues, small lakes, exotic planting, and a scatter of follies including a Swiss hut, a conservatory, a tower with a Moorish grotto and a field for tournaments.{{c:vt-park}}
 
@@ -86,12 +88,18 @@ What went in between the buildings mattered as much. Winding avenues, small lake
 
 The Swiss hut is the one people remember. Jappelli designed it in 1839 as a rustic cabin, and in the early twentieth century it was rebuilt into something else entirely: a small eclectic villa covered in owls, with polychrome glass made in Cesare Picchiarini’s workshop between 1910 and 1925.{{c:vt-civette}} It is now a museum of stained glass, and the strangest interior in this guide.
 
+
+
+{{img:villa-torlonia-p02}}
+
 ## What was underneath
 
 In 1919 a large Jewish catacomb was found under the north-west corner of the grounds.{{c:vt-catacomb}} The park had been a cemetery long before it was a garden.
 
 ## The tenant of 1925
 
-In 1925 the villa was handed to Mussolini as a residence, and he stayed until 1943; by Wikipedia’s account the rent was one lira a year.{{c:vt-mussolini}} He changed little above ground and a good deal below it: a gas shelter and an air-raid bunker went into the basement, and both can be visited by reservation.{{c:vt-bunker}}
+In 1925 the villa was handed to **Mussolini** as a residence, and he stayed until 1943; by Wikipedia’s account the rent was one lira a year.{{c:vt-mussolini}} He changed little above ground and a good deal below it: a gas shelter and an air-raid bunker went into the basement, and both can be visited by reservation.{{c:vt-bunker}}
+
+{{img:villa-torlonia-p07}}
 
 The city bought the estate and opened it as a park in 1978, restoring the buildings from the 1990s onwards.{{c:vt-city}} Three of them are museums today.{{c:vt-museums}}

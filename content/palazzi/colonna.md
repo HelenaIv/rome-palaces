@@ -114,15 +114,27 @@ Cardinal Oddone Colonna was living here when he was elected Pope Martin V in 141
 
 ## The gallery built for a naval victory
 
-In 1654 Cardinal Girolamo I Colonna and his nephew Lorenzo Onofrio began a great gallery to a design by Antonio del Grande, and after Lorenzo Onofrio died in 1689 his son Filippo II finished it, with Bernini and Carlo Fontana among those who added to the scheme.{{c:colonna-gallery}} It was inaugurated in 1700, with the painted vaults done by 1702.{{c:colonna-dates}}
+In 1654 Cardinal Girolamo I Colonna and his nephew Lorenzo Onofrio began a great gallery to a design by **Antonio del Grande**, and after Lorenzo Onofrio died in 1689 his son Filippo II finished it, with Bernini and Carlo Fontana among those who added to the scheme.{{c:colonna-gallery}} It was inaugurated in 1700, with the painted vaults done by 1702.{{c:colonna-dates}}
+
+
+
+{{img:colonna-p01}}
 
 ### Lepanto on the ceiling
 
-The room is a monument to one man. It was conceived as a state hall to celebrate the Christian victory over the Ottoman fleet at Lepanto in 1571, and Marcantonio II Colonna, who commanded the papal ships, appears again and again across the vault.{{c:colonna-lepanto}} The painters were Schor, Coli, Gherardi, Ricci and Chiari.{{c:colonna-painters}} A mirrored hall nearby may be Bernini’s, inspired by what he saw at Versailles in 1665.{{c:colonna-mirrors}}
+The room is a monument to one man. It was conceived as a state hall to celebrate the Christian victory over the Ottoman fleet at **Lepanto** in 1571, and Marcantonio II Colonna, who commanded the papal ships, appears again and again across the vault.{{c:colonna-lepanto}} The painters were Schor, Coli, Gherardi, Ricci and Chiari.{{c:colonna-painters}} A mirrored hall nearby may be Bernini’s, inspired by what he saw at Versailles in 1665.{{c:colonna-mirrors}}
+
+
+
+{{img:colonna-p03}}
 
 ### The cannonball in the stairs
 
-On the stairs down to the Great Hall a cannonball is still lodged in the marble. It was fired from the Janiculum by the French under General Oudinot during the siege of Rome in 1849.{{c:colonna-cannonball}}
+On the stairs down to the **Great Hall** a **cannonball** is still lodged in the marble. It was fired from the Janiculum by the French under General Oudinot during the siege of Rome in 1849.{{c:colonna-cannonball}}
+
+
+
+{{img:colonna-cannon}}
 
 ## The collection
 

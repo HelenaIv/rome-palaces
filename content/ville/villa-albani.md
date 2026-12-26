@@ -76,17 +76,23 @@ sources: [tr-albani, ft-albani, wp-albani]
 
 ## A collection that needed a building
 
-Alessandro Albani, nephew of Clement XI, bought ancient marble the way other cardinals bought land, and by the 1740s he needed somewhere to put it. Carlo Marchionni built the villa on the Via Salaria in the middle of the century, partly to the cardinal’s own ideas, with the dates usually given as 1747 to 1767.{{c:va-built}}{{c:va-collection}}
+Alessandro Albani, nephew of Clement XI, bought ancient marble the way other cardinals bought land, and by the 1740s he needed somewhere to put it. **Carlo Marchionni** built the villa on the Via Salaria in the middle of the century, partly to the cardinal’s own ideas, with the dates usually given as 1747 to 1767.{{c:va-built}}{{c:va-collection}}
 
-The arrangement of the sculpture was not decoration but argument. Albani’s librarian was Johann Joachim Winckelmann, whose writing on Greek art created the discipline of art history, and the villa became the meeting place of a circle that included Nolli the mapmaker and Piranesi.{{c:va-cenacle}}
+{{img:villa-albani-p02}}
+
+The arrangement of the sculpture was not decoration but argument. **Albani**’s librarian was Johann Joachim Winckelmann, whose writing on Greek art created the discipline of art history, and the villa became the meeting place of a circle that included Nolli the mapmaker and Piranesi.{{c:va-cenacle}}
 
 ### The painting that started a style
 
-In 1761 Anton Raphael Mengs painted the Parnassus on the gallery ceiling, and it is usually read as the manifesto of Neoclassicism: clear, frontal, Greek in intention, a deliberate rejection of everything Baroque ceilings had been doing for a century.{{c:va-mengs}}
+In 1761 Anton Raphael Mengs painted the **Parnassus** on the gallery ceiling, and it is usually read as the manifesto of Neoclassicism: clear, frontal, Greek in intention, a deliberate rejection of everything Baroque ceilings had been doing for a century.{{c:va-mengs}}
+
+
+
+{{img:villa-albani-p01}}
 
 ## Two names on the front
 
-Prince Alessandro Torlonia bought the villa in 1866, enlarged the collection and the gardens, and restored the house.{{c:va-torlonia}} The bronze letters on the façade state the succession plainly: Albani built and adorned it, Torlonia restored and improved it.{{c:va-inscription}}
+Prince Alessandro Torlonia bought the villa in 1866, enlarged the collection and the gardens, and restored the house.{{c:va-torlonia}} The bronze letters on the façade state the succession plainly: Albani built and adorned it, **Torlonia** restored and improved it.{{c:va-inscription}}
 
 Four years after the purchase, the capitulation that ended the Papal States was signed in this house.{{c:va-1870}}
 

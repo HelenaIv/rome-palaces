@@ -76,15 +76,25 @@ sources: [mc-senatorio, mc-tabularium, tr-senatorio-en, tr-senatorio-visit, wp-c
 
 ## A city hall on a filing cabinet
 
-The Romans kept their laws and public documents in the Tabularium, built beside this spot in 78 BC, and the medieval city built its government on top of it, reusing a base more than seventy metres long of tuff and peperite, over the remains of the temple of Veiove as well.{{c:senatorio-tabularium}} The museums that now run the hill point out that no older city hall survives anywhere: the commune of Rome has met here since 1143, when the Senate was declared renewed, though one source puts the senators’ move a year later.{{c:senatorio-commune}}
+The Romans kept their laws and public documents in the **Tabularium**, built beside this spot in 78 BC, and the medieval city built its government on top of it, reusing a base more than seventy metres long of tuff and peperite, over the remains of the temple of Veiove as well.{{c:senatorio-tabularium}} The museums that now run the hill point out that no older city hall survives anywhere: the commune of Rome has met here since 1143, when the Senate was declared renewed, though one source puts the senators’ move a year later.{{c:senatorio-commune}}
+
+
+
+{{img:senatorio-p05}}
 
 ### Towers and halls
 
-What grew on the Tabularium was more fortress than palace. The tower of Martin V went up on the left of the front around 1427 and that of Nicholas V towards the Forum in 1451, and upstairs was a hall with a small loggia where the Senator gave audiences and the General Council met, later absorbed into the present Julius Caesar Hall.{{c:senatorio-towers}}
+What grew on the **Tabularium** was more fortress than palace. The tower of Martin V went up on the left of the front around 1427 and that of Nicholas V towards the Forum in 1451, and upstairs was a hall with a small loggia where the Senator gave audiences and the General Council met, later absorbed into the present Julius Caesar Hall.{{c:senatorio-towers}}
 
 ## Michelangelo’s face for it
 
-Paul III began the Renaissance remaking of the Capitol, entrusting the square and its buildings to Michelangelo in 1537.{{c:senatorio-michelangelo}} The double ramp of steps in front of the palace is his, and the look of the building owes as much to Giacomo della Porta, who carried the work on.{{c:senatorio-stair}} The façade was still unfinished when Michelangelo died in 1564, and it was completed between 1593 and 1598.{{c:senatorio-facade}}
+Paul III began the Renaissance remaking of the Capitol, entrusting the square and its buildings to **Michelangelo** in 1537.{{c:senatorio-michelangelo}} The double ramp of steps in front of the palace is his, and the look of the building owes as much to **Giacomo della Porta**, who carried the work on.{{c:senatorio-stair}} The façade was still unfinished when **Michelangelo** died in 1564, and it was completed between 1593 and 1598.{{c:senatorio-facade}}
+
+{{img:senatorio-p08}}
+
+
+
+{{img:senatorio-p03}}
 
 ## Still the mayor’s building
 

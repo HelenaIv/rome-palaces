@@ -25,8 +25,8 @@ events:
   - { year: 1582, label: "The city gives Ciriaco an Egyptian obelisk", claim: cel-obelisk, certainty: established, kind: event }
   - { year: 1885, label: "A military hospital is built on the summit", claim: cel-hospital, certainty: established, kind: built }
 buildings:
-  - { name: "Temple of the Divine Claudius", years: "from AD 54", status: ruin, claim: cel-claudius }
-  - { name: "Roman houses under Santi Giovanni e Paolo", years: "1st–4th century", status: ruin, claim: cel-ssgp }
+  - { name: "Temple of the Divine Claudius", maps: "Tempio del Divo Claudio, Roma", years: "from AD 54", status: ruin, claim: cel-claudius }
+  - { name: "Roman houses under Santi Giovanni e Paolo", maps: "Case Romane del Celio, Roma", years: "1st–4th century", status: ruin, claim: cel-ssgp }
   - { name: "Santi Giovanni e Paolo", years: "398; bell tower 12th century", status: standing, claim: cel-normans }
   - { name: "Santo Stefano Rotondo", years: "468–483", status: standing, claim: cel-ssr }
   - { name: "Villa Celimontana (Villa Mattei)", years: "1580", status: standing, claim: cel-mattei }
@@ -89,25 +89,50 @@ claims:
     certainty: established
     citations:
       - { source: wp-caelian, locator: "History" }
-sources: [wp-caelian, tr-tempio-claudio, wp-ssgp, mo-ssgp, mcid-ssr, wp-villa-celimontana, wp-celio-rione]
+  - id: cel-gregory
+    text: "Pope Gregory I turned his family’s villa on the Caelian into a monastery, now San Gregorio Magno al Celio; Augustine of Canterbury was prior there before leading Gregory’s mission to the Anglo-Saxons."
+    certainty: established
+    citations:
+      - { source: wp-san-gregorio, locator: "History" }
+  - id: cel-martyrs
+    text: "The walls of Santo Stefano Rotondo are painted with 34 scenes of martyrdom, each with an inscription naming the emperor who ordered the execution; under the church is a 2nd-century mithraeum linked to nearby soldiers’ barracks."
+    certainty: established
+    citations:
+      - { source: wp-ssr, locator: "Interior" }
+sources: [wp-caelian, tr-tempio-claudio, wp-ssgp, mo-ssgp, mcid-ssr, wp-villa-celimontana, wp-celio-rione, wp-san-gregorio, wp-ssr]
 ---
-
 ## A temple the size of a district
 
-The Caelian runs like a long green arm from the Colosseum towards the Lateran, two kilometres of ridge and never more than half a kilometre wide.{{c:cel-shape}} In AD 54 its western end became a building site. Claudius had just died, and his widow Agrippina began a temple to him as a god on a platform 180 by 200 metres.{{c:cel-claudius}}
+The Caelian is a long green arm reaching from the Colosseum towards the Lateran, **two kilometres long and never more than half a kilometre wide**.{{c:cel-shape}} Today it is the calmest hill in central Rome. In AD 54 it was a building site.
 
-Her son Nero had other plans. He stopped the work, tore part of it down and turned the slope facing his Golden House into a monumental fountain wall.{{c:cel-nero}} Vespasian, who replaced Nero, rebuilt the temple out of what both had left.{{c:cel-vespasian}} Long stretches of the platform walls survive.
+{{img:colle-celio-p06}}
 
-## Churches built into houses
+The emperor **Claudius** had just died, and his widow **Agrippina** began a temple to him as a god on a platform of **180 by 200 metres**.{{c:cel-claudius}} Her son **Nero** had other plans for the view. He stopped the work, demolished part of it and turned the slope facing his Golden House into a gigantic **fountain wall**.{{c:cel-nero}} When Nero was gone, Vespasian rebuilt the temple out of what both of them had left.{{c:cel-vespasian}} You can still walk along its walls.
 
-The Caelian is where you can see Christian Rome grow out of private Rome. In 398 the senator Pammachius built Santi Giovanni e Paolo over a Roman house where, the story went, two soldiers had been martyred under Julian, and the rooms below the church still have their paintings.{{c:cel-ssgp}} The church took the Goths, an earthquake and the Normans of 1084, and got its bell tower and portico from Paschal II.{{c:cel-normans}}
+## Churches built inside Roman houses
 
-### The round church
+The Caelian is where you can watch Christian Rome grow out of private houses. In 398 the senator **Pammachius** built Santi Giovanni e Paolo on top of a Roman house where, the story went, two soldiers had been martyred. Go down under the church and the **rooms of that house are still painted**.{{c:cel-ssgp}}
 
-Further east is Santo Stefano Rotondo, built between 468 and 483 and laid out as a circle.{{c:cel-ssr}}
+{{img:colle-celio-p04}}
+
+The church survived the Goths, an earthquake and the Normans of 1084, and got its tall bell tower and portico from Paschal II.{{c:cel-normans}} The lane that climbs past it, the **Clivo di Scauro**, is a Roman street still in use, crossed by medieval buttresses.
+
+### Gregory sends a monk to England
+
+Across the lane stands **San Gregorio al Celio**. It was the family house of **Gregory the Great**, who turned it into a monastery before he became pope. Its prior, **Augustine**, left from here to convert the English, and became the first Archbishop of Canterbury.{{c:cel-gregory}}
+
+{{img:colle-celio-p10}}
+
+### The round church and its 34 martyrdoms
+
+Further along is **Santo Stefano Rotondo**, built between 468 and 483 as a great circle of columns.{{c:cel-ssr}} Walk round the outer ring and you meet its famous horror show: **34 painted scenes of martyrdom**, one saint after another put to death, each labelled with the emperor who ordered it. Under the floor lies an older faith, a 2nd-century **temple of Mithras** used by the soldiers of a nearby barracks.{{c:cel-martyrs}}
+
+{{img:colle-celio-p08}}
 
 ## A villa on the summit
 
-The top of the hill was vineyards for most of the Middle Ages. In 1553 Giacomo Mattei bought one, and in 1580 Ciriaco Mattei made it a villa, with an obelisk given him by the city in 1582 as the centrepiece of the garden.{{c:cel-mattei}}{{c:cel-obelisk}} It is Villa Celimontana now, the hill’s public park.
+For most of the Middle Ages the top of the hill was vineyards. In 1553 **Giacomo Mattei** bought one for 1,000 gold scudi, and in 1580 Ciriaco Mattei made it a villa.{{c:cel-mattei}} The city gave him an **Egyptian obelisk** in 1582 as the centrepiece of his garden.{{c:cel-obelisk}} The villa is the public park of **Villa Celimontana** now, full of joggers and children.
 
-The modern city mostly passed the Caelian by: a military hospital on the summit in the 1880s,{{c:cel-hospital}} convents, and George Santayana in a room with the English Blue Sisters from 1912 until he died.{{c:cel-santayana}}
+{{img:colle-celio-p02}}
+
+The modern city mostly passed the Caelian by: a military hospital on the summit in the 1880s,{{c:cel-hospital}} convents, and the philosopher **George Santayana**, who spent his last decades in a room with the English Blue Sisters.{{c:cel-santayana}}

@@ -103,11 +103,11 @@ sources: [wp-altemps, mnr-altemps, mnr-altemps-palace, ahs-altemps, tr-altemps-n
 
 ## A nephew’s palace, a wedding and a tower foundation
 
-Girolamo Riario, nephew of Pope Sixtus IV, had the palace built from 1477 on the site of older medieval buildings, and a 12th-century tower foundation can still be seen in a ground-floor corner room.{{c:altemps-riario}} One late 15th-century room keeps a trompe-l’oeil colonnade and a painted sideboard of the silver given at Riario’s wedding to Caterina Sforza.{{c:altemps-wedding}}
+Girolamo Riario, nephew of Pope Sixtus IV, had the palace built from 1477 on the site of older medieval buildings, and a 12th-century tower foundation can still be seen in a ground-floor corner room.{{c:altemps-riario}} One late 15th-century room keeps a trompe-l’oeil colonnade and a painted sideboard of the silver given at **Riario**’s wedding to Caterina Sforza.{{c:altemps-wedding}}
 
 ### Soderini and Peruzzi
 
-In 1511 the palace passed to Cardinal Francesco Soderini, who brought in Antonio da Sangallo the Elder and then Baldassarre Peruzzi, the man who laid out the courtyard. It became a diplomatic residence in 1523.{{c:altemps-soderini}}
+In 1511 the palace passed to Cardinal Francesco Soderini, who brought in Antonio da Sangallo the Elder and then **Baldassarre Peruzzi**, the man who laid out the courtyard. It became a diplomatic residence in 1523.{{c:altemps-soderini}}
 
 ## The Austrian cardinal
 
@@ -115,7 +115,11 @@ In 1568 Cardinal Marco Sittico Altemps, an Austrian and a nephew of Pope Pius IV
 
 ### The altana and its crest
 
-Martino Longhi the Elder and his son Onorio extended the building, and Martino designed the altana, a belvedere tower on the roof described as the oldest of its type, built to advertise the family’s wealth to the city.{{c:altemps-longhi}} Its crest joins the Altemps ibex with the rose of the Orsini, for the cardinal’s son Roberto’s marriage to Cornelia Orsini.{{c:altemps-crest}}
+**Martino Longhi the Elder** and his son Onorio extended the building, and Martino designed the **altana**, a belvedere tower on the roof described as the oldest of its type, built to advertise the family’s wealth to the city.{{c:altemps-longhi}} Its crest joins the **Altemps** ibex with the rose of the Orsini, for the cardinal’s son Roberto’s marriage to Cornelia Orsini.{{c:altemps-crest}}
+
+
+
+{{img:altemps-p04}}
 
 ### A tragedy in the family
 
@@ -124,6 +128,10 @@ Roberto, made Duke of Gallese, was executed in 1586 on the orders of Pope Sixtus
 ## Rooms to look for
 
 The painted loggia was made as a gallery for antiquities and decorated like a secret garden of geographical discoveries, and next to it the Room of Painted Perspectives shows landscapes, hunting scenes and ruins.{{c:altemps-loggia}} The three-floor courtyard has four Roman statues in its north arches and a fountain and nymphaeum on the east side.{{c:altemps-courtyard}}
+
+
+
+{{img:altemps-p01}}
 
 ### A pope in a private chapel
 
@@ -143,4 +151,4 @@ The Italian state bought the palace in 1982 and after fifteen years of restorati
 
 {{img:art-altemps-gaul}}
 
-Its rooms now hold sculptures from the Boncompagni-Ludovisi and Mattei collections, among them the Ludovisi Ares, the Ludovisi Throne and the Suicide of a Gaul, with an Egyptian collection alongside.{{c:altemps-sculpture}}
+Its rooms now hold sculptures from the Boncompagni-Ludovisi and Mattei collections, among them the **Ludovisi** Ares, the Ludovisi Throne and the Suicide of a Gaul, with an Egyptian collection alongside.{{c:altemps-sculpture}}

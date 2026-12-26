@@ -25,10 +25,10 @@ events:
   - { year: 1929, label: "The Lateran Treaty creates Vatican City", claim: vat-1929, certainty: established, kind: event }
   - { year: 1940, label: "Excavations under the basilica reveal the necropolis", claim: vat-scavi, certainty: established, kind: event }
 buildings:
-  - { name: "Circus of Caligula and Nero", years: "1st century; ruins until 1450", status: lost, claim: vat-circus }
-  - { name: "Vatican necropolis", years: "1st–4th century", status: ruin, claim: vat-scavi }
-  - { name: "Old St Peter’s", years: "4th century to 1506", status: lost, claim: vat-old }
-  - { name: "Leonine Wall", years: "848–852", status: ruin, claim: vat-leonine }
+  - { name: "Circus of Caligula and Nero", maps: "Piazza dei Protomartiri Romani, Roma", years: "1st century; ruins until 1450", status: lost, claim: vat-circus }
+  - { name: "Vatican necropolis", maps: "Necropoli Vaticana, Roma", years: "1st–4th century", status: ruin, claim: vat-scavi }
+  - { name: "Old St Peter’s", maps: "Basilica di San Pietro, Roma", years: "4th century to 1506", status: lost, claim: vat-old }
+  - { name: "Leonine Wall", maps: "Passetto di Borgo, Roma", years: "848–852", status: ruin, claim: vat-leonine }
   - { name: "St Peter’s Basilica", years: "1506–1626", status: standing, claim: vat-new }
   - { name: "St Peter’s Square", years: "1658–1667", status: standing, claim: vat-square }
 related: []
@@ -87,21 +87,47 @@ claims:
     certainty: established
     citations:
       - { source: cia-vatican, locator: "Images" }
-sources: [wp-vatican-hill, wp-circus-nero, cia-vatican, wp-st-peters, wp-vatican-necropolis, vs-through-time]
+  - id: vat-tacitus
+    text: "Tacitus writes that after the fire of 64 Nero punished the Christians: covered with the skins of beasts they were torn by dogs, nailed to crosses, or burnt to serve as lights at night, and Nero offered his gardens for the spectacle while he gave a show in the circus."
+    certainty: established
+    citations:
+      - { source: wp-tacitus-jesus, locator: "Annals 15.44" }
+  - id: vat-fontana
+    text: "Domenico Fontana moved the obelisk 260 metres to the centre of the square in a single day, 10 September 1586, after thirteen months of preparation, using 800 men, 160 horses and 45 winches; the sailor Benedetto Bresca is said to have shouted “Water on the ropes!” to stop them snapping. Its old bronze globe was believed to hold the ashes of Julius Caesar or Trajan."
+    certainty: established
+    citations:
+      - { source: wp-vatican-obelisk, locator: "Relocation" }
+sources: [wp-vatican-hill, wp-circus-nero, cia-vatican, wp-st-peters, wp-vatican-necropolis, vs-through-time, wp-tacitus-jesus, wp-vatican-obelisk]
 ---
+## A swamp outside the city
 
-## Outside the walls
+The **Ager Vaticanus** was the low, damp land on the wrong side of the Tiber, outside the walls, with a modest hill behind it.{{c:vat-ager}} It was a place for villas, for gardens and, because Roman law forbade burials inside the city, for **tombs along the roads**.{{c:vat-peter}}
 
-For most of ancient history the Vatican was not Rome at all. It was the Ager Vaticanus, the field across the Tiber, and the name shrank over the centuries to the low hill where St Peter’s now stands.{{c:vat-ager}} Caligula built a racetrack there, later called Nero’s circus,{{c:vat-circus}} and in AD 37 brought an Egyptian obelisk to Rome for it.{{c:vat-obelisk}}
 
-## A grave by the racetrack
+## Nero’s circus
 
-Roman law kept the dead outside the city, so tombs lined the road past the circus. By tradition Peter was killed in the circus and buried among them.{{c:vat-peter}} In the early 4th century Constantine levelled part of the cemetery and built a basilica with the grave at its heart.{{c:vat-old}} Between 848 and 852 Leo IV walled the basilica in, and the hill finally became part of the city.{{c:vat-leonine}}
+**Caligula** built a private racetrack here, later known as the **Circus of Nero**, and set up an Egyptian obelisk in the middle of it.{{c:vat-circus}}{{c:vat-obelisk}} After the great fire of 64, Nero needed someone to blame. **Tacitus** describes what happened next in a few terrible lines: the Christians were sewn into animal skins and torn apart by dogs, nailed to crosses, or **burned as torches to light the night**, while Nero opened his gardens for the show and gave games in his circus.{{c:vat-tacitus}}
 
-## Starting again
+By tradition **St Peter** was among them, crucified in the circus and buried in the cemetery beside it.{{c:vat-peter}}
 
-Julius II decided to replace the old basilica rather than repair it. Work began on 18 April 1506; Bramante, Michelangelo, Maderno, Bernini and others took 120 years to finish it, and Urban VIII dedicated it on 18 November 1626.{{c:vat-new}} The obelisk, still standing beside the old circus, was moved in 1586 to the space in front,{{c:vat-obelisk}} and in 1658 Bernini began wrapping that space in his colonnades.{{c:vat-square}}
+## A basilica on a grave
 
-## A state of its own
+In the early 4th century **Constantine** did something extraordinary. He cut into the hillside and filled in a whole cemetery to make a level platform, so that a vast basilica could stand exactly over the grave believed to be Peter’s.{{c:vat-old}} In the 9th century Leo IV walled the area in, and the Vatican became part of the city.{{c:vat-leonine}}
 
-In 1929 the Lateran Treaty turned the hill and its gardens into Vatican City, 44 hectares of independent state.{{c:vat-1929}} Eleven years later archaeologists dug beneath the basilica and found the Roman street of tombs where the story began.{{c:vat-scavi}}
+On 18 April 1506 the first stone of the new **St Peter’s** was laid. It took 120 years and almost every great architect of the age, Bramante, Michelangelo, Maderno, Bernini.{{c:vat-new}}
+
+{{img:colle-vaticano-p02}}
+
+## Moving the needle
+
+The obelisk Caligula had brought from Egypt was still standing beside the old basilica in 1586, when Sixtus V decided it should stand in front of the new one. **Domenico Fontana** spent thirteen months preparing, then moved the granite needle 260 metres in a single day, 10 September 1586, with **800 men, 160 horses and 45 winches**. The story goes that a sailor, **Benedetto Bresca**, shouted “**Acqua alle funi!**”, water on the ropes, and saved the day. The bronze ball on top was believed to hold the **ashes of Julius Caesar**.{{c:vat-fontana}}
+
+{{img:colle-vaticano-p03}}
+
+Bernini then wrapped the obelisk in his colonnade, built between 1658 and 1667, two arms reaching out to embrace the world.{{c:vat-square}}
+
+## Under the floor
+
+In the 1940s archaeologists dug under the basilica and found a **street of Roman tombs** from the 1st to the 4th century, along the old Via Cornelia, and among them the grave venerated as Peter’s.{{c:vat-scavi}} Since the Lateran Treaty of 1929 the hill has been the heart of the **smallest state in the world**, 44 hectares.{{c:vat-1929}}
+
+{{img:colle-vaticano-p11}}

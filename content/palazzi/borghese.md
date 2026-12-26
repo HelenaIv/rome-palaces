@@ -73,16 +73,26 @@ sources: [wp-borghese]
 
 ## A palace shaped like an instrument
 
-Rome names buildings after what they look like, and this one is the Cembalo, the harpsichord. The plan is a trapezoid, narrow where it meets the Tiber and broad at the entrance end, which is the keyboard, facing the Fontanella di Borghese.{{c:borghese-cembalo}} The shape was not planned so much as accumulated: a nine-bay block went up for Monsignor Tommaso del Giglio around 1560, passed to Cardinal Pedro Deza in 1587, and its first design has been attributed, though not settled, to Vignola.{{c:borghese-begin}}
+Rome names buildings after what they look like, and this one is the **Cembalo**, the **harpsichord**. The plan is a trapezoid, narrow where it meets the Tiber and broad at the entrance end, which is the keyboard, facing the Fontanella di Borghese.{{c:borghese-cembalo}} The shape was not planned so much as accumulated: a nine-bay block went up for Monsignor Tommaso del Giglio around 1560, passed to Cardinal Pedro Deza in 1587, and its first design has been attributed, though not settled, to Vignola.{{c:borghese-begin}}
+
+{{img:borghese-p04}}
+
+
+
+{{img:borghese-cembalo}}
 
 ## The family that finished it
 
-Camillo Borghese bought the building in 1604 and began buying what lay between it and the river. A year later he was Pope Paul V, and though he gave the palace to his brothers he went on paying for work on it, while his nephew Cardinal Scipione moved in after his death and turned the garden into a loggia and a hanging garden.{{c:borghese-borghese}}
+**Camillo Borghese** bought the building in 1604 and began buying what lay between it and the river. A year later he was Pope Paul V, and though he gave the palace to his brothers he went on paying for work on it, while his nephew Cardinal Scipione moved in after his death and turned the garden into a loggia and a hanging garden.{{c:borghese-borghese}}
 
 ### Five architects, one courtyard
 
-Martino Longhi the Elder built the façade and the double-columned arcade in the 1570s, Flaminio Ponzio stretched the courtyard from five bays to seven and added the oval stair, Carlo Maderno and Giovanni Vasanzio finished what Ponzio left in 1613, and Carlo Rainaldi came back in the 1670s with a columnar loggia, an oval chapel and a barrel-vaulted gallery.{{c:borghese-architects}} The courtyard they left has ninety-six granite columns around it, statues, a nymphaeum, and three niche fountains designed by Johann Paul Schor that Rainaldi completed in 1673.{{c:borghese-garden}} On the river side, Specchi’s steps of the Porto di Ripetta faced the palace from 1707.{{c:borghese-ripetta}}
+**Martino Longhi the Elder** built the façade and the double-columned arcade in the 1570s, **Flaminio Ponzio** stretched the courtyard from five bays to seven and added the oval stair, **Carlo Maderno** and **Giovanni Vasanzio** finished what Ponzio left in 1613, and **Carlo Rainaldi** came back in the 1670s with a columnar loggia, an oval chapel and a barrel-vaulted gallery.{{c:borghese-architects}} The courtyard they left has **ninety-six granite columns** around it, statues, a nymphaeum, and three niche fountains designed by Johann Paul Schor that Rainaldi completed in 1673.{{c:borghese-garden}} On the river side, Specchi’s steps of the Porto di Ripetta faced the palace from 1707.{{c:borghese-ripetta}}
+
+
+
+{{img:borghese-p01}}
 
 ## What left, and who lives there now
 
-For centuries this was where the Borghese pictures hung, Raphael and Titian among them, until the collection moved out to the Galleria Borghese in the park in 1891.{{c:borghese-collection}} The first floor has housed the Spanish embassy since 1947, so the palace is a working diplomatic building rather than a museum.{{c:borghese-today}}
+For centuries this was where the **Borghese** pictures hung, Raphael and Titian among them, until the collection moved out to the Galleria Borghese in the park in 1891.{{c:borghese-collection}} The first floor has housed the Spanish embassy since 1947, so the palace is a working diplomatic building rather than a museum.{{c:borghese-today}}

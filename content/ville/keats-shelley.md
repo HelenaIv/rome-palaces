@@ -62,18 +62,24 @@ sources: [tr-keats, wp-keats-house]
 
 ## A room at the bottom of the steps
 
-The corner house on the right of the Spanish Steps is not grand and was never meant to be seen on its own. Francesco de Sanctis remodelled it in 1724 and 1725 so that the new staircase would have a matching building on either side; the house exists to frame something else.{{c:ks-building}}
+The corner house on the right of the **Spanish Steps** is not grand and was never meant to be seen on its own. **Francesco de Sanctis** remodelled it in 1724 and 1725 so that the new staircase would have a matching building on either side; the house exists to frame something else.{{c:ks-building}}
 
-In the autumn of 1820 John Keats arrived in Rome on the advice of doctors who thought the climate might hold off his tuberculosis. He took rooms on the second floor with the painter Joseph Severn, looked out at the steps and the boat-shaped fountain below, and died there in February 1821, aged 25.{{c:ks-keats}}
+{{img:keats-shelley-p03}}
+
+In the autumn of 1820 **John Keats** arrived in Rome on the advice of doctors who thought the climate might hold off his tuberculosis. He took rooms on the second floor with the painter Joseph Severn, looked out at the steps and the boat-shaped fountain below, and died there in February 1821, aged 25.{{c:ks-keats}}
 
 ### What was done to the room afterwards
 
 Under the health laws of nineteenth-century Rome the walls were scraped and everything left in the room was burned, so nothing he owned survived in it.{{c:ks-burnt}} What visitors see is a restoration, which is an honest kind of memorial: the house keeps the shape of the room and the view from the window, and makes no pretence that the furniture is his.
 
+
+
+{{img:keats-shelley-p04}}
+
 ## The museum
 
-English and American admirers bought the house, and it opened to the public in 1909; it has been a museum ever since, holding one of the best collections of Romantic manuscripts and relics anywhere.{{c:ks-museum}} It commemorates Shelley and Byron as well, both of whom knew this quarter.{{c:ks-others}} There are terraces on two floors over the piazza, and a room where the story is told on film.{{c:ks-terraces}}
+English and American admirers bought the house, and it opened to the public in 1909; it has been a museum ever since, holding one of the best collections of Romantic manuscripts and relics anywhere.{{c:ks-museum}} It commemorates **Shelley** and Byron as well, both of whom knew this quarter.{{c:ks-others}} There are terraces on two floors over the piazza, and a room where the story is told on film.{{c:ks-terraces}}
 
 ## The other place
 
-Keats is buried in the Non-Catholic Cemetery at Testaccio, under a stone that does not carry his name, and Shelley’s ashes are buried a short walk away in the same ground. Most people who come to the house go out to the cemetery afterwards, and the two visits only make sense together.
+Keats is buried in the Non-Catholic Cemetery at Testaccio, under a stone that does not carry his name, and **Shelley**’s ashes are buried a short walk away in the same ground. Most people who come to the house go out to the cemetery afterwards, and the two visits only make sense together.

@@ -178,15 +178,17 @@ sources: [cultura-gnaa-corsini, wp-gnaa, wp-palazzo-corsini, ias-barberini, wp-b
 
 ## A pope moves his family up the hill
 
-In 1623 Maffeo Barberini was elected pope and took the name Urban VIII. Two years later, on 18 December 1625, he bought a sloping stretch of the Quirinal hill from Alessandro Sforza, Duke of Segni.{{c:barberini-bought}} The land had been a cardinal’s garden and vineyard before the Sforza built a small palace on it around 1549,{{c:barberini-site}} and the family seat that rose on it was far larger, the work of three of the leading architects of the century.{{c:barberini-architects}}
+In 1623 Maffeo Barberini was elected pope and took the name **Urban VIII**. Two years later, on 18 December 1625, he bought a sloping stretch of the Quirinal hill from Alessandro Sforza, Duke of Segni.{{c:barberini-bought}} The land had been a cardinal’s garden and vineyard before the Sforza built a small palace on it around 1549,{{c:barberini-site}} and the family seat that rose on it was far larger, the work of three of the leading architects of the century.{{c:barberini-architects}}
 
 ## Three architects, one palace
 
-Carlo Maderno, the senior architect in Rome, began in 1627 with his nephew Francesco Borromini at his side, and drew a palace in the shape of an H.{{c:barberini-maderno}} A portico between the two arms looks toward the Vatican and St Peter’s. The side wings were first meant for the pope’s nephews Taddeo and Francesco, who reached their apartments by grand staircases from the central hall.{{c:barberini-plan}}
+**Carlo Maderno**, the senior architect in Rome, began in 1627 with his nephew **Francesco Borromini** at his side, and drew a palace in the shape of an H.{{c:barberini-maderno}} A portico between the two arms looks toward the Vatican and St Peter’s. The side wings were first meant for the pope’s nephews Taddeo and Francesco, who reached their apartments by grand staircases from the central hall.{{c:barberini-plan}}
 
-Maderno died in 1629. Gian Lorenzo Bernini took over the building, Borromini stayed on, and the work was finished in 1633.{{c:barberini-bernini}} The two men left their marks side by side: Bernini’s wide square staircase on the left of the hall, and Borromini’s smaller, oval one on the right.{{c:barberini-stairs}}
+{{img:barberini-p01}}
 
-Pietro da Cortona designed a theatre inside the palace, opened in February 1632 and pulled down in 1926 when Via Barberini was cut through.{{c:barberini-theatre}} Soon after the palace was finished it was altered again to open new views and to make room for the family’s growing collection of paintings and sculpture.{{c:barberini-interiors}}
+Maderno died in 1629. **Gian Lorenzo Bernini** took over the building, **Borromini** stayed on, and the work was finished in 1633.{{c:barberini-bernini}} The two men left their marks side by side: **Bernini**’s wide square staircase on the left of the hall, and **Borromini**’s smaller, oval one on the right.{{c:barberini-stairs}}
+
+**Pietro da Cortona** designed a theatre inside the palace, opened in February 1632 and pulled down in 1926 when Via Barberini was cut through.{{c:barberini-theatre}} Soon after the palace was finished it was altered again to open new views and to make room for the family’s growing collection of paintings and sculpture.{{c:barberini-interiors}}
 
 ## The ceiling that opens the sky
 
@@ -220,7 +222,7 @@ Judith cutting off Holofernes’ head, Narcissus staring at his reflection, and 
 
 ### Holbein’s Henry VIII and the portraits around it
 
-A portrait of the English king from about 1540, next to Guido Reni’s Beatrice Cenci, Guercino’s Et in Arcadia ego and a portrait of Urban VIII by Bernini.{{c:barberini-others}}
+A portrait of the English king from about 1540, next to Guido Reni’s Beatrice Cenci, Guercino’s Et in Arcadia ego and a portrait of **Urban VIII** by **Bernini**.{{c:barberini-others}}
 
 {{img:art-barberini-henry}}
 

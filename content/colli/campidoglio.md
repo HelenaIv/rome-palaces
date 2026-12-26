@@ -27,7 +27,7 @@ events:
   - { year: 1734, label: "The museum opens to the public", claim: cap-1734, certainty: established, kind: event }
   - { year: 1885, label: "Work starts on the Vittoriano against the north slope", claim: cap-vittoriano, certainty: established, kind: built }
 buildings:
-  - { name: "Temple of Jupiter Optimus Maximus", years: "509 BC; burned AD 69; ruins cleared in the 1570s", status: ruin, claim: cap-jupiter }
+  - { name: "Temple of Jupiter Optimus Maximus", maps: "Tempio di Giove Capitolino, Roma", years: "509 BC; burned AD 69; ruins cleared in the 1570s", status: ruin, claim: cap-jupiter }
   - { name: "Tabularium", years: "78 BC", status: standing, claim: cap-tabularium }
   - { name: "Santa Maria in Aracoeli", years: "6th century; staircase 1348", status: standing, claim: cap-aracoeli }
   - { name: "Piazza del Campidoglio and its three palaces", years: "from 1536", status: standing, claim: cap-michelangelo }
@@ -124,31 +124,67 @@ claims:
     certainty: established
     citations:
       - { source: wp-capitoline-hill, locator: "Origin of capitol" }
-sources: [wp-capitoline-hill, mc-jupiter, mc-site, wp-campidoglio, wp-capitoline, tr-aracoeli, tr-campidoglio-q, uw-campidoglio, tr-capitol-legends]
+  - id: cap-petrarch
+    text: "On 8 April 1341 Petrarch was crowned poet laureate on the Capitoline Hill by the Roman senators Giordano Orsini and Orso dell’Anguillara, the second poet to receive the honour since antiquity."
+    certainty: established
+    citations:
+      - { source: wp-petrarch, locator: "Life" }
+  - id: cap-cola
+    text: "The Capitoline was the scene of Cola di Rienzo’s revived Roman republic; his monument was set up on the slope beside the Cordonata in 1886."
+    certainty: established
+    citations:
+      - { source: wp-capitoline-hill, locator: "History" }
+  - id: cap-cola-death
+    text: "On 8 October 1354 a riot broke out against Cola di Rienzo; the building he was speaking from was set on fire, and he was killed by the crowd while trying to escape in disguise."
+    certainty: established
+    citations:
+      - { source: wp-cola, locator: "Death" }
+  - id: cap-gibbon
+    text: "Edward Gibbon wrote that the idea of writing the decline and fall of Rome first came to him on 15 October 1764 as he sat among the ruins of the Capitol while friars sang vespers; scholars doubt the precise account, which his journal does not date."
+    certainty: interpretation
+    citations:
+      - { source: wp-gibbon, locator: "Rome" }
+sources: [wp-capitoline-hill, mc-jupiter, mc-site, wp-campidoglio, wp-capitoline, tr-aracoeli, tr-campidoglio-q, uw-campidoglio, tr-capitol-legends, wp-petrarch, wp-cola, wp-gibbon]
 ---
+## The smallest hill, the biggest temple
 
-## The head of the world
+The Capitoline is the **smallest of Rome’s hills**, and it was once two: the Capitolium and the Arx, with a hollow between them where Michelangelo’s square now sits, eight metres above the old ground.{{c:cap-shape}} People already lived on it in the Bronze Age.{{c:cap-bronze}}
 
-The Capitoline is the smallest of the hills, and in antiquity it was two: the Capitolium to the south and the Arx, the citadel, to the north, with a hollow between them where Michelangelo’s piazza now sits about eight metres above the old ground.{{c:cap-shape}} People were living here in the Middle Bronze Age.{{c:cap-bronze}}
+On 13 September 509 BC, in the first year of the Republic, the Romans dedicated the **temple of Jupiter, Juno and Minerva** on the Capitolium, nearly as large as the Parthenon.{{c:cap-jupiter}} It made the hill the religious centre of the Roman world, and its name survives on another continent: **Capitolium** gave English the word “capitol”, and Washington’s Capitol Hill is widely assumed to be named after it.{{c:cap-word}}
 
-On 13 September 509 BC, in the first year of the Republic, the Romans consecrated the temple that made the hill holy: Jupiter, Juno and Minerva under one roof, a building nearly the size of the Parthenon.{{c:cap-jupiter}} Its Latin name, Capitolium, is the root of every “capitol” since, Washington’s included.{{c:cap-word}}
 
-### Geese and a cliff
+### The geese that woke the guard
 
-Two of Rome’s favourite stories belong to the hill. When the Gauls raided the city in 390 BC, Juno’s geese woke Marcus Manlius in time, and the hill was the one part of Rome the Gauls never took.{{c:cap-geese}} And Tarpeia, who opened the gate to the Sabines, gave her name to the cliff traitors were thrown from.{{c:cap-tarpeian}}
+In 390 BC the Gauls took Rome, all of it except this rock. When they tried to climb it by night, **Juno’s sacred geese** raised the alarm and woke Marcus Manlius in time.{{c:cap-geese}}
 
-## Archive, fire and ruin
+### The rock of traitors
 
-In 78 BC the Republic built its state archive, the Tabularium, and government has worked on that spot ever since.{{c:cap-tabularium}} The great temple burned in AD 69, when Vespasian’s brother was besieged on the hill in the civil war,{{c:cap-fire}} and the last of its stones went into Palazzo Caffarelli in the 1570s.{{c:cap-caffarelli}}
+On the other side is the cliff named after **Tarpeia**, the girl who let the Sabines into the citadel. She was thrown off it, and for centuries Rome threw its traitors after her.{{c:cap-tarpeian}}
 
-On the Arx the Christians built Santa Maria in Aracoeli in the 6th century, over the temple of Juno Moneta.{{c:cap-aracoeli}} In 1348, with the Black Death raging, the Romans gave it a staircase of 124 marble steps as a vow, using marble from a ruined temple on the Quirinal.{{c:cap-steps}}
+## Poets, tribunes and a mob
 
-## The city’s own hill
+In 78 BC the Romans built the **Tabularium**, the state archive, on the slope above the Forum. Government has been working on this spot ever since.{{c:cap-tabularium}} The temple of Jupiter burned in AD 69, when Vespasian’s brother was besieged up here during the civil war.{{c:cap-fire}}
 
-In 1144 the Romans rose against the Pope and the barons and installed a senator on the Capitoline, and the hill has been the seat of city government ever since.{{c:cap-senate}} In 1471 Sixtus IV handed the people a set of ancient bronzes, the she-wolf among them, and the city had the beginning of a museum.{{c:cap-1471}}
+In 1144 the Romans rose against pope and barons and put a **senator** in residence on the hill. From then on it was the seat of the city’s own government.{{c:cap-senate}} On 8 April 1341 it saw a scene out of antiquity: **Petrarch** was crowned with laurel on the Capitol, the first poet crowned on the Capitol since antiquity.{{c:cap-petrarch}}
 
-### Michelangelo’s piazza
+Petrarch’s hero was **Cola di Rienzo**, who revived the Roman republic on this hill.{{c:cap-cola}} It ended badly. On 8 October 1354 a crowd turned on him, set fire to the building he was speaking from, and killed him as he tried to slip away in disguise.{{c:cap-cola-death}} His statue now stands on the slope beside the Cordonata.
 
-The hilltop of 1536 was a muddle of old buildings and pasture. That year Paul III, with Charles V on the way, asked Michelangelo to make it fit for an emperor.{{c:cap-michelangelo}} He gave it the long ramp of the Cordonata and a new palace, the Palazzo Nuovo, to close the square towards the Aracoeli. The collection opened to the public in 1734, one of the first museums anyone could walk into.{{c:cap-1734}}
+{{img:colle-campidoglio-p02}}
 
-The last builders came from the new Italy: the white Vittoriano, begun in 1885 and finished in 1911, which now leans against the hill’s north side and hides the Aracoeli from the Corso.{{c:cap-vittoriano}}
+### 124 steps for the plague
+
+The steep stair up to **Santa Maria in Aracoeli**, on the highest point where the citadel once stood,{{c:cap-aracoeli}} was built in 1348 as a vow to end the Black Death. Its marble was taken from a temple on the Quirinal.{{c:cap-steps}}
+
+## Michelangelo turns the hill around
+
+In 1471 Pope Sixtus IV gave the Roman people a set of ancient bronzes, among them the **she-wolf** and the **head of Constantine**. That gift is the start of the Capitoline Museums.{{c:cap-1471}}
+
+{{img:colle-campidoglio-p06}}
+
+Then Paul III wanted somewhere decent to receive the emperor **Charles V**, and in 1536 gave the job to **Michelangelo**. He turned the whole hill to face St Peter’s instead of the Forum, designed the gentle ramp of the Cordonata and a new palace to close the square.{{c:cap-michelangelo}} The museums opened to the public in 1734, which makes them one of the **oldest public museums in the world**.{{c:cap-1734}}
+
+The temple of Jupiter’s last stones went into Palazzo Caffarelli in the 1570s.{{c:cap-caffarelli}} And one evening in October 1764, so he later wrote, a young Englishman called **Edward Gibbon** sat among these ruins listening to friars sing vespers and decided to write the history of Rome’s decline and fall. Historians suspect he polished the memory.{{c:cap-gibbon}}
+
+{{img:colle-campidoglio-p03}}
+
+The white marble **Vittoriano**, begun in 1885, now hides the Aracoeli from Via del Corso.{{c:cap-vittoriano}}

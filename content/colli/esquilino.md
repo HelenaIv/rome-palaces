@@ -21,10 +21,10 @@ events:
   - { year: 432, label: "Sixtus III builds Santa Maria Maggiore", claim: esq-smm, certainty: established, kind: built }
   - { year: 1480, circa: true, label: "Painters climb down into the buried Golden House", claim: esq-grotesque, certainty: established, kind: event }
 buildings:
-  - { name: "Esquiline necropolis", years: "before the 1st century BC", status: lost, claim: esq-necropolis }
-  - { name: "Gardens of Maecenas", years: "1st century BC", status: ruin, claim: esq-maecenas }
-  - { name: "Domus Aurea (on the Oppian)", years: "64–68", status: ruin, claim: esq-aurea }
-  - { name: "Baths of Trajan", years: "104–109", status: ruin, claim: esq-trajan }
+  - { name: "Esquiline necropolis", maps: "Piazza Vittorio Emanuele II, Roma", years: "before the 1st century BC", status: lost, claim: esq-necropolis }
+  - { name: "Gardens of Maecenas", maps: "Auditorium di Mecenate, Roma", years: "1st century BC", status: ruin, claim: esq-maecenas }
+  - { name: "Domus Aurea (on the Oppian)", maps: "Domus Aurea, Roma", years: "64–68", status: ruin, claim: esq-aurea }
+  - { name: "Baths of Trajan", maps: "Terme di Traiano, Colle Oppio, Roma", years: "104–109", status: ruin, claim: esq-trajan }
   - { name: "Santa Maria Maggiore (on the Cispian)", years: "432–440", status: standing, claim: esq-smm }
 related: []
 claims:
@@ -65,25 +65,69 @@ claims:
     certainty: established
     citations:
       - { source: mm-smm, locator: "Rome, S Maria Maggiore" }
-sources: [wp-esquiline, wp-maecenas-gardens, wp-campus-esquilinus, penn-domus, mm-smm]
+  - id: esq-horace
+    text: "Before Maecenas built his gardens the eastern Esquiline was a pauper’s cemetery of open pits where executed criminals were also left; the gardens were made by burying the area under 6 to 8 metres of earth, and Horace wrote that one could now live on a wholesome Esquiline where people once looked at ground white with bones."
+    certainty: established
+    citations:
+      - { source: wp-maecenas, locator: "History" }
+  - id: esq-tower
+    text: "Nero joined the Gardens of Maecenas to the Palatine, and he was alleged to have watched Rome burn from the tower of Maecenas."
+    certainty: interpretation
+    citations:
+      - { source: wp-maecenas, locator: "Nero" }
+  - id: esq-rope
+    text: "In the late 15th century a young Roman fell through a crack in the Esquiline hillside into a cave full of painted figures; soon young artists were having themselves let down on ropes to copy them, and the paintings were called grotesques because they were found in grottoes. Visitors scratched their names on the walls, among them Ghirlandaio and Filippino Lippi, and later Casanova and the Marquis de Sade."
+    certainty: established
+    citations:
+      - { source: wp-domus-aurea, locator: "Rediscovery" }
+  - id: esq-laocoon
+    text: "The Laocoön group was dug up in February 1506 in the vineyard of Felice De Fredis on the Oppian, near the Sette Sale cistern. Pope Julius II sent Giuliano da Sangallo and Michelangelo to see it at once, and bought it on 23 March, giving De Fredis a post as scribe and the customs of one of Rome’s gates."
+    certainty: established
+    citations:
+      - { source: wp-laocoon, locator: "Discovery" }
+  - id: esq-snow
+    text: "Legend says that around 352, under Pope Liberius, a patrician named John and his wife were told in a vision to build a church where snow fell on 5 August, and snow fell on the summit of the Esquiline; the story is first recorded after 1000, and white rose petals are still dropped from the ceiling on the feast day."
+    certainty: interpretation
+    citations:
+      - { source: wp-smm, locator: "Legend" }
+  - id: esq-door
+    text: "The Porta Alchemica, the only surviving gate of the Marquis Massimiliano Palombara’s villa, was built in 1678–1680. Legend says a pilgrim spent a night searching the garden for a herb that made gold and vanished through a door the next morning, leaving flakes of gold and a paper of symbols, which the marquis had carved on his gates. The two statues of the Egyptian god Bes were moved beside it in 1888."
+    certainty: interpretation
+    citations:
+      - { source: wp-porta-alchemica, locator: "History" }
+sources: [wp-esquiline, wp-maecenas-gardens, wp-campus-esquilinus, penn-domus, mm-smm, wp-maecenas, wp-domus-aurea, wp-laocoon, wp-smm, wp-porta-alchemica]
 ---
+## From a field of bones to a garden
 
-## A hill of the dead
+The Esquiline spreads out in three spurs: the Cispian, the Oppian and the Fagutal.{{c:esq-spurs}} For most of the Republic its eastern end, outside the walls, was the place Rome preferred not to think about: a **pauper’s cemetery of open pits**, where the bodies of executed criminals were left for the birds.{{c:esq-necropolis}}
 
-The Esquiline is the biggest of the hills and the least like one: a broad plateau that breaks into three spurs, the Oppian, the Cispian and the Fagutal.{{c:esq-spurs}} For most of the Republic its outer part lay beyond the city wall, and that is where Rome put its poor when they died, in open pits.{{c:esq-necropolis}}
+Then **Maecenas**, Augustus’s friend and the patron of Virgil and Horace, buried the whole thing under six to eight metres of earth and planted a garden on top. **Horace** wrote that you could now live on a healthy Esquiline where people had once looked out over ground **white with bones**.{{c:esq-horace}} The gardens had terraces and libraries, and when Maecenas died he left them to Augustus.{{c:esq-maecenas}} Nero later joined them to his palace, and Romans whispered that he had **watched Rome burn** from Maecenas’s tower.{{c:esq-tower}}
 
-## Maecenas makes a garden
 
-The man who changed it was Augustus’s friend and adviser Maecenas. He built over the old wall and its cemetery and laid out the first garden in Rome in the Persian manner, with terraces and libraries; when he died in 8 BC he left it to the emperor.{{c:esq-maecenas}}
+## Nero’s golden house, and a boy who fell in
 
-## Nero’s Golden House
+After the fire of 64, Nero took the Oppian for himself and built the **Domus Aurea**, the Golden House, a palace with a lake that ran from the Palatine to here.{{c:esq-aurea}} His successors buried it. Trajan built enormous baths right on top of it.{{c:esq-trajan}}
 
-The Great Fire of 64 gave Nero the space he wanted. He took over the Oppian for the Domus Aurea, a palace and park that ran from the Palatine to the Esquiline and was finished in 68.{{c:esq-aurea}} His successors buried it. Trajan’s architect Apollodorus built enormous public baths straight over its rooms from 104.{{c:esq-trajan}}
+Fourteen centuries later, a young Roman **fell through a crack in the hillside** and landed in a dark cave covered with painted figures. Soon the young artists of Rome were being **lowered down on ropes** to copy them. Because the rooms were underground grottoes, the painted swirls became “**grotesques**”. The visitors scratched their names on the walls: Ghirlandaio, Filippino Lippi and, much later, **Casanova and the Marquis de Sade**.{{c:esq-rope}} Raphael carried what he saw into the Vatican Loggia.{{c:esq-grotesque}}
 
-### Painters underground
+{{img:colle-esquilino-p03}}
 
-Fourteen centuries later the vaults were found again, and by the 1480s artists were climbing down into them to copy the first ancient Roman paintings anyone had seen. The motifs became the “grotesques” that Raphael spread over the Vatican Loggia and the Villa Farnesina.{{c:esq-grotesque}}
+### The statue in the vineyard
 
-## The great basilica
+In February 1506 a man digging in his vineyard on the Oppian hit marble. It was the **Laocoön**, the priest of Troy and his sons strangled by sea serpents. The pope sent his architect **Giuliano da Sangallo** and a young **Michelangelo** to look at it the same day, and bought it within weeks. The farmer got a pension: the customs takings of one of Rome’s gates.{{c:esq-laocoon}}
 
-On the Cispian, in the 430s, Pope Sixtus III built Santa Maria Maggiore, the largest church of 5th-century Rome, and his mosaics still run along the nave and over the triumphal arch.{{c:esq-smm}}
+{{img:colle-esquilino-p02}}
+
+## Snow in August
+
+On the Cispian summit stands **Santa Maria Maggiore**. The legend says that one August night around 352 the Virgin told a rich Roman couple to build her a church wherever **snow fell the next morning**, and on 5 August the top of the Esquiline was white. The story was first written down centuries later, but every 5 August **white petals still fall from the ceiling** during Mass.{{c:esq-snow}}
+
+The real church was built under Sixtus III in the 430s, the largest in 5th-century Rome, and its nave and arch still carry their **original mosaics**.{{c:esq-smm}}
+
+{{img:colle-esquilino-p08}}
+
+### The magic door
+
+Down in the gardens of **Piazza Vittorio** there is a strange stone doorway covered in alchemical symbols. It is the last gate of a 17th-century villa. The marquis who owned it told this story: a pilgrim spent a night in his garden looking for a herb that made gold, and in the morning **walked through a door and vanished**, leaving gold flakes and a paper of riddles. The marquis carved the riddles on his gates. Two squat statues of the Egyptian god **Bes** have stood guard since 1888.{{c:esq-door}}
+
+{{img:colle-esquilino-p06}}

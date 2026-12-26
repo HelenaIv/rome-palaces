@@ -109,17 +109,23 @@ sources: [wp-farnese, wp-farnese-gallery]
 
 ## A cardinal’s palace becomes a pope’s
 
-Alessandro Farnese was made a cardinal at 25, in 1493, a rise attributed to his sister being the mistress of Pope Alexander VI. He started building his palace in the 1510s, the Sack of Rome stopped it in 1527, and when he was elected Pope Paul III in January 1534 the cardinal’s house became a pope’s family palace and was enlarged on a new scale.{{c:farnese-patron}}
+Alessandro Farnese was made a cardinal at 25, in 1493, a rise attributed to his sister being the mistress of Pope Alexander VI. He started building his palace in the 1510s, the Sack of Rome stopped it in 1527, and when he was elected Pope **Paul III** in January 1534 the cardinal’s house became a pope’s family palace and was enlarged on a new scale.{{c:farnese-patron}}
+
+
+
+{{img:farnese-p05}}
 
 ### Four architects in a row
 
-Antonio da Sangallo the Younger, a veteran of Bramante’s team at St Peter’s, designed it, and Banister Fletcher called the result the most imposing Italian palace of the 16th century.{{c:farnese-sangallo}} Michelangelo took over the top: he finished the third storey with a deep cornice that throws a long shadow down the front, revised the courtyard, and in 1541 redrew the central window, above which hangs the biggest papal coat of arms Rome had yet seen.{{c:farnese-michelangelo}} Vignola then altered it for Ranuccio Farnese, and Giacomo della Porta closed the story with a porticoed garden façade toward the Tiber in 1589.{{c:farnese-later-architects}}
+**Antonio da Sangallo the Younger**, a veteran of Bramante’s team at St Peter’s, designed it, and Banister Fletcher called the result the most imposing Italian palace of the 16th century.{{c:farnese-sangallo}} **Michelangelo** took over the top: he finished the third storey with a deep cornice that throws a long shadow down the front, revised the courtyard, and in 1541 redrew the central window, above which hangs the biggest papal coat of arms Rome had yet seen.{{c:farnese-michelangelo}} Vignola then altered it for Ranuccio Farnese, and **Giacomo della Porta** closed the story with a porticoed garden façade toward the Tiber in 1589.{{c:farnese-later-architects}}
 
 In the piazza outside, two big granite basins from the Baths of Caracalla were turned into fountains, a reuse of ancient Rome in front of the palace.{{c:farnese-fountains}}
 
 ## The gallery that changed painting
 
-In 1597 Cardinal Odoardo Farnese hired the Bolognese painter Annibale Carracci and his workshop to decorate a long barrel-vaulted gallery on the piano nobile, and the work took until 1608.{{c:farnese-carracci}} The vault holds thirteen scenes of the loves of the gods around a great procession of Bacchus and Ariadne, built on Raphael’s Loggia of Psyche and Michelangelo’s Sistine ceiling.{{c:farnese-loves}}
+In 1597 Cardinal Odoardo Farnese hired the Bolognese painter Annibale Carracci and his workshop to decorate a long barrel-vaulted gallery on the piano nobile, and the work took until 1608.{{c:farnese-carracci}} The vault holds thirteen scenes of the loves of the gods around a great procession of Bacchus and Ariadne, built on Raphael’s Loggia of Psyche and **Michelangelo**’s Sistine ceiling.{{c:farnese-loves}}
+
+{{img:farnese-p01}}
 
 {{img:art-farnese-bacchus}}
 
@@ -131,6 +137,10 @@ A 17th-century biographer, Bellori, read it as human love governed by heavenly l
 
 The palace once held the Farnese Hercules and the rest of the family’s antique sculpture, which now fill rooms in the National Archaeological Museum of Naples, with the Farnese pictures at Capodimonte.{{c:farnese-collection}} After Odoardo’s death in 1626 the palace stood almost empty for twenty years, until Queen Christina of Sweden moved in for several months, and her servants are said to have walked off with silver, tapestries and paintings.{{c:farnese-empty}}
 
+
+
+{{img:farnese-p03}}
+
 ## From Naples to Paris
 
-The Bourbon kings of Naples inherited the building from the Farnese, and the French government bought it from them in 1874.{{c:farnese-french}} Since 1936 it has been the French Embassy, for a symbolic rent of one euro a month, and it also houses the library of the École Française de Rome.{{c:farnese-embassy}} Its reputation travelled: London’s Reform Club is modelled on it, and Puccini put Tosca and Scarpia face to face inside it.{{c:farnese-legacy}}
+The **Bourbon kings of Naples** inherited the building from the Farnese, and the French government bought it from them in 1874.{{c:farnese-french}} Since 1936 it has been the **French Embassy**, for a symbolic rent of one euro a month, and it also houses the library of the École Française de Rome.{{c:farnese-embassy}} Its reputation travelled: London’s Reform Club is modelled on it, and Puccini put Tosca and Scarpia face to face inside it.{{c:farnese-legacy}}

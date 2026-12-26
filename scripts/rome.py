@@ -124,7 +124,7 @@ def validate():
         if s.get("url") and not s["url"].startswith("https://"):
             errors.append(f"sources.json: {sid} url is not https")
 
-    artwork_ids = {ph.get("id") for ph in load_photos()["photos"] if ph.get("kind") == "artwork"}
+    artwork_ids = {ph.get("id") for ph in load_photos()["photos"]}
     for e in entries:
         name = e["_file"]
         for key in REQUIRED:
@@ -207,7 +207,7 @@ def validate():
             errors.append(f"{name}: body cites undefined claim '{cid}'")
         for cid in claim_ids - used:
             warnings.append(f"{name}: claim '{cid}' is not cited in the body (it still appears under Evidence)")
-        for iid in re.findall(r"\{\{img:([a-z0-9-]+)\}\}", body):
+        for iid in re.findall(r"\{\{img:([a-z0-9-]+)(?:\|[a-z]+)?\}\}", body):
             if iid not in artwork_ids:
                 errors.append(f"{name}: body uses unknown image '{iid}'")
         if body.count("\n## ") + (1 if body.lstrip().startswith("## ") else 0) < 3:

@@ -96,27 +96,45 @@ claims:
     certainty: established
     citations:
       - { source: avc-janiculum, locator: "Manfredi Lighthouse" }
-sources: [ral-gianicolo, wp-janiculum, tr-vaticano-q, uen-tempietto, wp-villa-lante, tr-fontanone, tr-fontanone-es, wp-aqua-traiana, avc-janiculum, tr-cannon, tr-cannon-b]
+  - id: gia-tasso
+    text: "Torquato Tasso died at the convent of Sant’Onofrio on the Janiculum in April 1595, aged 51; he had come to Rome to be crowned with laurel on the Capitol as Petrarch had been, but the ceremony was postponed because Cardinal Aldobrandini fell ill."
+    certainty: established
+    citations:
+      - { source: wp-tasso, locator: "Last years" }
+  - id: gia-view
+    text: "The Janiculum is one of the best places for a view over central Rome; the hill has many statues and busts of prominent Italians, 84 busts by a 2011 count."
+    certainty: established
+    citations:
+      - { source: wp-janiculum-en, locator: "Lead" }
+sources: [ral-gianicolo, wp-janiculum, tr-vaticano-q, uen-tempietto, wp-villa-lante, tr-fontanone, tr-fontanone-es, wp-aqua-traiana, avc-janiculum, tr-cannon, tr-cannon-b, wp-tasso, wp-janiculum-en]
 ---
+## The hill of the god with two faces
 
-## The hill on the other bank
+The Janiculum is not one of the seven hills. It stands across the Tiber, above Trastevere, and the Romans thought it belonged to **Janus**, the god with two faces who looks forwards and backwards at once.{{c:gia-janus}} It is the best balcony in the city: from the top, the whole of Rome lies spread out in front of you, domes and bell towers to the Alban Hills.{{c:gia-view}}
 
-The Janiculum was never one of the seven. It rises on the far side of the Tiber above Trastevere, a long ridge named after Janus, whose cult was thought to be centred here.{{c:gia-janus}} What it lacked in standing it made up in view: from the top the whole of Rome lies spread out on the other side of the river.
 
-## Where Peter died
+## Where Peter died, maybe
 
-Medieval Rome believed St Peter had been crucified up here, and in the 9th century a church was built on the spot, San Pietro in Montorio.{{c:gia-montorio}} In 1502 the kings of Spain paid Bramante to mark the exact place, and he built the Tempietto in the courtyard: a small round temple over the spot.{{c:gia-tempietto}}
+A medieval tradition put **St Peter’s crucifixion** on this hill, and in the 9th century a church went up on the spot: **San Pietro in Montorio**.{{c:gia-montorio}} In 1502 the King and Queen of Spain paid for a little round temple in its courtyard, by **Bramante**. It is barely bigger than a room, and it is one of the purest buildings of the Renaissance.{{c:gia-tempietto}}
 
-Twenty years later Raphael’s pupil Giulio Romano designed a summer house further along the ridge, Villa Lante, painted by Raphael’s workshop.{{c:gia-lante}}
+{{img:colle-gianicolo-p02}}
 
-## The pope’s waterfall
+### A poet who missed his crown
 
-Paul V restored Trajan’s old aqueduct and, between 1610 and 1614, ended it on the hill with a monumental fountain, built partly from marble taken from the Roman Forum.{{c:gia-paola}} In 1690 Carlo Fontana gave it the single great basin Romans call il Fontanone.{{c:gia-basin}}
+Further north, at the convent of **Sant’Onofrio**, the poet **Torquato Tasso**, author of Jerusalem Delivered, came to Rome in 1595 to be crowned with laurel on the Capitol like Petrarch. The cardinal organising it fell ill, the ceremony was put off, and Tasso **died in the convent in April, before he could be crowned**.{{c:gia-tasso}}
 
-## Garibaldi’s hill
+## Water for Trastevere
 
-In 1849 the Janiculum was a battlefield. Garibaldi held it for the short-lived Roman Republic against the French troops sent to restore papal rule.{{c:gia-1849}} The new Italy turned the ridge into his memorial: a promenade along the top in 1884,{{c:gia-passeggiata}} his equestrian statue in 1895,{{c:gia-monument}} and a lighthouse in 1911.{{c:gia-faro}}
+The great white wall of the **Fontanone** was built between 1610 and 1614 to celebrate the reopening of Trajan’s aqueduct by Pope Paul V, whose Borghese dragon and eagle crawl all over it.{{c:gia-paola}} In 1690 another pope replaced its five little basins with the single huge one where Romans now park their scooters.{{c:gia-basin}}
+
+{{img:colle-gianicolo-p03}}
+
+## Garibaldi’s last stand
+
+In 1849 Rome declared itself a republic, and France sent an army to put the pope back. **Giuseppe Garibaldi** and his volunteers defended the republic on the Janiculum against the French.{{c:gia-1849}} The hill has been his ever since. His bronze statue on horseback has stood on the summit since 1895,{{c:gia-monument}} his wife **Anita**, who rode beside him, has her own monument, and the avenues are lined with marble busts. The Passeggiata del Gianicolo, the avenue along the top, was laid out in 1884.{{c:gia-passeggiata}}
+
+{{img:colle-gianicolo-p09}}
 
 ### The noon gun
 
-Every day at twelve a cannon below the statue fires a single blank. The custom began under Pius IX in the 1840s at Castel Sant’Angelo, and the gun has fired from the Janiculum since 24 January 1904.{{c:gia-cannon}}
+Be there at midday. Every day a **cannon fires a single blank shot** from the hill, a tradition that goes back to Pius IX.{{c:gia-cannon}} The small lighthouse on the ridge dates from 1911.{{c:gia-faro}}

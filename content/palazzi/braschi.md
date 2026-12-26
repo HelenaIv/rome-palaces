@@ -86,19 +86,31 @@ sources: [wp-braschi, museodiroma-braschi, tr-braschi-en, wp-pasquino, tr-pasqui
 
 ## A pope’s nephew builds a palace
 
-In 1790 Luigi Braschi Onesti, nephew of Pope Pius VI, began a palace beside Piazza Navona.{{c:braschi-built}} Luigi’s mother Giulia was the pope’s sister, and the pope’s money helped pay for the site. To clear it, Luigi pulled down an earlier palace by Giuliano da Sangallo the Younger, built for Francesco Orsini in the 16th century.{{c:braschi-site}}
+In 1790 Luigi Braschi Onesti, nephew of Pope **Pius VI**, began a palace beside Piazza Navona.{{c:braschi-built}} Luigi’s mother Giulia was the pope’s sister, and the pope’s money helped pay for the site. To clear it, Luigi pulled down an earlier palace by Giuliano da Sangallo the Younger, built for Francesco Orsini in the 16th century.{{c:braschi-site}}
 
 ### A palace that history interrupted
 
 Work stopped in February 1798 when the French occupied Rome. They held the palace until 1802 and took its antiquities, and Luigi was repaid for the loss.{{c:braschi-french}} He finally moved in in 1809, when Napoleon declared Rome an imperial city and made him its mayor, and died in 1816 with the palace still unfinished and the family’s money gone.{{c:braschi-luigi}}
 
+
+
+{{img:braschi-p10}}
+
 ## The staircase and the corner
 
-The palace is trapezoidal, with its short side on Piazza San Pantaleo, where Valadier’s neoclassical church front stands beside it, and its long side running from Piazza Pasquino to Piazza Navona.{{c:braschi-shape}} Visitors enter through an oval hall into the real show, a monumental staircase by Cosimo Morelli with eighteen red granite columns, said to be taken from a gallery of Caligula’s on the Tiber, and stucco reliefs of the story of Achilles.{{c:braschi-stair}}
+The palace is trapezoidal, with its short side on Piazza San Pantaleo, where Valadier’s neoclassical church front stands beside it, and its long side running from Piazza Pasquino to Piazza Navona.{{c:braschi-shape}} Visitors enter through an oval hall into the real show, a monumental **staircase** by **Cosimo Morelli** with eighteen red granite columns, said to be taken from a gallery of Caligula’s on the Tiber, and stucco reliefs of the story of Achilles.{{c:braschi-stair}}
+
+
+
+{{img:braschi-p01}}
 
 ### Pasquino, the statue that talks
 
-At the palace’s south-west corner stands the statue of Pasquino, the first of Rome’s talking statues. From the early 16th century Romans hung anonymous criticisms of the powerful on its base.{{c:braschi-pasquino}} Pasquino was one of six such statues, and they seemed to answer one another across the city. Marforio, his best-known partner, now sits in a courtyard on the Capitoline Hill.{{c:braschi-talking}}
+At the palace’s south-west corner stands the statue of **Pasquino**, the first of Rome’s talking statues. From the early 16th century Romans hung anonymous criticisms of the powerful on its base.{{c:braschi-pasquino}} Pasquino was one of six such statues, and they seemed to answer one another across the city. **Marforio**, his best-known partner, now sits in a courtyard on the Capitoline Hill.{{c:braschi-talking}}
+
+
+
+{{img:braschi-pasquino}}
 
 ## From ministry to museum
 

@@ -87,7 +87,11 @@ sources: [wp-giustizia, tr-giustizia-it, tr-giustizia-en, cass-fai, cass-libro]
 
 ## A new state needs a courthouse
 
-When Rome became the capital of a united Italy it needed buildings to match the claim, and the law courts were among the largest of them. Guglielmo Calderini of Perugia won the job, the foundation stone went down in March 1888, and the building was not opened until January 1911, with the king present.{{c:giustizia-build}} The result covers 170 metres by 155, clad from top to bottom in travertine over a concrete frame.{{c:giustizia-size}}
+When Rome became the capital of a united Italy it needed buildings to match the claim, and the law courts were among the largest of them. **Guglielmo Calderini** of Perugia won the job, the foundation stone went down in March 1888, and the building was not opened until January 1911, with the king present.{{c:giustizia-build}} The result covers 170 metres by 155, clad from top to bottom in travertine over a concrete frame.{{c:giustizia-size}}
+
+
+
+{{img:giustizia-p03}}
 
 ### What the diggers found
 
@@ -95,10 +99,15 @@ The Tiber’s alluvial soil would not carry such a weight without a massive conc
 
 ## Why Romans call it the Palazzaccio
 
-The scale, the decoration and the twenty-odd years of building drew suspicion that money had gone astray. A parliamentary commission was appointed in April 1912 and reported the next year, and out of the affair came the nickname that has stuck ever since, il Palazzaccio, the awful palace.{{c:giustizia-scandal}} A study of the building by a former first president of the court ties the commission to Calderini’s own end, since the architect killed himself after the inquiry.{{c:giustizia-calderini}}
+The scale, the decoration and the twenty-odd years of building drew suspicion that money had gone astray. A parliamentary commission was appointed in April 1912 and reported the next year, and out of the affair came the nickname that has stuck ever since, il **Palazzaccio**, the awful palace.{{c:giustizia-scandal}} A study of the building by a former first president of the court ties the commission to Calderini’s own end, since the architect killed himself after the inquiry.{{c:giustizia-calderini}}
+
+{{img:giustizia-p02}}
 
 The building then began to settle, and a restoration project started in 1970.{{c:giustizia-sinking}} Above the river front stands Ettore Ximenes’s bronze quadriga, put up in 1926, with ten statues of jurists along the ramps and four more in the courtyard.{{c:giustizia-quadriga}} Inside, the Great Hall was frescoed by Cesare Maccari until he was paralysed in 1909, and finished by Paride Pascucci in 1918.{{c:giustizia-hall}}
 
 ## Seeing it
 
 The palace works as the seat of the Court of Cassation and the judicial library, and Turismo Roma states plainly that it is closed to the public and can be seen only from outside. The exception is an occasional opening: on 21 and 22 March 2026 the court took part in the FAI spring days and let visitors in from Piazza Cavour, with narrated tours that included the Aula Magna.{{c:giustizia-use}}{{c:giustizia-visit}}
+
+
+{{img:giustizia-p05}}

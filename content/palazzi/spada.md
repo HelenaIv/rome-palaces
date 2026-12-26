@@ -98,24 +98,39 @@ sources: [tr-spada-en, gspada-collection, gspada-guide, wp-spada, wp-galleria-sp
 
 ## A cardinal’s palace that talks in stucco
 
-Cardinal Girolamo Capodiferro had this palace built near Campo de’ Fiori on buildings his family already owned, to a design by Bartolomeo Baronino, in the 1540s.{{c:spada-commission}} What he wanted people to see was the front. Giulio Mazzoni and his team covered the street façade and the courtyard in stucco, a crowd of niche statues, swags of fruit and flowers, grotesques and little symbolic reliefs, and the result has been called one of the richest 16th-century façades in Rome.{{c:spada-stucco}} Roman heroes and emperors look down from the walls, and in the courtyard the Olympian gods and their stories take over.{{c:spada-figures}}
+Cardinal Girolamo Capodiferro had this palace built near Campo de’ Fiori on buildings his family already owned, to a design by **Bartolomeo Baronino**, in the 1540s.{{c:spada-commission}} What he wanted people to see was the front. **Giulio Mazzoni** and his team covered the street façade and the courtyard in stucco, a crowd of niche statues, swags of fruit and flowers, grotesques and little symbolic reliefs, and the result has been called one of the richest 16th-century façades in Rome.{{c:spada-stucco}} Roman heroes and emperors look down from the walls, and in the courtyard the Olympian gods and their stories take over.{{c:spada-figures}}
+
+
+
+{{img:spada-p07}}
 
 ### The statue everyone thought was Caesar’s
 
-Capodiferro also owned one of the best-known stories in Rome. In 1552 workmen found a colossal statue wedged under the party wall between two houses, and the city decided it was the very statue at whose foot Julius Caesar was murdered, an identification now considered wrong. The two house owners each claimed it, and a plan to cut it in half was only stopped when the cardinal appealed to Pope Julius III, who bought the statue and gave it to him.{{c:spada-pompey}}
+**Capodiferro** also owned one of the best-known stories in Rome. In 1552 workmen found a colossal statue wedged under the party wall between two houses, and the city decided it was the very statue at whose foot Julius Caesar was murdered, an identification now considered wrong. The two house owners each claimed it, and a plan to cut it in half was only stopped when the cardinal appealed to Pope Julius III, who bought the statue and gave it to him.{{c:spada-pompey}}
 
 ## A new owner, and a very small garden
 
-Cardinal Bernardino Spada bought the palace in 1632 from the Mignanelli, who had held it briefly, and the works he began went on for thirty years.{{c:spada-purchase}} His brother Virgilio helped him build, and the cardinal started the picture collection that his grandnephew Fabrizio would enlarge.{{c:spada-family}}
+Cardinal Bernardino Spada bought the palace in 1632 from the **Mignanelli**, who had held it briefly, and the works he began went on for thirty years.{{c:spada-purchase}} His brother Virgilio helped him build, and the cardinal started the picture collection that his grandnephew Fabrizio would enlarge.{{c:spada-family}}
+
+
+
+{{img:spada-p02}}
 
 ### Borromini’s perspective
 
-The most famous thing he commissioned is hidden in the garden. In 1653 Francesco Borromini built a colonnade there that is an exercise in persuasion.{{c:spada-perspective}} The columns shrink as they go and the floor rises, so that the passage appears to be 37 m long, when it is only 8 m. The statue that seems to stand at the end of a grand gallery is a figure just 60 cm high. A mathematician helped Borromini work it out.{{c:spada-illusion}}
+The most famous thing he commissioned is hidden in the garden. In 1653 **Francesco Borromini** built a colonnade there that is an exercise in persuasion.{{c:spada-perspective}} The columns shrink as they go and the floor rises, so that the passage appears to be 37 m long, when it is only 8 m. The statue that seems to stand at the end of a grand gallery is a figure just 60 cm high. A mathematician helped Borromini work it out.{{c:spada-illusion}}
+
+
+
+{{img:spada-p01}}
 
 ## Inside the gallery
 
-Four rooms of the piano nobile still hold the cardinals’ pictures, hung the 17th-century way, frame to frame, with the smaller canvases skied above the larger ones.{{c:spada-gallery}} The roll of artists runs from Titian and Dürer to Caravaggio, Rubens, Guercino and Artemisia Gentileschi.{{c:spada-artists}} One of the best stories belongs to Guercino’s Death of Dido, which Cardinal Spada commissioned on behalf of Marie de’ Medici.{{c:spada-dido}}
+Four rooms of the piano nobile still hold the cardinals’ pictures, hung the 17th-century way, frame to frame, with the smaller canvases skied above the larger ones.{{c:spada-gallery}} The roll of artists runs from Titian and Dürer to Caravaggio, Rubens, Guercino and **Artemisia** Gentileschi.{{c:spada-artists}} One of the best stories belongs to Guercino’s Death of Dido, which Cardinal Spada commissioned on behalf of Marie de’ Medici.{{c:spada-dido}}
 
 ## From family palace to state
 
 The Italian state bought the palace in 1926 to house both the gallery, which opened in 1927, and the Council of State. The council still meets in the same stuccoed rooms.{{c:spada-state}}
+
+
+{{img:spada-p04}}

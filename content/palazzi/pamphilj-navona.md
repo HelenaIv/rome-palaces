@@ -74,19 +74,27 @@ sources: [wp-pamphilj]
 
 ## A pope builds a house for his family
 
-When Cardinal Giambattista Pamphilj was elected Pope Innocent X in 1644, the family needed a palace to match. The commission went to Girolamo Rainaldi, who folded the old Pamphilj house and the Palazzo Cibo into one large block on Piazza Navona.{{c:pam-pope}} It went up between 1644 and 1650, and Rainaldi’s son Carlo is said to have finished it.{{c:pam-dates}}
+When Cardinal Giambattista Pamphilj was elected Pope **Innocent X** in 1644, the family needed a palace to match. The commission went to **Girolamo Rainaldi**, who folded the old **Pamphilj** house and the Palazzo Cibo into one large block on Piazza Navona.{{c:pam-pope}} It went up between 1644 and 1650, and Rainaldi’s son Carlo is said to have finished it.{{c:pam-dates}}
+
+
+
+{{img:pamphilj-navona-p01}}
 
 ### Olimpia’s palace
 
-The pope’s sister-in-law, Olimpia Maidalchini, supervised the work and took an apartment for herself on the side facing Piazza di Pasquino.{{c:pam-olimpia}}
+The pope’s sister-in-law, **Olimpia Maidalchini**, supervised the work and took an apartment for herself on the side facing Piazza di Pasquino.{{c:pam-olimpia}}
 
 ### Borromini, almost
 
 In 1647 Borromini was asked for ideas, and made several, but the family preferred Rainaldi’s more conservative plan. Borromini’s part ended up as the stucco in the great hall and in the first-floor gallery that runs between the palace and the church of Sant’Agnese next door.{{c:pam-borromini}}
 
+
+
+{{img:pamphilj-navona-p03}}
+
 ## The gallery of Aeneas
 
-Between 1651 and 1654 Pietro da Cortona painted the gallery vault with scenes from the life of Aeneas, the Trojan hero who in Virgil’s poem founds the line of Rome, and whom the Pamphilj claimed as an ancestor.{{c:pam-cortona}} The gallery is long and the vault is low, so Cortona gathered the scenes around a central framed Apotheosis of Aeneas rather than making them read from one end.{{c:pam-composition}} Other painters, among them Dughet, Mola and Gimignani, decorated the rooms of the piano nobile.{{c:pam-others}}
+Between 1651 and 1654 **Pietro da Cortona** painted the gallery vault with scenes from the life of **Aeneas**, the Trojan hero who in Virgil’s poem founds the line of Rome, and whom the Pamphilj claimed as an ancestor.{{c:pam-cortona}} The gallery is long and the vault is low, so Cortona gathered the scenes around a central framed Apotheosis of **Aeneas** rather than making them read from one end.{{c:pam-composition}} Other painters, among them Dughet, Mola and Gimignani, decorated the rooms of the piano nobile.{{c:pam-others}}
 
 ## Two palaces with one name
 

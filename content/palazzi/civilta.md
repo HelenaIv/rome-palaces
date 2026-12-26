@@ -85,11 +85,19 @@ sources: [wp-civilta, tr-civilta-it, lvmh-civilta, immob-civilta]
 
 In 1935 Mussolini launched a programme to build a whole district south of Rome for a world’s fair, pushed from 1941 to 1942 and sold under the slogan E’42. The centrepiece was inaugurated unfinished on 30 November 1940, the fair was cancelled the following June, and by 1942 the whole EUR project was written off.{{c:civilta-fair}} The building was meant to hold the Exhibition of Italian Civilisation and then to stay on as a permanent museum of it.{{c:civilta-purpose}}
 
-Three architects, Giovanni Guerrini, Ernesto Lapadula and Mario Romano, designed it in 1938, and Mussolini picked their scheme for its rationalism, with Marcello Piacentini later revising it and giving it the travertine skin.{{c:civilta-design}}
+{{img:civilta-p08}}
+
+Three architects, **Giovanni Guerrini**, **Ernesto Lapadula** and **Mario Romano**, designed it in 1938, and Mussolini picked their scheme for its rationalism, with Marcello Piacentini later revising it and giving it the travertine skin.{{c:civilta-design}}
 
 ## Six by nine
 
-The shape is as simple as a dictionary definition: a cube on a base of 51.6 metres a side, 68 metres to the top, with six rows of nine arches cut into each of the four faces.{{c:civilta-shape}} Romans named it the Square Colosseum, and the resemblance was intended. A persistent legend reads the grid as a signature, six letters in Benito and nine in Mussolini, which the sources repeat without confirming, and the earlier drawings in any case called for eight rows of thirteen.{{c:civilta-shape}}
+The shape is as simple as a dictionary definition: a cube on a base of 51.6 metres a side, 68 metres to the top, with six rows of nine arches cut into each of the four faces.{{c:civilta-shape}} Romans named it the **Square Colosseum**, and the resemblance was intended. A persistent legend reads the grid as a signature, six letters in Benito and nine in Mussolini, which the sources repeat without confirming, and the earlier drawings in any case called for eight rows of thirteen.{{c:civilta-shape}}
+
+{{img:civilta-p04}}
+
+
+
+{{img:civilta-p02}}
 
 ### Words and statues
 
@@ -97,6 +105,8 @@ Around the top of all four sides runs a line from a speech of October 1935, call
 
 ## Empty, then a fashion house
 
-After the war the building opened to the public in 1953 for an agricultural exhibition, then slid into disuse, and was closed for restoration from 2003 to 2008.{{c:civilta-later}} Fendi, by then part of LVMH, took a fifteen-year lease from EUR S.p.A., paid for the restoration of a palace empty for more than forty years, and inaugurated its headquarters here in October 2015.{{c:civilta-fendi}}
+After the war the building opened to the public in 1953 for an agricultural exhibition, then slid into disuse, and was closed for restoration from 2003 to 2008.{{c:civilta-later}} **Fendi**, by then part of LVMH, took a fifteen-year lease from **EUR S.p.A.**, paid for the restoration of a palace empty for more than forty years, and inaugurated its headquarters here in October 2015.{{c:civilta-fendi}}
+
+{{img:civilta-p03}}
 
 The ground floor, about 1,000 square metres of it, is given over to exhibitions, the first of which told the story of the EUR and the building itself. Outside those openings the palace is a private office, and the tourist board puts it plainly: it can be visited when there is an event or an exhibition on.{{c:civilta-exhibitions}}

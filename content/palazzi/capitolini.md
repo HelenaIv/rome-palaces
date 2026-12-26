@@ -81,22 +81,34 @@ sources: [wp-capitoline, wp-campidoglio, mc-senatorio, uw-campidoglio]
 
 ## A gift that started a museum
 
-The Capitoline collection has a birthday, and it is older than most museums in Europe. In 1471 Sixtus IV handed the Roman people a set of ancient bronzes that had been kept at the Lateran, the she-wolf among them, and the inscription in the palace does not call it a gift but a restitution, as though the city were getting back what had always been its own.{{c:capitolini-1471}}
+The Capitoline collection has a birthday, and it is older than most museums in Europe. In 1471 Sixtus IV handed the Roman people a set of ancient bronzes that had been kept at the Lateran, the **she-wolf** among them, and the inscription in the palace does not call it a gift but a restitution, as though the city were getting back what had always been its own.{{c:capitolini-1471}}
+
+{{img:capitolini-p05}}
 
 {{img:art-capitolini-wolf}}
 
 ## Michelangelo’s square
 
-The setting came later, and for a political reason. Paul III wanted the Capitol presentable for the visit of Charles V and handed the problem to Michelangelo, whose scheme refaced the Palazzo Senatorio and the Palazzo dei Conservatori, invented a third palace to balance the second, and set Marcus Aurelius in the middle of the paving. Sources put the start at 1536 or 1537.{{c:capitolini-square}}
+The setting came later, and for a political reason. Paul III wanted the Capitol presentable for the visit of Charles V and handed the problem to Michelangelo, whose scheme refaced the Palazzo Senatorio and the Palazzo dei Conservatori, invented a third palace to balance the second, and set **Marcus Aurelius** in the middle of the paving. Sources put the start at 1536 or 1537.{{c:capitolini-square}}
+
+
+
+{{img:capitolini-p07}}
 
 ### Two palaces facing each other
 
-The Conservatori was already standing, raised under Nicholas V in the 1440s and 1450s as a seat for the city’s magistrates, and Michelangelo gave it a new front that he did not live to see finished: Guido Guidetti carried it on after his death in 1564 and Giacomo della Porta completed it in 1568.{{c:capitolini-conservatori}} Opposite it the Palazzo Nuovo went up in the following century, begun by Girolamo Rainaldi and finished by his son Carlo in 1663, its façade following Michelangelo’s project so that the square closes neatly on itself.{{c:capitolini-nuovo}}
+The Conservatori was already standing, raised under Nicholas V in the 1440s and 1450s as a seat for the city’s magistrates, and Michelangelo gave it a new front that he did not live to see finished: **Guido Guidetti** carried it on after his death in 1564 and **Giacomo della Porta** completed it in 1568.{{c:capitolini-conservatori}} Opposite it the Palazzo Nuovo went up in the following century, begun by **Girolamo Rainaldi** and finished by his son Carlo in 1663, its façade following Michelangelo’s project so that the square closes neatly on itself.{{c:capitolini-nuovo}}
+
+
+
+{{img:capitolini-p01}}
 
 ## What is inside
 
 Clement XII opened the collection as a museum in 1734, which makes it the oldest public museum there is.{{c:capitolini-museum}} The two palaces are joined underground by the Galleria Lapidaria, dug in the 1930s, which carries 130 inscriptions and leads through to the Tabularium and the temple of Veiovis.{{c:capitolini-gallery}}
 
-The she-wolf, long fixed to the façade as the symbol of the city, replaced an older emblem of a lion killing a horse and now comes out to the Exedra on special occasions.{{c:capitolini-wolf}} Marcus Aurelius was brought in from the weather in 1990 and given a copy to stand in for him on the square in 1996, and the glazed Exedra built for him opened in December 2005.{{c:capitolini-aurelius}}
+The she-wolf, long fixed to the façade as the symbol of the city, replaced an older emblem of a lion killing a horse and now comes out to the Exedra on special occasions.{{c:capitolini-wolf}} **Marcus Aurelius** was brought in from the weather in 1990 and given a copy to stand in for him on the square in 1996, and the glazed Exedra built for him opened in December 2005.{{c:capitolini-aurelius}}
 
-{{img:art-capitolini-aurelius}} Behind the Conservatori, Palazzo Caffarelli reopened its ground floor for temporary shows in 2020, and the floor above holds the city’s coin and medal collection.{{c:capitolini-caffarelli}}
+{{img:art-capitolini-aurelius}}
+
+Behind the Conservatori, Palazzo Caffarelli reopened its ground floor for temporary shows in 2020, and the floor above holds the city’s coin and medal collection.{{c:capitolini-caffarelli}}

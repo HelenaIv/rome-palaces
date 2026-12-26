@@ -29,13 +29,13 @@ events:
   - { year: 1870, label: "The Italian state buys the gardens for 650,000 lire", claim: pal-state, certainty: established, kind: event }
   - { year: 1946, label: "Iron Age huts are found in excavations", claim: pal-huts, certainty: established, kind: event }
 buildings:
-  - { name: "Iron Age huts", years: "c. 10th–7th century BC", status: ruin, claim: pal-huts }
-  - { name: "House of Augustus and Temple of Apollo", years: "from 31 BC; temple 28 BC", status: ruin, claim: pal-apollo }
-  - { name: "Domus Tiberiana", years: "1st century AD", status: ruin, claim: pal-tiberiana }
-  - { name: "Palace of Domitian: Domus Flavia and Domus Augustana", years: "81–92 AD", status: ruin, claim: pal-domitian }
-  - { name: "Septizodium", years: "203 to 1588", status: lost, claim: pal-septizodium-end }
+  - { name: "Iron Age huts", maps: "Capanne del Palatino, Roma", years: "c. 10th–7th century BC", status: ruin, claim: pal-huts }
+  - { name: "House of Augustus and Temple of Apollo", maps: "Casa di Augusto, Palatino, Roma", years: "from 31 BC; temple 28 BC", status: ruin, claim: pal-apollo }
+  - { name: "Domus Tiberiana", maps: "Domus Tiberiana, Roma", years: "1st century AD", status: ruin, claim: pal-tiberiana }
+  - { name: "Palace of Domitian: Domus Flavia and Domus Augustana", maps: "Domus Augustana, Palatino, Roma", years: "81–92 AD", status: ruin, claim: pal-domitian }
+  - { name: "Septizodium", maps: "Piazza di Porta Capena, Roma", years: "203 to 1588", status: lost, claim: pal-septizodium-end }
   - { name: "Farnese Gardens", years: "16th century", status: standing, claim: pal-farnese }
-  - { name: "Villa Mattei, later Villa Mills", years: "16th century to 1928", status: lost, claim: pal-mills }
+  - { name: "Villa Mattei, later Villa Mills", maps: "Villa Mills, Palatino, Roma", years: "16th century to 1928", status: lost, claim: pal-mills }
 related: []
 claims:
   - id: pal-village
@@ -134,29 +134,66 @@ claims:
     certainty: established
     citations:
       - { source: wp-palatine, locator: "Origin of the word palace" }
-sources: [wp-palatine, itwp-palatino, pcol-palatium, wp-palace-domitian, wp-apollo-palatinus, er-palatine, ww-septizodium]
+  - id: pal-caligula
+    text: "Caligula was killed on 24 January AD 41 beneath the palace on the Palatine, in a narrow passage where he had stopped to speak to a troupe of young actors during the games for the Divine Augustus; the Praetorian tribune Cassius Chaerea struck first, and his German guard arrived too late."
+    certainty: established
+    citations:
+      - { source: wp-caligula, locator: "Assassination" }
+  - id: pal-phengite
+    text: "Suetonius says that as the danger he had been warned of drew near, Domitian had the walls of the colonnades where he walked lined with phengite, a shining stone, so that he could see in its reflection what was happening behind him."
+    certainty: established
+    citations:
+      - { source: suet-domitian, locator: "ch. 14" }
+  - id: pal-domitian-death
+    text: "Domitian was stabbed to death on 18 September 96 by Stephanus, steward of his niece Flavia Domitilla, who had asked for an audience pretending to reveal a plot; several other conspirators joined in."
+    certainty: established
+    citations:
+      - { source: wp-domitian, locator: "Assassination" }
+  - id: pal-bedroom
+    text: "Suetonius writes that Augustus lived in the modest house of Hortensius on the Palatine and slept in the same bedroom winter and summer for more than forty years."
+    certainty: established
+    citations:
+      - { source: suet-augustus, locator: "ch. 72" }
+sources: [wp-palatine, itwp-palatino, pcol-palatium, wp-palace-domitian, wp-apollo-palatinus, er-palatine, ww-septizodium, wp-caligula, suet-domitian, wp-domitian, suet-augustus]
 ---
+## The hill that gave us the word palace
 
-## The first village
+Stand on the Palatine and you are standing on the reason English has the word **palace**. The hill was called **Palatium**, and so many emperors built here that the name slid from the hill to the houses on it, and then to every royal house in Europe.{{c:pal-word}}
 
-Long before there was a Rome, there was a hill above a marsh. Around 1000 BC a few hectares of the Palatine were already a village,{{c:pal-village}} and the post-holes of its oval huts, dug between the 10th and 7th centuries BC, have turned up in excavation.{{c:pal-huts}} The legend put the city’s birth in the same place: the she-wolf’s cave at the foot of the slope, and Romulus marking out his town on the top.{{c:pal-legend}}
+It started far more humbly. Around 1000 BC a few families lived up here in **huts of wood and straw**, a village of a few hectares with marsh all around it.{{c:pal-village}} Archaeologists have found the post-holes of those huts, cut into the rock between the 10th and the 7th centuries BC.{{c:pal-huts}} The Romans told a better story: the she-wolf found **Romulus and Remus** in the Lupercal cave at the foot of the hill, and Romulus grew up to found his city on top of it.{{c:pal-legend}}
 
-## The best address in the Republic
+{{img:colle-palatino-p07}}
 
-By the time Rome was a republic, the Palatine was where you lived if you mattered. A consul had a house here in 505 BC; so, in their turns, did the father of the Gracchi, Cicero and his brother, the orator Hortensius and Mark Antony.{{c:pal-republic}} It was close to the Forum and high above its noise, which is the whole formula of a good Roman address in two lines.
+By the late Republic this was the smartest address in Rome. **Cicero** lived here, among consuls, orators and the father of the Gracchi.{{c:pal-republic}}
 
-### A boy born on the hill
+## Emperors who could not sleep
 
-Octavian was born up here in 63 BC.{{c:pal-augustus-born}} When he came back as master of the Roman world, he bought Hortensius’s house in 31 BC and simply joined the neighbours’ houses to it, avoiding anything that looked like a king’s palace.{{c:pal-hortensius}} Next door he built a temple to Apollo, the god of his victory, dedicated on 9 October 28 BC, the first to Apollo inside the sacred city line.{{c:pal-apollo}}
+### Augustus and his one bedroom
 
-## One hill, one house
+**Octavian** was born on the Palatine in 63 BC and never really left.{{c:pal-augustus-born}} When he became master of the world he bought the house of the orator Hortensius and simply added the houses next door.{{c:pal-hortensius}} He made a point of it: Suetonius says he slept in **the same bedroom, winter and summer, for more than forty years**.{{c:pal-bedroom}} Beside the house he built a shining **temple of Apollo**, the first inside the city’s sacred boundary.{{c:pal-apollo}}
 
-The restraint did not outlive him. Tiberius built the first real palace on the north-west corner,{{c:pal-tiberiana}} Nero lost his to the fire of 64,{{c:pal-fire}} and Domitian finished the job: a single palace by the architect Rabirius, inaugurated in AD 92, that every later emperor lived in. Its state rooms, the Domus Flavia, faced the city; the private Domus Augustana filled most of the rest.{{c:pal-domitian}} From then on the name of the hill was the name of the emperor’s house, and *Palatium* became our word “palace”.{{c:pal-word}}
+{{img:colle-palatino-p03}}
 
-Septimius Severus added the last great flourish in 203: the Septizodium, a three-storey screen of columns at the corner facing the Via Appia, so that anyone arriving from the south saw the palace before they saw the city.{{c:pal-septizodium}} It stood, battered, until Sixtus V had it dismantled in 1588 for its stone.{{c:pal-septizodium-end}}
+### Caligula in the corridor
 
-## Gardens over the ruins
+His successors had less modest tastes, and less luck. On 24 January AD 41 **Caligula** left the games for the Divine Augustus and stopped in a narrow passage under the palace to chat with a troupe of young actors. The tribune **Cassius Chaerea** stabbed him first. By the time his German bodyguard pushed through, the emperor was dead.{{c:pal-caligula}}
 
-Christianity arrived quietly, as a small oratory set up in the old palace in the 370s.{{c:pal-cesareo}} The real change came in the 1500s, when Cardinal Alessandro Farnese bought most of the hill and planted gardens straight over Tiberius’s palace.{{c:pal-farnese}} A neo-Gothic villa grew on the summit in the 1830s and a convent after it.{{c:pal-mills}}
+### Domitian and the mirror walls
 
-The gardens passed through Bourbon hands to Napoleon III in 1861, who paid Pietro Rosa to dig; and on 2 September 1870, defeated at Sedan, the emperor sold them to Italy for 650,000 lire.{{c:pal-napoleon}}{{c:pal-state}} The excavations that followed are why the hill now looks the way it does: brick vaults and terraces, and on top of them, still, the cardinal’s cypresses.
+Then came the palace that gave the hill its reputation. **Domitian** had his architect Rabirius build a vast residence from 81 to 92, with a public half, the Domus Flavia, for state business and a private half, the Domus Augustana, for living.{{c:pal-domitian}} He was terrified of being murdered, and Suetonius gives the most famous detail: he had the walls of his colonnades lined with **phengite, a polished stone that worked like a mirror**, so he could see who was walking behind him.{{c:pal-phengite}} It did not help. On 18 September 96 a steward called **Stephanus** asked for an audience to reveal a plot, and stabbed him.{{c:pal-domitian-death}}
+
+{{img:colle-palatino-p08}}
+
+Later emperors kept adding. Septimius Severus built the **Septizodium**, a three-storey screen of columns on the corner facing the Via Appia, so that anyone arriving from the south saw the imperial palace first.{{c:pal-septizodium}} It stood until 1588, when Sixtus V had Domenico Fontana pull it down for building stone.{{c:pal-septizodium-end}}
+
+## Gardens on top of the ruins
+
+When the emperors left, the hill went quiet. In the 4th century the relics of St Caesarius were brought into the old Domus Augustana and a chapel was set up there, the first Christian place of worship in the imperial palace.{{c:pal-cesareo}}
+
+{{img:colle-palatino-p02}}
+
+In the 16th century **Cardinal Alessandro Farnese** bought most of the hill and covered Tiberius’s palace with terraces, aviaries and stairs: the **Farnese Gardens**, still one of the loveliest places in Rome to sit.{{c:pal-farnese}} They passed by inheritance to the kings of Naples, and in 1861 the last of them had to sell them to **Napoleon III**, who paid an archaeologist to dig.{{c:pal-napoleon}} In 1870, the month he lost his throne at Sedan, he sold them on to Italy for 650,000 lire.{{c:pal-state}}
+
+### Look for
+
+The view over the **Forum and the Colosseum** from the edge of the Farnese Gardens, the painted rooms of the **House of Augustus**, and the sunken garden of Domitian’s palace.

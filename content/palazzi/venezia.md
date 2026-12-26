@@ -107,13 +107,19 @@ sources: [wp-venezia, vive-venezia-foundation, vive-venezia-mappamondo, vive-ven
 
 ## A Venetian cardinal builds in Rome
 
-Pietro Barbo was a Venetian, a nephew of Pope Eugenius IV and a cardinal, and in the middle of the 15th century he began a palace for himself in Rome. Sources date the start to 1451 or 1455.{{c:venezia-barbo}} He held the title of the basilica of San Marco.{{c:venezia-barbo}} Then his own career overtook the building. He was elected Pope Paul II in 1464, and the house had to be enlarged to suit a pope, with a garden cloister added at the corner, a tower, and a status as papal residence from 1469.{{c:venezia-pope}}
+Pietro Barbo was a Venetian, a nephew of Pope Eugenius IV and a cardinal, and in the middle of the 15th century he began a palace for himself in Rome. Sources date the start to 1451 or 1455.{{c:venezia-barbo}} He held the title of the basilica of San Marco.{{c:venezia-barbo}} Then his own career overtook the building. He was elected Pope **Paul II** in 1464, and the house had to be enlarged to suit a pope, with a garden cloister added at the corner, a tower, and a status as papal residence from 1469.{{c:venezia-pope}}
 
-A Danish encyclopedia calls it the first larger civil Renaissance building in Rome.{{c:venezia-years}} The east front facing the square is 77 metres long and the north wing 122.{{c:venezia-size}} Its designer is a puzzle: it has long been attributed to Leon Battista Alberti, while others point to his pupil Francesco del Borgo.{{c:venezia-architect}}
+{{img:venezia-p01}}
+
+A Danish encyclopedia calls it the first larger civil Renaissance building in Rome.{{c:venezia-years}} The east front facing the square is 77 metres long and the north wing 122.{{c:venezia-size}} Its designer is a puzzle: it has long been attributed to **Leon Battista Alberti**, while others point to his pupil **Francesco del Borgo**.{{c:venezia-architect}}
 
 ### The garden that moved
 
-Paul II’s garden cloister, the Viridarium, stood at the south-east corner. In 1910 it was demolished to make way for the Victor Emmanuel II Monument and rebuilt about 100 metres to the west.{{c:venezia-palazzetto}}
+**Paul II**’s garden cloister, the Viridarium, stood at the south-east corner. In 1910 it was demolished to make way for the Victor Emmanuel II Monument and rebuilt about 100 metres to the west.{{c:venezia-palazzetto}}
+
+
+
+{{img:venezia-p02}}
 
 ## How it got its name
 
@@ -121,10 +127,12 @@ The popes did not keep it. In 1564 Pius IV gave the palace to the embassy of the
 
 ## The balcony
 
-The Sala del Mappamondo, a huge hall at the centre of the façade, is said to take its name from a lost globe of the Earth.{{c:venezia-mappamondo}} Its frescoes were restored between 1925 and 1928, and Mussolini made it his headquarters, setting his desk beside the fireplace and receiving visitors there.{{c:venezia-mussolini}} One source gives 1929 to 1943 as his years here.{{c:venezia-years}}{{c:venezia-mussolini}} From the balcony just outside he spoke to the crowds below, among them the speeches after the invasions of Ethiopia and Albania and the announcement of Italy’s entry into the war in 1940.{{c:venezia-speeches}}
+The **Sala del Mappamondo**, a huge hall at the centre of the façade, is said to take its name from a lost globe of the Earth.{{c:venezia-mappamondo}} Its frescoes were restored between 1925 and 1928, and **Mussolini** made it his headquarters, setting his desk beside the fireplace and receiving visitors there.{{c:venezia-mussolini}} One source gives 1929 to 1943 as his years here.{{c:venezia-years}}{{c:venezia-mussolini}} From the **balcony** just outside he spoke to the crowds below, among them the speeches after the invasions of Ethiopia and Albania and the announcement of Italy’s entry into the war in 1940.{{c:venezia-speeches}}
 
-The regime ended in a room of this same building. On 24–25 July 1943 a vote on Dino Grandi’s motion in the Stanza del Pappagallo ended it, and in 2010 an unfinished bunker of Mussolini’s was found beneath the palace.{{c:venezia-1943}}
+{{img:venezia-1940}}
+
+The regime ended in a room of this same building. On 24–25 July 1943 a vote on Dino Grandi’s motion in the Stanza del Pappagallo ended it, and in 2010 an unfinished bunker of **Mussolini**’s was found beneath the palace.{{c:venezia-1943}}
 
 ## A museum with a long list of gifts
 
-Since the 20th century the palace has also been a museum. In the 1920s part of the Corsini collection went to the new museum here, a project meant to show medieval and Renaissance art.{{c:venezia-corsini}} Today it houses the Museo nazionale del Palazzo di Venezia, with pottery, tapestry and statuary from the early Christian period to the early Renaissance, and the Sala del Mappamondo has been part of the visit since 2016.{{c:venezia-today}}
+Since the 20th century the palace has also been a museum. In the 1920s part of the Corsini collection went to the new museum here, a project meant to show medieval and Renaissance art.{{c:venezia-corsini}} Today it houses the Museo nazionale del Palazzo di Venezia, with pottery, tapestry and statuary from the early Christian period to the early Renaissance, and the **Sala del Mappamondo** has been part of the visit since 2016.{{c:venezia-today}}

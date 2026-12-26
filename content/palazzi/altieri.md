@@ -61,14 +61,20 @@ sources: [wp-altieri, tr-altieri-it, tr-altieri-es, ral-altieri]
 
 ## A cardinal who needed more room
 
-Giambattista Altieri had been made a cardinal by Urban VIII and found the family house too small for the rank, so in 1650 he put Giovanni Antonio de Rossi to work on it.{{c:altieri-begin}} What turned a renovation into one of the largest palaces of Baroque Rome was an election: when Clement X became pope in 1670, his cardinal-nephew Paluzzo Paluzzi Altieri degli Albertoni carried the building much further.{{c:altieri-clement}} The front it ended up with faces the church of the Gesù across the square.{{c:altieri-facade}}
+Giambattista Altieri had been made a cardinal by Urban VIII and found the family house too small for the rank, so in 1650 he put **Giovanni Antonio de Rossi** to work on it.{{c:altieri-begin}} What turned a renovation into one of the largest palaces of Baroque Rome was an election: when **Clement X** became pope in 1670, his cardinal-nephew Paluzzo Paluzzi Altieri degli Albertoni carried the building much further.{{c:altieri-clement}} The front it ended up with faces the church of the Gesù across the square.{{c:altieri-facade}}
+
+
+
+{{img:altieri-p07}}
 
 ## The widow in the façade
 
-Romans tell a story about the two small windows that sit above the main ones on the right of the entrance. A widow called Berta lived in a little house on that spot and would not sell, so De Rossi built the palace around her. The tale comes from guidebook tradition rather than documents, and it is repeated because it fits what the stonework looks like.{{c:altieri-berta}}
+Romans tell a story about the two small windows that sit above the main ones on the right of the entrance. A **widow** called Berta lived in a little house on that spot and would not sell, so De Rossi built the palace around her. The tale comes from guidebook tradition rather than documents, and it is repeated because it fits what the stonework looks like.{{c:altieri-berta}}
 
 ## Inside, and now
 
 The grand salon was finished by 1673. Cardinal Camillo Massimo put Carlo Maratta forward for it and Giovanni Bellori worked out the programme, which turns the pope’s name into the subject: Clemency sits among Public Happiness and the cardinal virtues. Elsewhere in the rooms hang paintings by Luca Giordano and Bernardo Strozzi.{{c:altieri-maratta}}
+
+{{img:altieri-p01}}
 
 The Altieri are long gone from it as a home. The palace now holds the Italian Banking Association and two banks, with part of it in private hands and the family archive still kept inside, which is why the door is not one a visitor can walk through.{{c:altieri-today}}

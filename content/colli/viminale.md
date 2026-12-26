@@ -23,7 +23,7 @@ events:
   - { year: 1925, label: "The palace is inaugurated on 9 July", claim: vim-palace, certainty: established, kind: built }
   - { year: 1950, label: "The new Termini is inaugurated on 20 December", claim: vim-termini, certainty: established, kind: built }
 buildings:
-  - { name: "Baths of Diocletian", years: "298–306", status: ruin, claim: vim-baths }
+  - { name: "Baths of Diocletian", maps: "Terme di Diocleziano, Roma", years: "298–306", status: ruin, claim: vim-baths }
   - { name: "Santa Maria degli Angeli and its charterhouse", years: "from 1561", status: standing, claim: vim-angeli }
   - { name: "Termini station", years: "1874; rebuilt, inaugurated 1950", status: standing, claim: vim-termini }
   - { name: "Palazzo del Viminale", years: "1911–1925", status: standing, claim: vim-palace }
@@ -73,21 +73,56 @@ claims:
     certainty: established
     citations:
       - { source: wp-viminal, locator: "Lead" }
-sources: [wp-viminal, mnr-diocleziano, mnr-certosa, tr-diocleziano, gac-diocleziano, wp-viminale-palace, int-termini]
+  - id: vim-meridian
+    text: "In 1702 Pope Clement XI had the astronomer Francesco Bianchini lay a 45-metre bronze meridian line in the floor of Santa Maria degli Angeli, lit by the sun through a small hole in the wall, to check the Gregorian calendar and the date of Easter; restored in 2002, it still works."
+    certainty: established
+    citations:
+      - { source: wp-sma-angeli, locator: "Meridian" }
+  - id: vim-bruno
+    text: "Of the statue of St Bruno in the church, Pope Clement XIV is reported to have said that he would speak, were it not for the vow of silence of his order."
+    certainty: interpretation
+    citations:
+      - { source: wp-sma-angeli, locator: "Art" }
+  - id: vim-state
+    text: "Santa Maria degli Angeli was the official state church of the Kingdom of Italy from 1870 to 1946 and is still used for state funerals."
+    certainty: established
+    citations:
+      - { source: wp-sma-angeli, locator: "History" }
+sources: [wp-viminal, mnr-diocleziano, mnr-certosa, tr-diocleziano, gac-diocleziano, wp-viminale-palace, int-termini, wp-sma-angeli]
 ---
+## The hill of willow twigs
 
-## A hill of willows
+The Viminal is the **smallest of the seven hills**, a finger of land squeezed between the Quirinal and the Esquiline. Its name is the least grand in Rome: **vimen**, a pliant willow twig, from the osier beds that once grew here.{{c:vim-name}}
 
-The Viminal is the smallest of the seven, a narrow finger of ground pointing into the city between the Quirinal and the Esquiline. The Romans named it after the osiers that grew on it, the pliant willow twigs they wove baskets from.{{c:vim-name}}
+Today it is Rome’s most practical hill, with the railway station, the opera house and the Interior Ministry. But on top of it sits the **largest bath complex Rome ever built**.
 
-## The biggest baths of all
 
-At the end of the 3rd century the emperors built a bathing palace here. Maximian began the Baths of Diocletian in 298 and opened them in 305 or 306: thirteen hectares, the largest baths Rome ever had.{{c:vim-baths}} When the aqueducts were cut, the water stopped and the halls stood empty for about a thousand years.{{c:vim-abandoned}}
+## The biggest baths in Rome
 
-### Michelangelo’s last work
+The Baths of Diocletian covered **13 hectares**. They were begun in 298 and opened in 305 or 306, named in honour of the emperor Diocletian.{{c:vim-baths}} Once the aqueducts were cut, the water stopped, and the halls stood empty for **about a thousand years**.{{c:vim-abandoned}}
 
-In July 1561 Pius IV ordered a church and a Carthusian charterhouse built inside the ruins and gave the design to Michelangelo, who was 86. The result is Santa Maria degli Angeli, set inside the ancient halls, with the monks’ cloister beside it.{{c:vim-angeli}} Since 1889 the rest of the baths have been one of the homes of the Museo Nazionale Romano.{{c:vim-museum}}
+The station name preserves them: **Termini** comes from the thermae next door.
 
-## The new capital moves in
+{{img:colle-viminale-p02}}
 
-When Rome became the capital of Italy, the new state built here. The railway came first, with the first Termini in 1874; its modern successor, Angiolo Mazzoni’s station with the long wave-shaped canopy Romans call the dinosaur, opened on 20 December 1950.{{c:vim-termini}} On the summit Manfredo Manfredi built the Palazzo del Viminale, designed in 1911 and opened in 1925, so completely the home of the Interior Ministry that its name now means the ministry.{{c:vim-palace}} The opera house is here too.{{c:vim-modern}}
+## Michelangelo’s last building
+
+In 1561 Pope Pius IV decided to turn the ruins into a church and a Carthusian monastery, and gave the job to **Michelangelo, who was 86**.{{c:vim-angeli}} He built remarkably little. He simply put a floor into the Roman hall, walled up the gaps and let the **original vaults and granite columns** become the church of **Santa Maria degli Angeli**. Walk in from the bare brick front and the scale hits you.
+
+{{img:colle-viminale-p03}}
+
+### A sunbeam on the floor
+
+In 1702 the astronomer **Francesco Bianchini** set a **45-metre bronze line** into the floor. At solar noon a beam of sun comes through a small hole high in the wall and lands on it, which let the pope check the calendar and the date of Easter. It was restored in 2002 and **still works**: be there just before midday.{{c:vim-meridian}}
+
+{{img:colle-viminale-p04}}
+
+Near the door stands a statue of **St Bruno**, founder of the silent Carthusians, so lifelike that Pope Clement XIV is said to have remarked he would speak, if his rule allowed it.{{c:vim-bruno}} From 1870 to 1946 this was the **state church of the Kingdom of Italy**, and it still holds state funerals.{{c:vim-state}}
+
+The monastery cloister and the halls of the baths have been part of the **Museo Nazionale Romano** since 1889.{{c:vim-museum}}
+
+## A hill that became a word
+
+At the top of the hill stands the **Palazzo del Viminale**, opened in 1925. Until 1961 it housed both the Prime Minister and the Interior Ministry,{{c:vim-palace}} and Italians still say “**il Viminale**” when they mean the Interior Ministry, the way they say Quirinale for the president.
+
+Below it, **Termini** station opened in 1874. Its replacement, with a wave-shaped concrete canopy that Romans nicknamed “**the dinosaur**”, was inaugurated in 1950.{{c:vim-termini}}

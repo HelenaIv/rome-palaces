@@ -30,7 +30,6 @@ NAV = [
     ("ville.html", "Villas", "ville"),
     ("colli.html", "Hills", "colli"),
     ("dynasties.html", "Family trees", "dynasties"),
-    ("sources.html", "Sources", "sources"),
     ("list.html", "My list", "list"),
 ]
 
@@ -133,6 +132,8 @@ from urllib.parse import quote
 
 PHOTOS = {}
 ARTWORKS = {}
+ALLPH = {}
+IMG_MARK = re.compile(r"\{\{img:([a-z0-9-]+)(?:\|([a-z]+))?\}\}")
 PORTRAITS = {}
 ARMS = {}
 DYN_BY_NAME = {}
@@ -170,11 +171,24 @@ def arch_photo(ph, root="", w=1100, lazy=True, cap=True, zoom=False):
     return f'<figure class="pic-photo"><div class="pic">{img}</div>{c}</figure>'
 
 
-def artwork_fig(aid):
-    ph = ARTWORKS[aid]
+def inline_ids(body):
+    return {m.group(1) for m in IMG_MARK.finditer(body)}
+
+
+def inline_figs(html):
+    """Swap {{img:photo-id}} (or {{img:photo-id|wide}}) paragraphs for framed figures inside the story."""
+    def sub(m):
+        if m.group(1) not in ALLPH:
+            return ""
+        return artwork_fig(m.group(1), m.group(2) or "")
+    return re.sub(r"<p>\{\{img:([a-z0-9-]+)(?:\|([a-z]+))?\}\}</p>", sub, html)
+
+
+def artwork_fig(aid, mode=""):
+    ph = ALLPH[aid]
     img = (f'<img src="{photo_src(ph, 900)}" alt="{esc(ph["caption"])}" loading="lazy" decoding="async" '
            f'onerror="this.closest(\'figure\').classList.add(\'broken\')">')
-    return (f'<figure class="artwork zoomable" data-full="{photo_src(ph, 2000)}">'
+    return (f'<figure class="artwork zoomable{" wide" if mode == "wide" else ""}{" photo" if ph.get("kind") != "artwork" else ""}" data-full="{photo_src(ph, 2000)}">'
             f'<div class="frame" role="button" tabindex="0" aria-label="Open larger: {esc(ph["caption"])}">{img}</div>'
             f'<figcaption><span>{esc(ph["caption"])}</span><small>{credit(ph)}</small></figcaption></figure>')
 
@@ -394,7 +408,7 @@ def render_entry(e, entries, mp, sources):
         if c["id"] not in order:
             order.append(c["id"])
     body_html = markdown.markdown(body_md, extensions=["extra"])
-    body_html = re.sub(r"<p>\{\{img:([a-z0-9-]+)\}\}</p>", lambda m: artwork_fig(m.group(1)), body_html)
+    body_html = inline_figs(body_html)
     toc = []
 
     def h2(m):
@@ -428,7 +442,8 @@ def render_entry(e, entries, mp, sources):
                    for f in e["families"])
     archs = "".join(f"<li>{esc(a)}</li>" for a in e["architects"]) or '<li class="muted">Not recorded</li>'
 
-    phs = PHOTOS.get(e["id"], [])
+    used = inline_ids(e["_body"])
+    phs = [ph for ph in PHOTOS.get(e["id"], []) if ph["id"] not in used]
     drawing = f'<div class="art-panel">{art.motif(e["styles"][0], nums[e["id"]], big=True)}</div>'
     if phs:
         hero_art = arch_photo(phs[0], w=1000, lazy=False, zoom=True) + f'<div class="fallback">{drawing}</div>'
@@ -677,7 +692,7 @@ def render_villa(v, ville, sources, mp):
         k = order.index(cid) + 1
         return f'<sup class="cite"><a href="#claim-{cid}" title="Evidence {k}">{k}</a></sup>'
 
-    html = markdown.markdown(re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, v["_body"]))
+    html = inline_figs(markdown.markdown(re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, v["_body"])))
     for cid in (c["id"] for c in v["claims"]):
         if cid not in order:
             order.append(cid)
@@ -694,7 +709,7 @@ def render_villa(v, ville, sources, mp):
     srcs = "".join(f'<li><a href="../sources.html#{esc(x)}">{esc(sources[x]["publisher"])}: '
                    f'{esc(sources[x]["title"])}</a></li>' for x in v["sources"])
 
-    phs = PHOTOS.get(v["id"]) or []
+    phs = [ph for ph in PHOTOS.get(v["id"]) or [] if ph["id"] not in inline_ids(v["_body"])]
     hero = (arch_photo(phs[0], root="../", w=1600, lazy=False, cap=True, zoom=True) if phs
             else f'<div class="vhero-art">{art.motif(v["styles"][0] if v["styles"] else "Baroque", 3, big=True)}</div>')
     gallery = ""
@@ -785,6 +800,11 @@ def hill_maps(h):
     return "https://www.google.com/maps/search/?api=1&query=" + quote_plus(f"{q}, Roma, Italia")
 
 
+def bld_maps(b):
+    from urllib.parse import quote_plus
+    return "https://www.google.com/maps/search/?api=1&query=" + quote_plus(b.get("maps") or f'{b["name"]}, Roma')
+
+
 def hill_photos(h):
     return PHOTOS.get("colle-" + h["id"]) or []
 
@@ -854,7 +874,7 @@ def render_hill(h, hills, sources, mp, entries_by_href):
         k = order.index(cid) + 1
         return f'<sup class="cite"><a href="#claim-{cid}" title="Evidence {k}">{k}</a></sup>'
 
-    html = markdown.markdown(re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, h["_body"]))
+    html = inline_figs(markdown.markdown(re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, h["_body"])))
     for cid in claims:
         if cid not in order:
             order.append(cid)
@@ -870,7 +890,7 @@ def render_hill(h, hills, sources, mp, entries_by_href):
                   f'{"s" if len(c["citations"]) != 1 else ""}</summary><ul class="cites">{cites}</ul></details></li>')
     srcs = "".join(f'<li><a href="../sources.html#{esc(x)}">{esc(sources[x]["publisher"])}: '
                    f'{esc(sources[x]["title"])}</a></li>' for x in h["sources"])
-    phs = hill_photos(h)
+    phs = [ph for ph in hill_photos(h) if ph["id"] not in inline_ids(h["_body"])]
     hero = arch_photo(phs[0], root="../", w=1800, lazy=False, cap=True, zoom=True) if phs else ""
     gallery = ""
     if len(phs) > 1:
@@ -881,7 +901,8 @@ def render_hill(h, hills, sources, mp, entries_by_href):
     blds = "".join(
         f'<li class="bl st-{b["status"]}"><span class="bl-st">{esc(HILL_STATUS[b["status"]])}</span>'
         f'<strong>{esc(b["name"])}</strong><span class="bl-yr">{esc(b["years"])}</span>'
-        f'<a class="bl-ev" href="#claim-{b["claim"]}" aria-label="Evidence">source</a></li>' for b in h["buildings"])
+        f'<span class="bl-links"><a class="bl-map" href="{bld_maps(b)}" target="_blank" rel="noopener">Google Maps{EXT_ICON}</a>'
+        f'<a class="bl-ev" href="#claim-{b["claim"]}">source</a></span></li>' for b in h["buildings"])
     rel = ""
     if h["related"]:
         rel = ('<section class="hrel"><h2>In this guide</h2><ul>' + "".join(
@@ -1246,6 +1267,7 @@ def main():
     mp = load_map()
     dynasties = load_dynasties()
     for ph in load_photos()["photos"]:
+        ALLPH[ph["id"]] = ph
         if ph.get("kind") == "artwork":
             ARTWORKS[ph["id"]] = ph
         else:

@@ -82,18 +82,26 @@ sources: [senato-madama-ground, senato-madama-margaret, senato-madama-intro, tr-
 
 ## A hostel for pilgrims, then a Medici house
 
-The site began with a gift. In 1478 the monks of the Farfa abbey gave the land to France, which wanted somewhere to lodge French pilgrims in Rome.{{c:madama-land}} What rose there became Medici property, tied first to Cardinal Giovanni de’ Medici, the son of Lorenzo the Magnificent who in 1513 became Pope Leo X, and after his death in 1521 to his cousin Giulio, who had lived in the house for years and went on to reign as Clement VII.{{c:madama-medici}}
+The site began with a gift. In 1478 the monks of the Farfa abbey gave the land to France, which wanted somewhere to lodge French pilgrims in Rome.{{c:madama-land}} What rose there became **Medici** property, tied first to Cardinal Giovanni de’ Medici, the son of Lorenzo the Magnificent who in 1513 became Pope Leo X, and after his death in 1521 to his cousin Giulio, who had lived in the house for years and went on to reign as Clement VII.{{c:madama-medici}}
 
 ## The woman the palace is named after
 
-Alessandro de’ Medici inherited it in 1534 and was murdered three years later, and the house went to his widow, Margaret of Austria, the natural daughter of the emperor Charles V and Duchess of Parma and Piacenza. Romans called her simply the Madama, and the name stayed on the building long after she had gone. She lived here for roughly thirty years in two spells, from 1538 to 1559 and again from 1567 to 1580.{{c:madama-margaret}}
+Alessandro de’ Medici inherited it in 1534 and was murdered three years later, and the house went to his widow, **Margaret of Austria**, the natural daughter of the emperor Charles V and Duchess of Parma and Piacenza. Romans called her simply the Madama, and the name stayed on the building long after she had gone. She lived here for roughly thirty years in two spells, from 1538 to 1559 and again from 1567 to 1580.{{c:madama-margaret}}
+
+
+
+{{img:madama-p02}}
 
 ### The front that arrived a century later
 
-What people photograph today is younger than the Medici house behind it. Paolo Marucelli rebuilt the façade between 1638 and 1642, three storeys of nine windows each, held at the ends by rusticated corners, with Romano Monanni directing the ceilings and friezes inside.{{c:madama-facade}}
+What people photograph today is younger than the Medici house behind it. **Paolo Marucelli** rebuilt the façade between 1638 and 1642, three storeys of nine windows each, held at the ends by rusticated corners, with Romano Monanni directing the ceilings and friezes inside.{{c:madama-facade}}
+
+
+
+{{img:madama-p01}}
 
 ## From the Lorraine to the Senate
 
-The Medici line in Tuscany ran out in 1737, and the palace followed the Grand Duchy to the house of Lorraine, until Benedict XIV bought it in 1755 and turned it into a public building of the Papal State, with the pontifical post office moving in in 1851.{{c:madama-pope}} When Rome became the capital of Italy, the Senate of the Kingdom was installed here in February 1871, and the building still holds the Senate Chamber and the offices of its President.{{c:madama-senate}} To fit a parliament inside a palace, Luigi Gabet gutted much of the interior and opened the large chamber in what had been the post office courtyard.{{c:madama-gabet}}
+The Medici line in Tuscany ran out in 1737, and the palace followed the Grand Duchy to the house of Lorraine, until Benedict XIV bought it in 1755 and turned it into a public building of the Papal State, with the pontifical post office moving in in 1851.{{c:madama-pope}} When Rome became the capital of Italy, the **Senate** of the Kingdom was installed here in February 1871, and the building still holds the **Senate** Chamber and the offices of its President.{{c:madama-senate}} To fit a parliament inside a palace, **Luigi Gabet** gutted much of the interior and opened the large chamber in what had been the post office courtyard.{{c:madama-gabet}}
 
 Visiting is not straightforward: Turismo Roma reports that the tour calendar is suspended and points enquiries to the Senate’s own visits office.{{c:madama-visit}}

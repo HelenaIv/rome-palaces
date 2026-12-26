@@ -68,15 +68,23 @@ sources: [cc-consulta-en, wp-consulta]
 
 ## A pope’s tribunal on the Quirinal
 
-Pope Clement XII Corsini wanted a proper home for the Sacra Consulta, the papal council of state and tribunal, and in 1732 work began on the Quirinal Hill to a design by the Florentine Ferdinando Fuga.{{c:consulta-built}} The building was to hold the Consulta, the Segnatura dei Brevi and two corps of the papal guard, a public building on the square opposite the Quirinal Palace.{{c:consulta-purpose}}
+Pope Clement XII **Corsini** wanted a proper home for the Sacra Consulta, the papal council of state and tribunal, and in 1732 work began on the Quirinal Hill to a design by the Florentine **Ferdinando Fuga**.{{c:consulta-built}} The building was to hold the Consulta, the Segnatura dei Brevi and two corps of the papal guard, a public building on the square opposite the Quirinal Palace.{{c:consulta-purpose}}
 
 ### Building on bad ground
 
-To clear the site Fuga’s crew demolished an earlier palazzetto and the Roman ruins of the Baths of Constantine. The hillside was unstable and wet, so he sank large underground pillars and tied the thick walls together with iron chains.{{c:consulta-site}}
+To clear the site **Fuga**’s crew demolished an earlier palazzetto and the Roman ruins of the Baths of Constantine. The hillside was unstable and wet, so he sank large underground pillars and tied the thick walls together with iron chains.{{c:consulta-site}}
+
+
+
+{{img:consulta-p04}}
 
 ### The façade
 
-Two storeys of windows rise over a rusticated ground floor and a low mezzanine, with pilasters only on the central three bays and at the corners, and a big Corsini coat of arms sits on the roofline. A King of Italy later added his own arms at the entrance.{{c:consulta-facade}}
+Two storeys of windows rise over a rusticated ground floor and a low mezzanine, with pilasters only on the central three bays and at the corners, and a big **Corsini** coat of arms sits on the roofline. A King of Italy later added his own arms at the entrance.{{c:consulta-facade}}
+
+
+
+{{img:consulta-p02}}
 
 ## Many lives in one building
 
@@ -84,4 +92,4 @@ After the popes the palace kept changing masters. It was the Prefecture of Rome 
 
 ## The Constitutional Court
 
-Since 1955 the palace has been the seat of the Constitutional Court. Its first public hearing took place on 23 April 1956 in a room on the piano nobile.{{c:consulta-court}}
+Since 1955 the palace has been the seat of the **Constitutional Court**. Its first public hearing took place on 23 April 1956 in a room on the piano nobile.{{c:consulta-court}}

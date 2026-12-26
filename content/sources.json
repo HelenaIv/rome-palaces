@@ -2441,6 +2441,249 @@
    "kind": "tourism-authority",
    "accessed": "2026-12-26",
    "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-laocoon",
+   "title": "Laocoön and His Sons",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laoco%C3%B6n_and_His_Sons",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-smm",
+   "title": "Santa Maria Maggiore",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Maria_Maggiore",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-maecenas",
+   "title": "Gardens of Maecenas",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gardens_of_Maecenas",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-domus-aurea",
+   "title": "Domus Aurea",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domus_Aurea",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-porta-alchemica",
+   "title": "Porta Alchemica",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Porta_Alchemica",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-caligula",
+   "title": "Caligula",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caligula",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "suet-domitian",
+   "title": "Suetonius, Life of Domitian 14 (tr. J. C. Rolfe)",
+   "publisher": "Lexundria",
+   "url": "https://lexundria.com/suet_dom/14/r",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-domitian",
+   "title": "Domitian",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domitian",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "suet-augustus",
+   "title": "Suetonius, Life of Augustus 72 (tr. J. C. Rolfe)",
+   "publisher": "Lexundria",
+   "url": "https://lexundria.com/suet_aug/72/r",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-petrarch",
+   "title": "Petrarch",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Petrarch",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-cola",
+   "title": "Cola di Rienzo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cola_di_Rienzo",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-gibbon",
+   "title": "Edward Gibbon",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Gibbon",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-santa-sabina",
+   "title": "Santa Sabina",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Sabina",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-ssr",
+   "title": "Santo Stefano Rotondo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santo_Stefano_Rotondo",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-san-gregorio",
+   "title": "San Gregorio Magno al Celio",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/San_Gregorio_Magno_al_Celio",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-sma-angeli",
+   "title": "Santa Maria degli Angeli e dei Martiri",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Maria_degli_Angeli_e_dei_Martiri",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "hist-pius7",
+   "title": "Why Napoleon Kidnapped One Pope After Another",
+   "publisher": "History.com",
+   "url": "https://www.history.com/news/napoleon-catholic-church-kidnap-pope-pius-vii",
+   "kind": "magazine",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "fn-pius7",
+   "title": "Napoleon and the Pope: from the Concordat to the Excommunication",
+   "publisher": "Fondation Napoléon",
+   "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleon-and-the-pope-from-the-concordat-to-the-excommunication",
+   "kind": "foundation",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-roman-question",
+   "title": "Roman Question",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_Question",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-tasso",
+   "title": "Torquato Tasso",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torquato_Tasso",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-janiculum-en",
+   "title": "Janiculum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Janiculum",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-messalina",
+   "title": "Messalina",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Messalina",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-smdp",
+   "title": "Santa Maria del Popolo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Maria_del_Popolo",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-hydrochronometer",
+   "title": "Hydrochronometer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hydrochronometer",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "te-waterclock",
+   "title": "The Water Clock of Villa Borghese",
+   "publisher": "Through Eternity",
+   "url": "https://www.througheternity.com/travel-guide/water-clock-villa-borghese-pincio",
+   "kind": "tour-operator",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-vatican-obelisk",
+   "title": "Vatican Obelisk",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vatican_Obelisk",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "wp-tacitus-jesus",
+   "title": "Tacitus on Jesus",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+   "kind": "encyclopaedia",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
   }
  ]
 }

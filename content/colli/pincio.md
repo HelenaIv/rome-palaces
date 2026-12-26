@@ -24,7 +24,7 @@ events:
   - { year: 1834, label: "Valadier’s terrace and promenade completed", claim: pin-valadier, certainty: interpretation, kind: built }
   - { year: 1908, label: "A bridge over the Muro Torto joins it to Villa Borghese", claim: pin-bridge, certainty: established, kind: built }
 buildings:
-  - { name: "Gardens of Lucullus", years: "c. 60 BC", status: lost, claim: pin-lucullus }
+  - { name: "Gardens of Lucullus", maps: "Villa Medici, Roma", years: "c. 60 BC", status: lost, claim: pin-lucullus }
   - { name: "Villa Medici", years: "16th century", status: standing, claim: pin-medici }
   - { name: "Spanish Steps up to Trinità dei Monti", years: "1723–1726", status: standing, claim: pin-steps }
   - { name: "Pincio terrace and promenade", years: "1809–1834", status: standing, claim: pin-valadier }
@@ -90,19 +90,57 @@ claims:
     certainty: established
     citations:
       - { source: tr-pincio, locator: "The Pincio terrace and promenade" }
-sources: [wp-pincian, ww-pincian, wir-pincio, ig-pincio, vm-storia, tr-pincio, tr-pincio-it, tr-pincio-fr]
+  - id: pin-messalina
+    text: "Messalina, wife of Claudius, coveted the Gardens of Lucullus, then owned by Valerius Asiaticus, whose death she secured; in AD 48 she took refuge there with her mother and was killed by a guard after failing to take her own life."
+    certainty: established
+    citations:
+      - { source: wp-messalina, locator: "Downfall" }
+  - id: pin-walnut
+    text: "Legend says Nero’s tomb at the foot of the Pincian was haunted by demons living in a giant walnut tree until Pope Paschal II, after a dream of the Virgin, cut it down in 1099, had Nero’s remains thrown into the Tiber and built the chapel that became Santa Maria del Popolo; the factual basis is weak."
+    certainty: interpretation
+    citations:
+      - { source: wp-smdp, locator: "History" }
+  - id: pin-clock
+    text: "The water clock on the Pincio follows an 1867 design by the Dominican friar Giovanni Battista Embriaco, shown at the Paris Universal Exposition of 1867; it was set up in Rome in 1873 in a fountain designed by Gioacchino Ersoch."
+    certainty: established
+    citations:
+      - { source: wp-hydrochronometer, locator: "History" }
+      - { source: te-waterclock, locator: "Embriaco" }
+sources: [wp-pincian, ww-pincian, wir-pincio, ig-pincio, vm-storia, tr-pincio, tr-pincio-it, tr-pincio-fr, wp-messalina, wp-smdp, wp-hydrochronometer, te-waterclock]
 ---
+## The hill of gardens
 
-## The Hill of Gardens
+In antiquity the Pincio was not a hill of temples or palaces. It was the **Collis Hortorum, the Hill of Gardens**,{{c:pin-place}} where Rome’s richest families laid out pleasure grounds on the warm south slope: the gardens of Lucullus, of the historian Sallust, of Pompey.{{c:pin-gardens}}
 
-The Pincian is not one of the seven. It rises north of the Quirinal, looking over the flat Campus Martius, and the Romans called it Collis Hortorum, the Hill of Gardens.{{c:pin-place}} The name was literal. In the late Republic its south-facing slopes were a row of private parks belonging to Lucullus, the historian Sallust and other great families.{{c:pin-gardens}}
 
-The general Lucullus laid out his around 60 BC, a villa and garden thought revolutionary in the art of landscape.{{c:pin-lucullus}} Below it the slopes held tombs, and Nero’s ashes were laid in the family tomb of the Domitii.{{c:pin-nero}} The hill took its present name only in the 4th century AD, from a family called the Pincii.{{c:pin-name}}
+### The garden worth killing for
 
-## Villas on the ridge
+The most famous were the **Gardens of Lucullus**, made around 60 BC by a general who had grown rich in the East; they changed Roman ideas of what a garden could be.{{c:pin-lucullus}} A century later the empress **Messalina** wanted them so badly that she had their owner destroyed. In AD 48, when her own fall came, she fled to those same gardens. She could not bring herself to use the dagger, and a guard **ran her through** among the flowerbeds.{{c:pin-messalina}}
 
-When the great families came back in the Renaissance, they built on the same ground. Villa Medici, bought by Ferdinando de’ Medici in 1576, stands where Lucullus’s gardens were.{{c:pin-medici}} In the 1720s the Spanish Steps gave the hill its grand stair, climbing from Piazza di Spagna to Trinità dei Monti.{{c:pin-steps}}
+## Nero’s ghost
 
-## Valadier’s terrace
+The slopes were also a place of tombs, and **Nero’s ashes** were laid in his family tomb here.{{c:pin-nero}} The Middle Ages could not leave that alone. A giant **walnut tree** grew over the ruin, they said, and demons nested in it and attacked travellers coming in through the north gate. In 1099 Pope **Paschal II**, prompted by a dream, took an axe to the tree, threw Nero’s bones in the Tiber, and built a chapel on the spot. That chapel became **Santa Maria del Popolo**, at the foot of the hill, where two Caravaggios now hang.{{c:pin-walnut}}
 
-The Pincio we walk today is the work of one man. Giuseppe Valadier turned the hilltop into a public park with a terrace hanging over Piazza del Popolo and avenues wide enough for carriages,{{c:pin-valadier}} and put up the Casina Valadier in 1813 as its centrepiece.{{c:pin-casina}} Mazzini had the avenues lined with busts of famous Italians,{{c:pin-busts}} and since 1908 a bridge over the Muro Torto has carried the walk straight on into Villa Borghese.{{c:pin-bridge}}
+{{img:colle-pincio-p06}}
+
+The hill got its modern name from the **Pincii**, a family who owned it in the 4th century.{{c:pin-name}} In 1576 Ferdinando de’ Medici bought a villa on the site of Lucullus’s gardens: the **Villa Medici**, now the French Academy.{{c:pin-medici}}
+
+## Valadier’s balcony
+
+The Pincio you walk today was designed by **Giuseppe Valadier**, who turned the slope above **Piazza del Popolo** into ramps, terraces and avenues built for carriages.{{c:pin-valadier}} His **Casina Valadier** of 1813 still sits in the middle of it.{{c:pin-casina}} The terrace over the piazza is where Romans go at **sunset**: the obelisk below, the twin churches, and the dome of St Peter’s floating on the skyline.
+
+{{img:colle-pincio-p03}}
+
+### A park full of marble heads
+
+At **Giuseppe Mazzini’s** urging, the avenues were lined with **busts of famous Italians**, poets, painters and patriots, so that a walk in the park became a lesson in national history.{{c:pin-busts}}
+
+{{img:colle-pincio-p05}}
+
+### A clock that runs on water
+
+On a little island in a pond stands one of the oddest things in Rome: a **water-powered clock** in a cast-iron tower made to look like tree trunks. It was invented by a Dominican friar, **Giovanni Battista Embriaco**, shown in Paris in 1867, and set up here in 1873.{{c:pin-clock}}
+
+{{img:colle-pincio-p04}}
+
+The **Spanish Steps** climb up to the hill beside Villa Medici,{{c:pin-steps}} and since 1908 a bridge carries you straight on into the Villa Borghese.{{c:pin-bridge}}
