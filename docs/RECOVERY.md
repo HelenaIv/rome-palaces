@@ -146,3 +146,15 @@ Visitors no longer add places into the guide's grids. Every card (palazzi and vi
 - Hill building cards end with a Google Maps link. The query is the building name plus ", Roma", or the optional `maps:` field on the building when the name alone would not find the place (lost temples, ruins).
 - Sources is no longer in the top menu, only in the footer.
 - Hill heroes (first photo) must be an outdoor view of the hill, never an interior. Celio, Esquiline, Aventine, Pincio and Viminal photo sets were re-picked mostly from Flickr; the hill stories were rewritten as stories with new sourced claims.
+
+## Ukrainian version (/uk/)
+
+The site is built twice: `build_site("en")` writes `dist/`, `build_site("uk")` writes `dist/uk/`. Every page has an EN/УКР switch in the header and hreflang links.
+
+- `content/uk/strings/*.json` – plain `{"English": "Українською"}` maps, one file per entry plus `ui.json`, `common.json`, `schemas.json`, `dynasties-*.json`, `photos-*.json`, `data-misc.json`. They are all merged; the file split is only for editing.
+- `content/uk/bodies/<palazzi|ville|colli>/<id>.md` – translated story bodies. Keep the same `{{c:…}}` and `{{img:…}}` markers as the English body.
+- `scripts/i18n.py` – `deep()` translates frontmatter and JSON data before render (keys in `SKIP_KEYS`, e.g. id, claim, source, k/t/a in schemas, are never touched); `translate_html()` translates the finished UK pages (text nodes and alt/title/aria/data attributes) and applies `PATTERNS` for dates, centuries, counts and source lines.
+- `site/app.js` – `T()` and the `UKW` table translate strings created in the browser.
+- After a build, `dist/uk-leftovers.json` lists English text still visible on UK pages. Source titles, addresses, photo credits and Italian/Latin names stay in the original on purpose.
+- Ukrainian floor numbering: English ground floor = «перший поверх», first floor = «другий поверх».
+- When an English text changes, change the Ukrainian string or body too, or the English version shows through on the UK page.

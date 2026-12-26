@@ -70,11 +70,11 @@ sources: [gov-bel-respiro, wp-doria-pamphili, tr-bel-respiro]
 
 ## A good breath of air
 
-The name says what the place was for. **Bel Respiro**, the good breath: high ground west of the river, pines, and enough distance from the city to be out of its smell. Innocent X commissioned the casino in 1644, the year of his election, on the family land along the Via Aurelia Antica beside the old aqueduct.{{c:vdp-built}}
+The name says what the place was for. **Bel Respiro**, the good breath. Innocent X commissioned the casino in 1644, the year of his election, on the family land along the Via Aurelia Antica beside the old aqueduct.{{c:vdp-built}}
 
 {{img:villa-doria-pamphilj-p01}}
 
-The man who built it was not an architect by trade. **Alessandro Algardi** was a sculptor from Bologna, working with **Giovan Francesco Grimaldi**, and he treated the building as a plinth: every surface took a relief, a bust or a statue from the **Pamphilj** collection, which is why Romans gave it three names, the casino of the many statues among them.{{c:vdp-algardi}}{{c:vdp-dates}}
+The man who built it was not an architect by trade. **Alessandro Algardi** was a sculptor from Bologna, working with **Giovan Francesco Grimaldi**, and he designed the casino as a setting for the **Pamphilj** collection of ancient and modern sculpture, which is why it is also called the casino of the many statues.{{c:vdp-algardi}}{{c:vdp-dates}}
 
 ### What was already in the ground
 
@@ -86,7 +86,7 @@ The estate passed to the **Doria**, and in the twentieth century the city and th
 
 ## Two halves for a visitor
 
-The result is the split you meet at the gate: the park is the largest landscaped public park in Rome and belongs to anyone who walks in, while the casino at its centre is where the Italian government receives heads of state and is seen by appointment.{{c:vdp-park}}{{c:vdp-government}} Most of what makes the place worth an afternoon is the free half, the pines, the lake and the old aqueduct arches running through the grass.
+The result is the split you meet at the gate: the park is the largest landscaped public park in Rome and belongs to anyone who walks in, while the casino at its centre is where the Italian government receives heads of state.{{c:vdp-park}}{{c:vdp-government}}
 
 
 {{img:villa-doria-pamphilj-p06}}

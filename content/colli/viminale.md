@@ -94,7 +94,7 @@ sources: [wp-viminal, mnr-diocleziano, mnr-certosa, tr-diocleziano, gac-dioclezi
 
 The Viminal is the **smallest of the seven hills**, a finger of land squeezed between the Quirinal and the Esquiline. Its name is the least grand in Rome: **vimen**, a pliant willow twig, from the osier beds that once grew here.{{c:vim-name}}
 
-Today it is Rome’s most practical hill, with the railway station, the opera house and the Interior Ministry. But on top of it sits the **largest bath complex Rome ever built**.
+Today it is Rome’s most practical hill, with the railway station, the opera house and the Interior Ministry.{{c:vim-modern}} But on top of it sits the **largest bath complex Rome ever built**.
 
 
 ## The biggest baths in Rome
@@ -117,7 +117,7 @@ In 1702 the astronomer **Francesco Bianchini** set a **45-metre bronze line** in
 
 {{img:colle-viminale-p04}}
 
-Near the door stands a statue of **St Bruno**, founder of the silent Carthusians, so lifelike that Pope Clement XIV is said to have remarked he would speak, if his rule allowed it.{{c:vim-bruno}} From 1870 to 1946 this was the **state church of the Kingdom of Italy**, and it still holds state funerals.{{c:vim-state}}
+In the church stands a statue of **St Bruno**, founder of the silent Carthusians, so lifelike that Pope Clement XIV is said to have remarked he would speak, if his rule allowed it.{{c:vim-bruno}} From 1870 to 1946 this was the **state church of the Kingdom of Italy**, and it still holds state funerals.{{c:vim-state}}
 
 The monastery cloister and the halls of the baths have been part of the **Museo Nazionale Romano** since 1889.{{c:vim-museum}}
 

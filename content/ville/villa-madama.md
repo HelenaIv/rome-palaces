@@ -66,15 +66,15 @@ claims:
 sources: [wp-villa-madama, tr-villa-madama]
 ---
 
-## The most ambitious house in Rome, half built
+## Raphael’s villa on Monte Mario
 
-**Raphael**’s design for Monte Mario was not a villa in the sense Rome then understood. It was an attempt to rebuild, from texts and ruins, the kind of country house Pliny described: a circular court, terraced gardens, a theatre cut into the hill, loggias open to the air and water running through all of it. Cardinal Giulio de' **Medici** commissioned the design in about 1518, and **Raphael** died in 1520 with the work going on around him.{{c:vmad-raphael}}
+Cardinal Giulio de' **Medici** commissioned the design in about 1518, and **Raphael** died in 1520 with the work going on around him, leaving Antonio da Sangallo the Younger, Giulio Romano, Giovanni da Udine and others of his circle to shape what was actually built.{{c:vmad-raphael}}
 
 The ownership was arranged with care. Leo X bought the land, but the client of record was his cousin Giulio, so that the house would belong to the **Medici** and not to the Holy See.{{c:vmad-owner}} When Giulio became Clement VII in 1523 the work restarted, and the apartment and the garden loggia were finished that year.{{c:vmad-clement}}
 
 ### What was actually built
 
-The loggia survives, and it is the reason the villa matters: a vaulted hall on the model of the Roman baths, with stucco relief by Giovanni da Udine and painting by **Giulio Romano**, beside the great salone and its vaulted ceiling.{{c:vmad-loggia}} Perhaps a third of the plan ever rose from the ground.
+The loggia survives, and it is the reason the villa matters: a vaulted hall on the model of the Roman baths, with stucco relief by Giovanni da Udine and painting by **Giulio Romano**, beside the great salone and its vaulted ceiling.{{c:vmad-loggia}}
 
 
 
@@ -82,10 +82,10 @@ The loggia survives, and it is the reason the villa matters: a vaulted hall on t
 
 ## Burnt by a cardinal
 
-In 1527 Cardinal Pompeo Colonna, who was in revolt against Clement VII, had the pope’s favourite villa set on fire, and the sack of Rome finished what the fire started. The building was never completed.{{c:vmad-sack}}
+In 1527 Cardinal Pompeo Colonna, who was in revolt against Clement VII, had the pope’s villa on Monte Mario set on fire, in the year of the sack of Rome. The building was never completed.{{c:vmad-sack}}
 
 {{img:villa-madama-p02}}
 
 ## The name, and the present owner
 
-The name came later, from **Margaret of Austria**, the emperor’s daughter who married first Alessandro de' Medici and then Ottavio Farnese, and whom Romans called the Madama.{{c:vmad-name}} Today the house belongs to the Italian state, which uses it to receive heads of state and government.{{c:vmad-now}} There is no public visiting, which is why most Romans have only ever seen it from the road below.
+The name came later, from **Margaret of Austria**, the emperor’s daughter who married first Alessandro de' Medici and then Ottavio Farnese, and whom Romans called the Madama.{{c:vmad-name}} Today the house belongs to the Italian state, which uses it to receive heads of state and government.{{c:vmad-now}} There is no public visiting.

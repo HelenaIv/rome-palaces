@@ -110,7 +110,7 @@ sources: [ral-gianicolo, wp-janiculum, tr-vaticano-q, uen-tempietto, wp-villa-la
 ---
 ## The hill of the god with two faces
 
-The Janiculum is not one of the seven hills. It stands across the Tiber, above Trastevere, and the Romans thought it belonged to **Janus**, the god with two faces who looks forwards and backwards at once.{{c:gia-janus}} It is the best balcony in the city: from the top, the whole of Rome lies spread out in front of you, domes and bell towers to the Alban Hills.{{c:gia-view}}
+The Janiculum is not one of the seven hills. It stands across the Tiber, above Trastevere, and the Romans thought it belonged to **Janus**, the god with two faces who looks forwards and backwards at once.{{c:gia-janus}} It is the best balcony in the city: from the top, the whole of Rome lies spread out in front of you, all its domes and bell towers.{{c:gia-view}}
 
 
 ## Where Peter died, maybe
@@ -125,13 +125,13 @@ Further north, at the convent of **Sant’Onofrio**, the poet **Torquato Tasso**
 
 ## Water for Trastevere
 
-The great white wall of the **Fontanone** was built between 1610 and 1614 to celebrate the reopening of Trajan’s aqueduct by Pope Paul V, whose Borghese dragon and eagle crawl all over it.{{c:gia-paola}} In 1690 another pope replaced its five little basins with the single huge one where Romans now park their scooters.{{c:gia-basin}}
+The great white wall of the **Fontanone** was built between 1610 and 1614 to celebrate the reopening of Trajan’s aqueduct by Pope Paul V, whose Borghese dragon and eagle crawl all over it.{{c:gia-paola}} In 1690 another pope replaced its five little basins with the single huge one that is there today.{{c:gia-basin}}
 
 {{img:colle-gianicolo-p03}}
 
 ## Garibaldi’s last stand
 
-In 1849 Rome declared itself a republic, and France sent an army to put the pope back. **Giuseppe Garibaldi** and his volunteers defended the republic on the Janiculum against the French.{{c:gia-1849}} The hill has been his ever since. His bronze statue on horseback has stood on the summit since 1895,{{c:gia-monument}} his wife **Anita**, who rode beside him, has her own monument, and the avenues are lined with marble busts. The Passeggiata del Gianicolo, the avenue along the top, was laid out in 1884.{{c:gia-passeggiata}}
+In 1849 Rome declared itself a republic, and France sent an army to put the pope back. **Giuseppe Garibaldi** and his volunteers defended the republic on the Janiculum against the French.{{c:gia-1849}} The hill has been his ever since. His bronze statue on horseback has stood on the summit since 1895,{{c:gia-monument}} his wife **Anita** has her own monument, and the avenues are lined with marble busts. The Passeggiata del Gianicolo, the avenue along the top, was laid out in 1884.{{c:gia-passeggiata}}
 
 {{img:colle-gianicolo-p09}}
 

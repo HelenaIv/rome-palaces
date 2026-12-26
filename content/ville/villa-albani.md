@@ -76,15 +76,15 @@ sources: [tr-albani, ft-albani, wp-albani]
 
 ## A collection that needed a building
 
-Alessandro Albani, nephew of Clement XI, bought ancient marble the way other cardinals bought land, and by the 1740s he needed somewhere to put it. **Carlo Marchionni** built the villa on the Via Salaria in the middle of the century, partly to the cardinal’s own ideas, with the dates usually given as 1747 to 1767.{{c:va-built}}{{c:va-collection}}
+Alessandro Albani, nephew of Clement XI, was one of the greatest collectors of ancient sculpture in 18th-century Rome, and he needed somewhere to put it. **Carlo Marchionni** built the villa on the Via Salaria in the middle of the century, partly to the cardinal’s own ideas, with the dates usually given as 1747 to 1767.{{c:va-built}}{{c:va-collection}}
 
 {{img:villa-albani-p02}}
 
-The arrangement of the sculpture was not decoration but argument. **Albani**’s librarian was Johann Joachim Winckelmann, whose writing on Greek art created the discipline of art history, and the villa became the meeting place of a circle that included Nolli the mapmaker and Piranesi.{{c:va-cenacle}}
+**Albani**’s collection was curated by Johann Joachim Winckelmann, and the villa became the meeting place of a circle that included Nolli the mapmaker and Piranesi.{{c:va-cenacle}}
 
 ### The painting that started a style
 
-In 1761 Anton Raphael Mengs painted the **Parnassus** on the gallery ceiling, and it is usually read as the manifesto of Neoclassicism: clear, frontal, Greek in intention, a deliberate rejection of everything Baroque ceilings had been doing for a century.{{c:va-mengs}}
+In 1761 Anton Raphael Mengs painted the **Parnassus** on the gallery ceiling, perhaps the most important painted manifesto of the Neoclassical style, then just being born.{{c:va-mengs}}
 
 
 
@@ -98,4 +98,4 @@ Four years after the purchase, the capitulation that ended the Papal States was 
 
 ## Why you cannot go in
 
-The Torlonia still own it, and the collection inside is described as the most important private holding of ancient art anywhere.{{c:va-today}} The villa is not open to the public, and it is not a museum that happens to be closed; it is a private house that has never stopped being one. Pieces of the collection travel in exhibitions, which is the only way most people will ever see any of it.
+The Torlonia still own it, and the collection inside is described as the most important private holding of ancient art anywhere.{{c:va-today}} The villa is a private house and is not open to visitors.

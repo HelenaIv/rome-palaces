@@ -73,11 +73,11 @@ sources: [vf-storia, lincei-vf, wp-farnesina]
 
 ## A banker who could afford Raphael
 
-**Agostino Chigi** was not a prince, a cardinal or a pope. He was a banker from Siena who handled the money of Julius II, and his fortune rested on a single piece of luck turned into a monopoly: the right to work the alum mines at Tolfa, north of Rome, which supplied the fixative every dyer in Europe needed.{{c:far-money}} With that income he built himself a house across the river from the city, on the Lungara in Trastevere, far enough out to be a retreat and close enough to matter.
+**Agostino Chigi** was not a prince, a cardinal or a pope. He was a banker from Siena who handled the money of Julius II, and his fortune rested on a single piece of luck turned into a monopoly: the right to work the alum mines at Tolfa, near Rome.{{c:far-money}} With that income he built himself a house across the river from the city, on the Lungara in Trastevere.
 
 {{img:farnesina-p02}}
 
-The design came from a fellow Sienese, **Baldassarre Peruzzi**, and the building went up in the first decade of the sixteenth century, with the dates given variously as 1505, 1506 or 1508 for the start.{{c:far-built}} What Peruzzi produced was a new kind of building for Rome: a low, open, two-winged house with a loggia facing the garden, closer to an ancient Roman country house than to the fortified blocks the Roman barons still lived in.
+The design came from a fellow Sienese, **Baldassarre Peruzzi**, and the building went up in the first decade of the sixteenth century, with the dates given variously as 1505, 1506 or 1508 for the start.{{c:far-built}}
 
 ## The rooms that cost more than the house
 
@@ -89,12 +89,12 @@ The design came from a fellow Sienese, **Baldassarre Peruzzi**, and the building
 
 ### The room that pretends the wall is not there
 
-Upstairs, Peruzzi painted the Sala delle Prospettive, where a colonnade opens in the wall and the Rome of the 1510s stretches away behind it.{{c:far-prospettive}} The point of a villa like this was display, and the most expensive thing **Chigi** could display was the illusion of having no walls at all.
+Upstairs, Peruzzi painted the Sala delle Prospettive, where a colonnade opens in the wall and the Rome of the 1510s stretches away behind it.{{c:far-prospettive}}
 
 ## Soldiers in the loggia
 
-Chigi died in 1520, a few days after **Raphael**. Seven years later the imperial troops came over the river, and the Lansquenets camped inside the villa and scratched their marks into the frescoes of the first floor, where they can still be read.{{c:far-sack}}
+In 1527 the imperial troops sacked Rome, and the Lansquenets camped inside the villa and scratched their marks into the frescoes of the first floor.{{c:far-sack}}
 
 {{img:farnesina-p08}}
 
-At the end of the century Cardinal Alessandro Farnese bought the place, and the diminutive name stuck to it: the little **Farnese** house, to tell it apart from the great Palazzo Farnese across the Tiber.{{c:far-farnese}} It now belongs to the Accademia Nazionale dei Lincei, which keeps it open to visitors.{{c:far-lincei}}
+At the end of the century Cardinal Alessandro Farnese bought the place, and the name Farnesina comes from the **Farnese**; before that it was the Villa Chigi.{{c:far-farnese}} It now belongs to the Accademia Nazionale dei Lincei, which keeps it open to visitors.{{c:far-lincei}}

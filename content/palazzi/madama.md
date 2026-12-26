@@ -86,7 +86,7 @@ The site began with a gift. In 1478 the monks of the Farfa abbey gave the land t
 
 ## The woman the palace is named after
 
-Alessandro de’ Medici inherited it in 1534 and was murdered three years later, and the house went to his widow, **Margaret of Austria**, the natural daughter of the emperor Charles V and Duchess of Parma and Piacenza. Romans called her simply the Madama, and the name stayed on the building long after she had gone. She lived here for roughly thirty years in two spells, from 1538 to 1559 and again from 1567 to 1580.{{c:madama-margaret}}
+Alessandro de’ Medici inherited it in 1534 and died three years later, and the house went to his widow, **Margaret of Austria**, the natural daughter of the emperor Charles V and Duchess of Parma and Piacenza. Romans called her simply the Madama, and the name stayed on the building long after she had gone. She lived here for roughly thirty years in two spells, from 1538 to 1559 and again from 1567 to 1580.{{c:madama-margaret}}
 
 
 

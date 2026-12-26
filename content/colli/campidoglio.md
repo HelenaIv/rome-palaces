@@ -165,7 +165,7 @@ On the other side is the cliff named after **Tarpeia**, the girl who let the Sab
 
 In 78 BC the Romans built the **Tabularium**, the state archive, on the slope above the Forum. Government has been working on this spot ever since.{{c:cap-tabularium}} The temple of Jupiter burned in AD 69, when Vespasian’s brother was besieged up here during the civil war.{{c:cap-fire}}
 
-In 1144 the Romans rose against pope and barons and put a **senator** in residence on the hill. From then on it was the seat of the city’s own government.{{c:cap-senate}} On 8 April 1341 it saw a scene out of antiquity: **Petrarch** was crowned with laurel on the Capitol, the first poet crowned on the Capitol since antiquity.{{c:cap-petrarch}}
+In 1144 the Romans rose against pope and barons and put a **senator** in residence on the hill. From then on it was the seat of the city’s own government.{{c:cap-senate}} On 8 April 1341 it saw a scene out of antiquity: **Petrarch** was crowned with laurel here, only the second poet since antiquity to receive that honour.{{c:cap-petrarch}}
 
 Petrarch’s hero was **Cola di Rienzo**, who revived the Roman republic on this hill.{{c:cap-cola}} It ended badly. On 8 October 1354 a crowd turned on him, set fire to the building he was speaking from, and killed him as he tried to slip away in disguise.{{c:cap-cola-death}} His statue now stands on the slope beside the Cordonata.
 
@@ -181,7 +181,7 @@ In 1471 Pope Sixtus IV gave the Roman people a set of ancient bronzes, among the
 
 {{img:colle-campidoglio-p06}}
 
-Then Paul III wanted somewhere decent to receive the emperor **Charles V**, and in 1536 gave the job to **Michelangelo**. He turned the whole hill to face St Peter’s instead of the Forum, designed the gentle ramp of the Cordonata and a new palace to close the square.{{c:cap-michelangelo}} The museums opened to the public in 1734, which makes them one of the **oldest public museums in the world**.{{c:cap-1734}}
+Then Paul III wanted somewhere decent to receive the emperor **Charles V**, and in 1536 gave the job to **Michelangelo**. He redesigned the hilltop, drew the gentle ramp of the Cordonata and a new palace to close the square.{{c:cap-michelangelo}} The museums opened to the public in 1734, which makes them one of the **oldest public museums in the world**.{{c:cap-1734}}
 
 The temple of Jupiter’s last stones went into Palazzo Caffarelli in the 1570s.{{c:cap-caffarelli}} And one evening in October 1764, so he later wrote, a young Englishman called **Edward Gibbon** sat among these ruins listening to friars sing vespers and decided to write the history of Rome’s decline and fall. Historians suspect he polished the memory.{{c:cap-gibbon}}
 

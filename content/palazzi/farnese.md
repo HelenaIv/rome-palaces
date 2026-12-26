@@ -117,7 +117,7 @@ Alessandro Farnese was made a cardinal at 25, in 1493, a rise attributed to his 
 
 ### Four architects in a row
 
-**Antonio da Sangallo the Younger**, a veteran of Bramante’s team at St Peter’s, designed it, and Banister Fletcher called the result the most imposing Italian palace of the 16th century.{{c:farnese-sangallo}} **Michelangelo** took over the top: he finished the third storey with a deep cornice that throws a long shadow down the front, revised the courtyard, and in 1541 redrew the central window, above which hangs the biggest papal coat of arms Rome had yet seen.{{c:farnese-michelangelo}} Vignola then altered it for Ranuccio Farnese, and **Giacomo della Porta** closed the story with a porticoed garden façade toward the Tiber in 1589.{{c:farnese-later-architects}}
+**Antonio da Sangallo the Younger**, a veteran of Bramante’s team at St Peter’s, designed it, and Banister Fletcher called the result the most imposing Italian palace of the 16th century.{{c:farnese-sangallo}} **Michelangelo** took over the top: he finished the third storey with a deep projecting cornice, revised the courtyard, and in 1541 redrew the central window, above which hangs the biggest papal coat of arms Rome had yet seen.{{c:farnese-michelangelo}} Vignola then altered it for Ranuccio Farnese, and **Giacomo della Porta** closed the story with a porticoed garden façade toward the Tiber in 1589.{{c:farnese-later-architects}}
 
 In the piazza outside, two big granite basins from the Baths of Caracalla were turned into fountains, a reuse of ancient Rome in front of the palace.{{c:farnese-fountains}}
 

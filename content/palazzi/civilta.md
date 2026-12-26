@@ -91,7 +91,7 @@ Three architects, **Giovanni Guerrini**, **Ernesto Lapadula** and **Mario Romano
 
 ## Six by nine
 
-The shape is as simple as a dictionary definition: a cube on a base of 51.6 metres a side, 68 metres to the top, with six rows of nine arches cut into each of the four faces.{{c:civilta-shape}} Romans named it the **Square Colosseum**, and the resemblance was intended. A persistent legend reads the grid as a signature, six letters in Benito and nine in Mussolini, which the sources repeat without confirming, and the earlier drawings in any case called for eight rows of thirteen.{{c:civilta-shape}}
+The shape is as simple as a dictionary definition: a cube on a base of 51.6 metres a side, 68 metres to the top, with six rows of nine arches cut into each of the four faces.{{c:civilta-shape}} Romans named it the **Square Colosseum**. A persistent legend reads the grid as a signature, six letters in Benito and nine in Mussolini, which the sources repeat without confirming, and the earlier drawings in any case called for eight rows of thirteen.{{c:civilta-shape}}
 
 {{img:civilta-p04}}
 
@@ -105,7 +105,7 @@ Around the top of all four sides runs a line from a speech of October 1935, call
 
 ## Empty, then a fashion house
 
-After the war the building opened to the public in 1953 for an agricultural exhibition, then slid into disuse, and was closed for restoration from 2003 to 2008.{{c:civilta-later}} **Fendi**, by then part of LVMH, took a fifteen-year lease from **EUR S.p.A.**, paid for the restoration of a palace empty for more than forty years, and inaugurated its headquarters here in October 2015.{{c:civilta-fendi}}
+After the war the building opened to the public in 1953 for an agricultural exhibition, then slid into disuse, and was closed for restoration from 2003 to 2008.{{c:civilta-later}} **Fendi**, by then part of LVMH, took a fifteen-year lease from **EUR S.p.A.**, supported the restoration of a palace empty for more than forty years, and inaugurated its headquarters here in October 2015.{{c:civilta-fendi}}
 
 {{img:civilta-p03}}
 

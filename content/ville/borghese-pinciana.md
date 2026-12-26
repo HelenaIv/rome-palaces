@@ -74,27 +74,23 @@ sources: [gb-villa, wp-borghese-pinciana]
 
 ## A house built around a collection
 
-Most villas are built first and filled afterwards. This one was planned the other way round. **Scipione Borghese**, made a cardinal within months of his uncle’s election as Paul V, was collecting sculpture and painting on a scale that needed a building of its own, and he sketched out what he wanted himself.{{c:bor-scipione}}{{c:bor-vasanzio}} **Flaminio Ponzio** began the work in 1607 and ran it until his death in 1613, when his assistant **Giovanni Vasanzio**, the Fleming Jan van Santen, took over and designed the front.{{c:bor-built}}{{c:bor-vasanzio}}
+Most villas are built first and filled afterwards. This one was planned the other way round. **Scipione Borghese**, cardinal and nephew of Pope Paul V, was collecting sculpture and painting on a scale that needed a building of its own, and he sketched out what he wanted himself.{{c:bor-scipione}}{{c:bor-vasanzio}} **Flaminio Ponzio** began the work in 1607 and ran it until his death in 1613, when his assistant **Giovanni Vasanzio**, the Fleming Jan van Santen, took over and designed the front.{{c:bor-built}}{{c:bor-vasanzio}}
 
 
 
 {{img:borghese-pinciana-p04}}
 
-### A façade made of older buildings
+## A façade made of older buildings
 
 That front was not decorated so much as encrusted: ancient reliefs and busts set into the wall, some of them spolia from the Arch of Claudius that had stood on the Via Flaminia, with a two-storey hall behind it that the household called simply the Salone.{{c:bor-spolia}} The aviary followed in 1617, the gardens in 1620.{{c:bor-aviary}} **Canova**, who knew what he was looking at, called it the most beautiful villa in the world.{{c:bor-canova}}
 
 ## What the family lost, and what stayed
 
-The collection did not survive intact. In 1807 a large body of classical sculpture went to the Louvre in a sale made under duress, which is why some of the finest **Borghese** marbles are in Paris.{{c:bor-louvre}} What remained was enough: the state bought villa and collection together, and the Galleria Borghese opened in 1903 in twenty rooms over two floors.{{c:bor-gallery}}
+The collection did not survive intact. In 1807 a large body of classical sculpture went to the Louvre in a sale made under duress, which is why some of the finest **Borghese** marbles are in Paris.{{c:bor-louvre}} What remained was enough, and the Galleria Borghese opened in 1903 in twenty rooms over two floors.{{c:bor-gallery}}
 
 
 
 {{img:borghese-pinciana-p03}}
-
-## Going
-
-Booking is not a formality here. Entry is in timed slots of two hours, and the slots sell out well in advance, so the villa is one of the few places in Rome you cannot simply turn up to.
 
 {{img:borghese-pinciana-p08}}
 

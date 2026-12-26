@@ -78,7 +78,7 @@ sources: [wp-villa-torlonia, mvt-torlonia, tr-torlonia-musei]
 
 ## New money on the Nomentana
 
-The Torlonia were bankers, and they bought their way into the Roman nobility within two generations. The land on the Via Nomentana had been **Pamphilj** farm country, orchards and vines, until Giovanni Torlonia hired **Giuseppe Valadier** in 1806 to turn it into something that could stand beside the villas of families who had been princes for three hundred years: a Casino Nobile, a Casino dei Principi, stables.{{c:vt-valadier}}
+The land on the Via Nomentana had been **Pamphilj** farmland until the banker Giovanni Torlonia hired **Giuseppe Valadier** in 1806 to turn it into a residence to match the princely villas of Rome: a Casino Nobile, a Casino dei Principi, stables.{{c:vt-valadier}}
 
 {{img:villa-torlonia-p01}}
 
@@ -86,7 +86,7 @@ What went in between the buildings mattered as much. Winding avenues, small lake
 
 ### The house of the owls
 
-The Swiss hut is the one people remember. Jappelli designed it in 1839 as a rustic cabin, and in the early twentieth century it was rebuilt into something else entirely: a small eclectic villa covered in owls, with polychrome glass made in Cesare Picchiarini’s workshop between 1910 and 1925.{{c:vt-civette}} It is now a museum of stained glass, and the strangest interior in this guide.
+The Swiss hut is the one people remember. Jappelli designed it in 1839 as a rustic cabin, and in the early twentieth century it was rebuilt into something else entirely: a small eclectic villa covered in owls, with polychrome glass made in Cesare Picchiarini’s workshop between 1910 and 1925.{{c:vt-civette}} It is now a museum of stained glass.{{c:vt-museums}}
 
 
 

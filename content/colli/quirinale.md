@@ -136,13 +136,13 @@ In the 1570s Pope Gregory XIII visited Cardinal d’Este’s vineyard on the hil
 
 ### The night Napoleon took the pope
 
-The palace’s most dramatic night came on 6 July 1809. Pius VII had excommunicated everyone behind Napoleon’s seizure of his states. At about two in the morning French troops under **General Radet** climbed the garden walls with **ladders, axes and locksmiths**. Some of the ladders snapped and woke the guard. They broke through to the pope’s rooms anyway, and Pius VII was driven out of Rome to five years of captivity.{{c:qui-radet}}
+The palace’s most dramatic night came on 6 July 1809. Pius VII had excommunicated everyone behind Napoleon’s seizure of his states. In the early hours French troops under **General Radet** climbed the garden walls on **ladders**. Some of the ladders snapped and woke the guard. They broke through to the pope’s rooms anyway, and Pius VII was driven out of Rome to five years of captivity.{{c:qui-radet}}
 
 ### The keys that were never handed over
 
 In 1870 it was Italy’s turn. Rome fell to the Italian army, and the government asked **Pius IX** for the keys of the Quirinal. He reportedly told them to break the door down if they liked. They sent for **a locksmith**.{{c:qui-locksmith}} The palace became the home of Italy’s kings, and today it is the residence of the **President of the Republic**.{{c:qui-royal}}
 
-## Bernini and Borromini, three hundred metres apart
+## Bernini and Borromini on one street
 
 Walk down Via del Quirinale and the two great rivals of the Roman Baroque face off. **Bernini’s Sant’Andrea al Quirinale**, built 1658 to 1670, is an oval of gold and pink marble that was the court church of the Italian kings.{{c:qui-andrea}}
 

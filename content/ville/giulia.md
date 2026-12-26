@@ -67,7 +67,7 @@ sources: [wp-villa-giulia]
 
 ## A pope with a short reign and a long garden
 
-**Julius III** had five years as pope and spent a good part of them here. The ground was a family vineyard called the Vigna Vecchia, outside the Porta del Popolo on the slopes of Monte Parioli, and between 1551 and 1553 it became the most elegant small villa in Rome.{{c:giu-built}} He came out to it often by boat, up the Tiber from the city, through three vineyards that ran down to the water.{{c:giu-boat}}
+**Julius III** wanted a place of repose on the edge of the city. The ground was a family vineyard called the Vigna Vecchia, outside the Porta del Popolo on the slopes of Monte Parioli, and between 1551 and 1553 it became a villa suburbana.{{c:giu-built}} He came out to it often by boat, up the Tiber from the city, through three vineyards that ran down to the water.{{c:giu-boat}}
 
 ### Three architects and a change of plan
 
@@ -79,7 +79,7 @@ The scheme is reported to have been conceived by Vasari in consultation with Mic
 
 ## The trick of the sunken court
 
-What makes the building worth the walk is not the façade. The casino is a modest U-shaped block; behind it a walled garden court runs back to a loggia, and beyond the loggia the ground drops away into a nymphaeum sunk below the level of the garden, water at the bottom, caryatids holding up the balcony above.{{c:giu-shape}} You do not see it until you are standing over it. For a visitor in the 1550s, used to villas that showed everything at once, that was the point.
+What makes the building worth the walk is not the façade. The casino is a modest U-shaped block; behind it a walled garden court runs back to a loggia, and beyond the loggia the ground drops away into a nymphaeum sunk below the level of the garden, in the ancient manner.{{c:giu-shape}}
 
 
 
@@ -87,7 +87,7 @@ What makes the building worth the walk is not the façade. The casino is a modes
 
 ## The Etruscans move in
 
-**Julius III** died in March 1555 with the work not quite done, and Ammannati stayed two more months to finish what he could.{{c:giu-death}} The building is now the Museo Nazionale Etrusco, which means the Etruscans, who were here long before any of this, ended up living in a pope’s garden house.{{c:giu-museum}} The **Sarcophagus of the Spouses**, the couple reclining together on their own coffin, is in the room beyond the courtyard, and it is worth the visit on its own.
+**Julius III** died in March 1555 with the work not quite done, and Ammannati stayed two more months to finish what he could.{{c:giu-death}} The building is now the Museo Nazionale Etrusco, a collection of Etruscan art in a building counted among the most delicate examples of Mannerist architecture.{{c:giu-museum}}
 
 {{img:giulia-p06}}
 

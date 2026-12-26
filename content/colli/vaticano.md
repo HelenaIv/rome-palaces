@@ -99,14 +99,14 @@ claims:
       - { source: wp-vatican-obelisk, locator: "Relocation" }
 sources: [wp-vatican-hill, wp-circus-nero, cia-vatican, wp-st-peters, wp-vatican-necropolis, vs-through-time, wp-tacitus-jesus, wp-vatican-obelisk]
 ---
-## A swamp outside the city
+## A field outside the city
 
-The **Ager Vaticanus** was the low, damp land on the wrong side of the Tiber, outside the walls, with a modest hill behind it.{{c:vat-ager}} It was a place for villas, for gardens and, because Roman law forbade burials inside the city, for **tombs along the roads**.{{c:vat-peter}}
+The **Ager Vaticanus** was the plain on the far side of the Tiber, outside the walls, with a modest hill behind it.{{c:vat-ager}} It was a place for villas, for gardens and, because Roman law forbade burials inside the city, for **tombs along the roads**.{{c:vat-peter}}
 
 
 ## Nero’s circus
 
-**Caligula** built a private racetrack here, later known as the **Circus of Nero**, and set up an Egyptian obelisk in the middle of it.{{c:vat-circus}}{{c:vat-obelisk}} After the great fire of 64, Nero needed someone to blame. **Tacitus** describes what happened next in a few terrible lines: the Christians were sewn into animal skins and torn apart by dogs, nailed to crosses, or **burned as torches to light the night**, while Nero opened his gardens for the show and gave games in his circus.{{c:vat-tacitus}}
+**Caligula** built a racetrack here, later known as the **Circus of Nero**, and set up an Egyptian obelisk in the middle of it.{{c:vat-circus}}{{c:vat-obelisk}} After the great fire of 64, Nero needed someone to blame. **Tacitus** describes what happened next in a few terrible lines: the Christians were covered with animal skins and torn apart by dogs, nailed to crosses, or **burned as torches to light the night**, while Nero opened his gardens for the show and gave games in his circus.{{c:vat-tacitus}}
 
 By tradition **St Peter** was among them, crucified in the circus and buried in the cemetery beside it.{{c:vat-peter}}
 
@@ -124,7 +124,7 @@ The obelisk Caligula had brought from Egypt was still standing beside the old ba
 
 {{img:colle-vaticano-p03}}
 
-Bernini then wrapped the obelisk in his colonnade, built between 1658 and 1667, two arms reaching out to embrace the world.{{c:vat-square}}
+Bernini then wrapped the obelisk in his colonnade, built between 1658 and 1667.{{c:vat-square}}
 
 ## Under the floor
 

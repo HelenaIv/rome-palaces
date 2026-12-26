@@ -81,7 +81,7 @@ sources: [wp-capitoline, wp-campidoglio, mc-senatorio, uw-campidoglio]
 
 ## A gift that started a museum
 
-The Capitoline collection has a birthday, and it is older than most museums in Europe. In 1471 Sixtus IV handed the Roman people a set of ancient bronzes that had been kept at the Lateran, the **she-wolf** among them, and the inscription in the palace does not call it a gift but a restitution, as though the city were getting back what had always been its own.{{c:capitolini-1471}}
+The Capitoline collection has a birthday. In 1471 Sixtus IV handed the Roman people a set of ancient bronzes that had been kept at the Lateran, the **she-wolf** among them, and the inscription in the palace does not call it a gift but a restitution, as though the city were getting back what had always been its own.{{c:capitolini-1471}}
 
 {{img:capitolini-p05}}
 

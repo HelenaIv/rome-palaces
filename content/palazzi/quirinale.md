@@ -102,7 +102,7 @@ Rome’s popes had a problem that money could not fix: the city by the river was
 
 ### Four architects and a long sleeve
 
-**Ottaviano Mascherino** began it, **Domenico Fontana** gave it its façade, **Carlo Maderno** built the Great Chapel and worked with Borromini on a bell tower, and **Ferdinando Fuga** later added the Coffee House in the garden.{{c:quirinale-architects}} The result is less a single building than a small town: 110,500 square metres, 1,200 rooms and four hectares of garden, which makes the grounds of the Élysée Palace look like a courtyard.{{c:quirinale-size}} Along Via del Quirinale runs the Manica Lunga, the “long sleeve”, whose imperial apartments were fitted out for two visits by Kaiser Wilhelm II and now house visiting heads of state, while the president himself works at the far end of it.{{c:quirinale-manica}}
+**Ottaviano Mascherino** began it, **Domenico Fontana** gave it its façade, **Carlo Maderno** built the Great Chapel and worked with Borromini on a bell tower, and **Ferdinando Fuga** later added the Coffee House in the garden.{{c:quirinale-architects}} The result is less a single building than a small town: 110,500 square metres, 1,200 rooms and four hectares of garden, against one and a half at the Élysée Palace.{{c:quirinale-size}} Along Via del Quirinale runs the Manica Lunga, the “long sleeve”, whose imperial apartments were fitted out for two visits by Kaiser Wilhelm II and now house visiting heads of state, while the president himself works at the far end of it.{{c:quirinale-manica}}
 
 ## Popes, kings, presidents
 

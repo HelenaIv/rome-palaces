@@ -1007,3 +1007,8 @@ body.colli .backing{margin-top:40px}
 body.colli .prose strong{color:var(--night)}
 @media (min-width:1000px){.prose .artwork.photo:not(.wide){float:right;width:46%;margin:6px 0 18px 28px}}
 .prose h2,.prose h3{clear:both}
+
+/* language switch */
+.lang-sw{order:3;margin-left:auto;display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:32px;padding:0 10px;border:1.5px solid currentColor;border-radius:999px;font:600 13px/1 Figtree,system-ui,sans-serif;letter-spacing:.06em;text-decoration:none;color:inherit;opacity:.85}
+.lang-sw:hover{opacity:1}
+@media (min-width:1000px){.lang-sw{order:9;margin-left:14px}}

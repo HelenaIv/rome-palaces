@@ -1,3 +1,15 @@
+/* Ukrainian words for the few strings the script writes itself */
+var UKW = {
+  ' of ': ' з ', ' places': ' місць', 'Open the story': 'Читати історію', 'Close': 'Закрити',
+  'Not open': 'Закрито для відвідин', 'Open to the public': 'Відкрито для відвідувачів',
+  'Families and owners': 'Родини та власники', 'Architects': 'Архітектори', 'One palazzo': 'Один палац',
+  ' palazzi': ' палаців', 'Photo viewer': 'Перегляд фото', 'Previous photo': 'Попереднє фото',
+  'Next photo': 'Наступне фото', 'Palazzo': 'Палац', 'Villa': 'Вілла', 'Castle': 'Замок',
+  'Historic house': 'Історичний будинок', 'Place': 'Місце', ' · added by you': ' · додано вами', 'Edit': 'Змінити',
+  'Remove': 'Прибрати', 'kept ': 'зберігається ще ', ' more': '', ' day': ' дн.', ' days': ' дн.',
+  ' place': ' місце', ' on your list': ' у вашому списку'
+};
+function T(s) { return document.documentElement.lang === 'uk' && UKW.hasOwnProperty(s) ? UKW[s] : s; }
 (function () {
   'use strict';
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -74,7 +86,7 @@
         c.hidden = !v;
         if (v) { shown++; ids[c.dataset.id] = 1; c.classList.add('in'); }
       });
-      $('#count').textContent = shown + ' of ' + cards.length + ' places';
+      $('#count').textContent = shown + T(' of ') + cards.length + T(' places');
       var fs = $('#fshow'); if (fs) fs.textContent = shown;
       $('#empty').hidden = shown !== 0;
       $$('.map .mk').forEach(function (m) {
@@ -177,14 +189,14 @@
       $$('.mk', svg).forEach(function (x) { x.classList.toggle('pick', x === m); });
       var closed = m.getAttribute('data-access') !== 'open';
       card.innerHTML =
-        '<button type="button" class="pin-x" aria-label="Close">\u00d7</button>' +
+        '<button type="button" class="pin-x" aria-label="' + T('Close') + '">\u00d7</button>' +
         '<h4><span class="pin-n' + (closed ? ' closed' : '') + '">' + m.getAttribute('data-n') + '</span>' +
         esc(m.getAttribute('data-title')) + '</h4>' +
         '<p class="pin-where">' + esc(m.getAttribute('data-area')) + '</p>' +
         '<p class="tags"><span class="tag ' + (closed ? 'closed' : 'open') + '">' +
-        (closed ? 'Not open' : 'Open to the public') + '</span><span class="tag">' +
+        (closed ? T('Not open') : T('Open to the public')) + '</span><span class="tag">' +
         esc(m.getAttribute('data-visit')) + '</span></p>' +
-        '<a class="btn" href="' + m.getAttribute('href') + '">Open the story</a>';
+        '<a class="btn" href="' + m.getAttribute('href') + '">' + T('Open the story') + '</a>';
       card.hidden = false;
       $('.pin-x', card).addEventListener('click', clearPick);
       var r = svg.getBoundingClientRect(), c = card.getBoundingClientRect();
@@ -334,14 +346,14 @@
     }
     function openCard(key) {
       if (!relCard) return;
-      var j = joined(key), html = '<button type="button" class="pin-x" aria-label="Close">\u00d7</button>' +
+      var j = joined(key), html = '<button type="button" class="pin-x" aria-label="' + T('Close') + '">\u00d7</button>' +
         '<h4>' + esc(label[key] || '') + '</h4>';
       if (key.charAt(0) === 'p') {
-        if (j.fams.length) html += '<h5>Families and owners</h5>' + chips(j.fams);
-        if (j.archs.length) html += '<h5>Architects</h5>' + chips(j.archs);
-        if (link[key]) html += '<a class="btn" href="' + link[key] + '">Open the story</a>';
+        if (j.fams.length) html += '<h5>' + T('Families and owners') + '</h5>' + chips(j.fams);
+        if (j.archs.length) html += '<h5>' + T('Architects') + '</h5>' + chips(j.archs);
+        if (link[key]) html += '<a class="btn" href="' + link[key] + '">' + T('Open the story') + '</a>';
       } else {
-        html += '<h5>' + (j.pals.length === 1 ? 'One palazzo' : j.pals.length + ' palazzi') + '</h5>' + chips(j.pals);
+        html += '<h5>' + (j.pals.length === 1 ? T('One palazzo') : j.pals.length + T(' palazzi')) + '</h5>' + chips(j.pals);
       }
       relCard.innerHTML = html;
       relCard.hidden = false;
@@ -415,12 +427,12 @@
     box.className = 'lightbox';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
-    box.setAttribute('aria-label', 'Photo viewer');
+    box.setAttribute('aria-label', T('Photo viewer'));
     box.hidden = true;
-    box.innerHTML = '<button class="lb-close" aria-label="Close">&times;</button>' +
-      '<button class="lb-nav lb-prev" aria-label="Previous photo">&#8249;</button>' +
+    box.innerHTML = '<button class="lb-close" aria-label="' + T('Close') + '">&times;</button>' +
+      '<button class="lb-nav lb-prev" aria-label="' + T('Previous photo') + '">&#8249;</button>' +
       '<figure><img alt=""><figcaption></figcaption></figure>' +
-      '<button class="lb-nav lb-next" aria-label="Next photo">&#8250;</button>';
+      '<button class="lb-nav lb-next" aria-label="' + T('Next photo') + '">&#8250;</button>';
     document.body.appendChild(box);
     var img = box.querySelector('img'), cap = box.querySelector('figcaption'), cur = 0, last = null;
     function show(i) {
@@ -508,7 +520,7 @@
     });
   }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
-  function daysLeft(t) { var n = Math.max(0, Math.ceil((t + MS - Date.now()) / 864e5)); return n + ' day' + (n === 1 ? '' : 's'); }
+  function daysLeft(t) { var n = Math.max(0, Math.ceil((t + MS - Date.now()) / 864e5)); return n + (n === 1 ? T(' day') : T(' days')); }
 
   // hearts everywhere + the count in the menu
   function sync() {
@@ -543,7 +555,7 @@
   if (!grid) return;
   var cat = {};
   try { cat = JSON.parse(document.getElementById('catalogue').textContent); } catch (e) {}
-  var KINDS = { palazzo: 'Palazzo', villa: 'Villa', castle: 'Castle', house: 'Historic house' };
+  var KINDS = { palazzo: T('Palazzo'), villa: T('Villa'), castle: T('Castle'), house: T('Historic house') };
 
   function item(o) {
     var img = o.img ? '<img src="' + esc(o.img) + '" alt="" loading="lazy" onerror="this.remove()">' : '';
@@ -551,13 +563,13 @@
     var title = o.href ? '<a href="' + esc(o.href) + '">' + esc(o.title) + '</a>' : esc(o.title);
     return '<article class="li-card' + (o.own ? ' own' : '') + '">' + link +
       '<div class="li-body"><p class="li-kind"><span class="dot ' + (o.open ? 'open' : 'closed') + '"></span>' +
-      esc(o.kind) + (o.own ? ' · added by you' : '') + '</p><h3>' + title + '</h3>' +
+      esc(o.kind) + (o.own ? T(' · added by you') : '') + '</p><h3>' + title + '</h3>' +
       (o.text ? '<p class="li-sum">' + esc(o.text) + '</p>' : '') +
       (o.area ? '<p class="li-meta">' + esc(o.area) + '</p>' : '') +
       '<p class="li-actions"><a class="linkish" href="' + esc(o.maps) + '" target="_blank" rel="noopener">Google Maps</a>' +
-      (o.own ? ' · <button type="button" class="linkish" data-edit="' + esc(o.id) + '">Edit</button>' : '') +
-      ' · <button type="button" class="linkish" data-del="' + esc(o.id) + '">Remove</button>' +
-      ' <span class="li-keep">kept ' + daysLeft(o.saved) + ' more</span></p></div></article>';
+      (o.own ? ' · <button type="button" class="linkish" data-edit="' + esc(o.id) + '">' + T('Edit') + '</button>' : '') +
+      ' · <button type="button" class="linkish" data-del="' + esc(o.id) + '">' + T('Remove') + '</button>' +
+      ' <span class="li-keep">' + T('kept ') + daysLeft(o.saved) + T(' more') + '</span></p></div></article>';
   }
   function paint() {
     var d = read(), rows = [];
@@ -567,7 +579,7 @@
                   maps: c.m, saved: r.saved });
     });
     d.own.forEach(function (p) {
-      rows.push({ id: p.id, own: true, title: p.title, kind: KINDS[p.kind] || 'Place', img: safeUrl(p.photo),
+      rows.push({ id: p.id, own: true, title: p.title, kind: KINDS[p.kind] || T('Place'), img: safeUrl(p.photo),
                   area: [p.address, p.era, p.style].filter(Boolean).join(' · '), open: p.access === 'open',
                   text: p.note, saved: p.saved,
                   maps: 'https://www.google.com/maps/search/?api=1&query=' +
@@ -576,7 +588,7 @@
     grid.innerHTML = rows.map(item).join('');
     document.getElementById('list-empty').hidden = rows.length > 0;
     var c = document.getElementById('list-count');
-    c.textContent = rows.length ? rows.length + (rows.length === 1 ? ' place' : ' places') + ' on your list' : '';
+    c.textContent = rows.length ? rows.length + (rows.length === 1 ? T(' place') : T(' places')) + T(' on your list') : '';
     sync();
   }
   window.__paintList = paint;

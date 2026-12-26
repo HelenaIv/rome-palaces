@@ -104,7 +104,7 @@ The long front hides something older. San Lorenzo in Damaso, the cardinal’s ow
 
 ## Confiscated, frescoed, and still Vatican ground
 
-**Riario** barely got to enjoy it. In 1517 Leo X seized the newly finished palace on suspicion that its owner had plotted to poison him, and handed it to his cousin Cardinal Giulio de’ Medici, the Vice-Chancellor, whose office gave the building the name it still has.{{c:cancelleria-seizure}} Thirty years later **Vasari** frescoed the Salone d’Onore in a hundred days, earning both the room’s nickname and Michelangelo’s two-word review.{{c:cancelleria-vasari}}
+**Riario** barely got to enjoy it. In 1517 Leo X seized the newly finished palace on suspicion that its owner had plotted to have him killed, and handed it to his cousin Cardinal Giulio de’ Medici, the Vice-Chancellor, whose office gave the building the name it still has.{{c:cancelleria-seizure}} Thirty years later **Vasari** frescoed the Salone d’Onore in a hundred days, earning both the room’s nickname and Michelangelo’s two-word review.{{c:cancelleria-vasari}}
 
 {{img:cancelleria-p02}}
 

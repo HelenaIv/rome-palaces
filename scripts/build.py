@@ -18,6 +18,7 @@ from rome import (ACCESS, CERTAINTY, COLLI, HILL_STATUS, MARKER, ROOT, STATUS, V
                   load_photos, load_sources, validate)
 
 DIST = ROOT / "dist"
+LT = lambda x: x  # translator for JSON data, set per language in build_site
 SITE = ROOT / "site"
 TITLE = "Palazzi of Rome"
 
@@ -85,7 +86,7 @@ def page(title, body, root="", current="", description="", cls=""):
 <body class="{cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a href="{root}index.html" class="brand" aria-label="Palazzi of Rome, home">{art.logo()}<span class="brand-name">Palazzi<small>of Rome</small></span></a>
-  <nav id="main-nav" class="main-nav" aria-label="Main navigation"><button type="button" class="nav-close" aria-label="Close menu">&times;</button>{links}</nav>
+  <!--LANG--><nav id="main-nav" class="main-nav" aria-label="Main navigation"><button type="button" class="nav-close" aria-label="Close menu">&times;</button>{links}</nav>
 </header>
 <main id="main" tabindex="-1">
 {body}
@@ -392,7 +393,7 @@ def render_entry(e, entries, mp, sources):
         return f'<sup class="cite"><a href="#claim-{cid}" title="Evidence {n}">{n}</a></sup>'
 
     schema_html = ""
-    sp = load_schemas()["schemas"].get(e["id"])
+    sp = LT(load_schemas())["schemas"].get(e["id"])
     if sp:
         items = "".join(
             f'<li{"" if k.get("n") else " class=plain"}>{("<b>" + str(k["n"]) + "</b>") if k.get("n") else "<b>·</b>"}'
@@ -1156,7 +1157,7 @@ def render_dynasty(d, dyns, entries, sources):
 
 
 def build_anatomy(sources):
-    an = load_anatomy()
+    an = LT(load_anatomy())
     steps = an["steps"]
     btns = "".join(
         f'<button type="button" class="step{" on" if i == 0 else ""}" data-step="{i}"><b>{i+1}</b><span>{esc(s["label"])}</span></button>'
@@ -1255,44 +1256,71 @@ def build_method():
     return page(f"How it works – {TITLE}", body, current="method")
 
 
-def main():
+def build_site(lang="en"):
+    """Render the whole site. English goes to dist/, Ukrainian to dist/uk/."""
+    global DIST
+    import i18n
+    uk = lang == "uk"
+    T = i18n.deep if uk else (lambda x: x)
+    global LT, ACCESS, CERTAINTY, HILL_STATUS, STATUS, VISIT
+    LT = T
+    if uk:
+        ACCESS, CERTAINTY, HILL_STATUS, STATUS = (T(dict(x)) for x in (ACCESS, CERTAINTY, HILL_STATUS, STATUS))
+        VISIT = T(VISIT) if isinstance(VISIT, (dict, list)) else VISIT
+        for nm in ("KIND_WORD", "HILL_ERAS"):
+            if hasattr(art, nm):
+                setattr(art, nm, T(getattr(art, nm)))
     entries, errors, warnings = validate()
-    for w in warnings:
-        print("warning:", w)
-    if errors:
-        for e in errors:
-            print("ERROR:", e)
-        sys.exit(1)
+    if not uk:
+        for w in warnings:
+            print("warning:", w)
+        if errors:
+            for e in errors:
+                print("ERROR:", e)
+            sys.exit(1)
+    if uk:
+        entries = [i18n.entry(e, "palazzi") for e in entries]
     sources, meta = load_sources()
-    mp = load_map()
-    dynasties = load_dynasties()
+    mp = T(load_map())
+    dynasties = T(load_dynasties())
+    for reg in (ALLPH, ARTWORKS, PHOTOS, PORTRAITS, ARMS, DYN_BY_NAME):
+        reg.clear()
     for ph in load_photos()["photos"]:
+        ph = T(ph)
         ALLPH[ph["id"]] = ph
         if ph.get("kind") == "artwork":
             ARTWORKS[ph["id"]] = ph
         else:
             PHOTOS.setdefault(ph["palazzo"], []).append(ph)
+    for d in load_dynasties():
+        for nm in [d["name"]] + d["name"].replace(" and ", "|").split("|"):
+            DYN_BY_NAME.setdefault(nm.strip(), d["id"])
     for d in dynasties:
         for nm in [d["name"]] + d["name"].replace(" and ", "|").split("|"):
             DYN_BY_NAME.setdefault(nm.strip(), d["id"])
     DYN_BY_NAME.update({"Pamphilj": "pamphilj", "Doria": "pamphilj", "Capodiferro": "spada",
                         "Imperiali": "bonelli", "Valentini": "bonelli", "Peretti": "peretti",
                         "Medici": "medici", "Riario": "riario"})
-    pics = load_pictures()
+    pics = T(load_pictures())
     PORTRAITS.update({x["id"]: x for x in pics.get("portraits", [])})
     ARMS.update({x["family"]: x for x in pics.get("arms", [])})
     entries.sort(key=lambda e: e["title"].lower())
 
-    if DIST.exists():
-        shutil.rmtree(DIST)
+    base = ROOT / "dist"
+    DIST = base / "uk" if uk else base
+    if not uk and base.exists():
+        shutil.rmtree(base)
     (DIST / "palazzi").mkdir(parents=True)
     (DIST / "assets").mkdir()
     for f in SITE.iterdir():
         shutil.copy(f, DIST / "assets" / f.name)
-    (DIST / ".nojekyll").write_text("", encoding="utf-8")
+    if not uk:
+        (DIST / ".nojekyll").write_text("", encoding="utf-8")
     (DIST / "assets" / "favicon.svg").write_text(art.FAVICON, encoding="utf-8")
 
     ville = sorted(load_entries(VILLE), key=lambda x: x["title"].lower()) if VILLE.exists() else []
+    if uk:
+        ville = [i18n.entry(v, "ville") for v in ville]
     (DIST / "index.html").write_text(build_index(entries, mp, ville), encoding="utf-8")
     (DIST / "families.html").write_text(build_families(entries), encoding="utf-8")
     (DIST / "dynasties.html").write_text(build_dynasty_index(dynasties, entries), encoding="utf-8")
@@ -1306,6 +1334,8 @@ def main():
         for v in ville:
             (DIST / "ville" / f'{v["id"]}.html').write_text(render_villa(v, ville, sources, mp), encoding="utf-8")
     hills = sorted(load_entries(COLLI), key=lambda h: h["order"]) if COLLI.exists() else []
+    if uk:
+        hills = [i18n.entry(h, "colli") for h in hills]
     if hills:
         hrefs = {f'palazzi/{e["id"]}.html' for e in entries} | {f'ville/{v["id"]}.html' for v in ville}
         (DIST / "colli.html").write_text(build_colli_index(hills, mp), encoding="utf-8")
@@ -1318,7 +1348,23 @@ def main():
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")
     for e in entries:
         (DIST / "palazzi" / f'{e["id"]}.html').write_text(render_entry(e, entries, mp, sources), encoding="utf-8")
-    print(f"Built {len(entries)} entries, {len(ville)} villas, {len(hills)} hills and {len(sources)} sources into {DIST}")
+    left = {}
+    for f in DIST.rglob("*.html"):
+        rel = f.relative_to(DIST).as_posix()
+        if uk is False and rel.startswith("uk/"):
+            continue
+        for t in i18n.postprocess(f, rel, lang):
+            left[t] = left.get(t, 0) + 1
+    if uk:
+        (ROOT / "dist" / "uk-leftovers.json").write_text(
+            json.dumps(sorted(left.items(), key=lambda x: -x[1]), ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"Built {lang}: {len(entries)} entries, {len(ville)} villas, {len(hills)} hills and {len(sources)} sources into {DIST}"
+          + (f"; {len(left)} English strings left" if uk else ""))
+
+
+def main():
+    build_site("en")
+    build_site("uk")
 
 
 if __name__ == "__main__":

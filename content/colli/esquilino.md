@@ -99,7 +99,7 @@ sources: [wp-esquiline, wp-maecenas-gardens, wp-campus-esquilinus, penn-domus, m
 ---
 ## From a field of bones to a garden
 
-The Esquiline spreads out in three spurs: the Cispian, the Oppian and the Fagutal.{{c:esq-spurs}} For most of the Republic its eastern end, outside the walls, was the place Rome preferred not to think about: a **pauper’s cemetery of open pits**, where the bodies of executed criminals were left for the birds.{{c:esq-necropolis}}
+The Esquiline spreads out in three spurs: the Cispian, the Oppian and the Fagutal.{{c:esq-spurs}} For most of the Republic its eastern end, outside the walls, was the place Rome preferred not to think about: a **pauper’s cemetery of open pits**, where the bodies of executed criminals were also left.{{c:esq-necropolis}}
 
 Then **Maecenas**, Augustus’s friend and the patron of Virgil and Horace, buried the whole thing under six to eight metres of earth and planted a garden on top. **Horace** wrote that you could now live on a healthy Esquiline where people had once looked out over ground **white with bones**.{{c:esq-horace}} The gardens had terraces and libraries, and when Maecenas died he left them to Augustus.{{c:esq-maecenas}} Nero later joined them to his palace, and Romans whispered that he had **watched Rome burn** from Maecenas’s tower.{{c:esq-tower}}
 
@@ -114,7 +114,7 @@ Fourteen centuries later, a young Roman **fell through a crack in the hillside**
 
 ### The statue in the vineyard
 
-In February 1506 a man digging in his vineyard on the Oppian hit marble. It was the **Laocoön**, the priest of Troy and his sons strangled by sea serpents. The pope sent his architect **Giuliano da Sangallo** and a young **Michelangelo** to look at it the same day, and bought it within weeks. The farmer got a pension: the customs takings of one of Rome’s gates.{{c:esq-laocoon}}
+In February 1506 a man digging in his vineyard on the Oppian hit marble. It was the **Laocoön**, the priest of Troy and his sons strangled by sea serpents. The pope sent his architect **Giuliano da Sangallo** and a young **Michelangelo** to look at it at once, and bought it within weeks. The farmer got a pension: the customs takings of one of Rome’s gates.{{c:esq-laocoon}}
 
 {{img:colle-esquilino-p02}}
 
@@ -128,6 +128,6 @@ The real church was built under Sixtus III in the 430s, the largest in 5th-centu
 
 ### The magic door
 
-Down in the gardens of **Piazza Vittorio** there is a strange stone doorway covered in alchemical symbols. It is the last gate of a 17th-century villa. The marquis who owned it told this story: a pilgrim spent a night in his garden looking for a herb that made gold, and in the morning **walked through a door and vanished**, leaving gold flakes and a paper of riddles. The marquis carved the riddles on his gates. Two squat statues of the Egyptian god **Bes** have stood guard since 1888.{{c:esq-door}}
+Down in the gardens of **Piazza Vittorio** there is a strange stone doorway covered in alchemical symbols. It is the last gate of a 17th-century villa. The legend goes like this: a pilgrim spent a night in his garden looking for a herb that made gold, and in the morning **walked through a door and vanished**, leaving gold flakes and a paper of riddles. The marquis carved the riddles on his gates. Two squat statues of the Egyptian god **Bes** have stood guard since 1888.{{c:esq-door}}
 
 {{img:colle-esquilino-p06}}

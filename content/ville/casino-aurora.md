@@ -85,7 +85,7 @@ The building is small, set behind a wall off the Via Veneto, and it holds someth
 
 The house itself went up in the late sixteenth century, reported as 1570, as a hunting lodge on what was then the edge of the built city.{{c:ca-built}}
 
-### The second ceiling
+## The second ceiling
 
 In 1621 del Monte sold the casino to Ludovico Ludovisi, whose uncle had just been elected Gregory XV.{{c:ca-ludovisi}} **Ludovisi** brought in a fellow Bolognese, **Guercino**, who painted the Aurora driving away the night in 1622, and the Fama for his uncle’s papacy. The fresco gave the building the name everyone now uses.{{c:ca-guercino}}
 
@@ -95,10 +95,7 @@ In 1621 del Monte sold the casino to Ludovico Ludovisi, whose uncle had just bee
 
 ## An inheritance, an auction, an empty house
 
-Prince Nicolò **Boncompagni Ludovisi** died in 2018, and the property went on sale in 2021 in the middle of a dispute between his widow and his three sons from an earlier marriage.{{c:ca-dispute}} The valuation was €471 million, most of it the paintings that cannot be taken off the walls. It went to auction in January 2022 and attracted no bids, then again with the reserve cut by a fifth, and failed again.{{c:ca-auction}}
+Prince Nicolò **Boncompagni Ludovisi** died in 2018, and the property went on sale in 2021 in the middle of a dispute between his widow and his three sons from an earlier marriage.{{c:ca-dispute}} The valuation was €471 million. It went to auction in January 2022 and attracted no bids, then again with the reserve cut by a fifth, and failed again.{{c:ca-auction}}
 
 In April 2023 Princess Rita **Boncompagni Ludovisi**, who had lived there for about twenty years, was evicted.{{c:ca-evicted}} The heirs later agreed to drop the judicial auctions and sell privately instead.{{c:ca-private}}
 
-## What is at stake
-
-There is no public visiting. The paintings are part of the building, so they cannot be lifted out and sold separately, and whoever buys the house buys the only Caravaggio ceiling in existence along with it. That is the argument heritage campaigners have made for the state stepping in, and it is also why the price has been so hard to set: the valuation is mostly for things nobody can move.

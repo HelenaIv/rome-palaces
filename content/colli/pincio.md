@@ -115,11 +115,11 @@ In antiquity the Pincio was not a hill of temples or palaces. It was the **Colli
 
 ### The garden worth killing for
 
-The most famous were the **Gardens of Lucullus**, made around 60 BC by a general who had grown rich in the East; they changed Roman ideas of what a garden could be.{{c:pin-lucullus}} A century later the empress **Messalina** wanted them so badly that she had their owner destroyed. In AD 48, when her own fall came, she fled to those same gardens. She could not bring herself to use the dagger, and a guard **ran her through** among the flowerbeds.{{c:pin-messalina}}
+The most famous were the **Gardens of Lucullus**, made around 60 BC by the general Lucullus; they changed Roman ideas of what a garden could be.{{c:pin-lucullus}} A century later the empress **Messalina** wanted them so badly that she had their owner destroyed. In AD 48, when her own fall came, she fled to those same gardens. She could not bring herself to use the dagger, and a guard **ran her through** among the flowerbeds.{{c:pin-messalina}}
 
 ## Nero’s ghost
 
-The slopes were also a place of tombs, and **Nero’s ashes** were laid in his family tomb here.{{c:pin-nero}} The Middle Ages could not leave that alone. A giant **walnut tree** grew over the ruin, they said, and demons nested in it and attacked travellers coming in through the north gate. In 1099 Pope **Paschal II**, prompted by a dream, took an axe to the tree, threw Nero’s bones in the Tiber, and built a chapel on the spot. That chapel became **Santa Maria del Popolo**, at the foot of the hill, where two Caravaggios now hang.{{c:pin-walnut}}
+The slopes were also a place of tombs, and **Nero’s ashes** were laid in his family tomb here.{{c:pin-nero}} The Middle Ages could not leave that alone. A giant **walnut tree** grew over the ruin, they said, and demons lived in it. In 1099 Pope **Paschal II**, prompted by a dream, cut the tree down, threw Nero’s bones in the Tiber, and built a chapel on the spot. That chapel became **Santa Maria del Popolo**, at the foot of the hill. Historians find little fact behind the tale.{{c:pin-walnut}}
 
 {{img:colle-pincio-p06}}
 
@@ -133,13 +133,13 @@ The Pincio you walk today was designed by **Giuseppe Valadier**, who turned the 
 
 ### A park full of marble heads
 
-At **Giuseppe Mazzini’s** urging, the avenues were lined with **busts of famous Italians**, poets, painters and patriots, so that a walk in the park became a lesson in national history.{{c:pin-busts}}
+At **Giuseppe Mazzini’s** urging, the avenues were lined with **busts of famous Italians**.{{c:pin-busts}}
 
 {{img:colle-pincio-p05}}
 
 ### A clock that runs on water
 
-On a little island in a pond stands one of the oddest things in Rome: a **water-powered clock** in a cast-iron tower made to look like tree trunks. It was invented by a Dominican friar, **Giovanni Battista Embriaco**, shown in Paris in 1867, and set up here in 1873.{{c:pin-clock}}
+In a fountain stands one of the oddest things in Rome: a **water-powered clock**. It was invented by a Dominican friar, **Giovanni Battista Embriaco**, shown in Paris in 1867, and set up here in 1873.{{c:pin-clock}}
 
 {{img:colle-pincio-p04}}
 
