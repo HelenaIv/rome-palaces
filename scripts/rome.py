@@ -226,7 +226,7 @@ def validate():
         for key in ("id", "palazzo", "caption", "author", "license", "checked"):
             if not ph.get(key):
                 errors.append(f"photos.json: '{ph.get('id')}' is missing '{key}'")
-        if not (ph.get("file") or ph.get("url")):
+        if not (ph.get("file") or ph.get("url") or ph.get("flickr")):
             errors.append(f"photos.json: '{ph.get('id')}' needs a file (Commons) or a url")
         if ph.get("palazzo") not in seen_ids:
             errors.append(f"photos.json: '{ph.get('id')}' points to unknown entry '{ph.get('palazzo')}'")

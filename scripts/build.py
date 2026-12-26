@@ -133,6 +133,9 @@ DYN_BY_NAME = {}
 
 
 def photo_src(ph, w=1100):
+    if ph.get("flickr"):
+        suf = "n" if w <= 320 else "z" if w <= 640 else "c" if w <= 800 else "b"
+        return f'https://live.staticflickr.com/{ph["flickr"]}_{suf}.jpg'
     if ph.get("url"):
         return "%s?auto=format&fit=crop&w=%d&q=80" % (ph["url"], w)
     return "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=%d" % (quote(ph["file"].replace(" ", "_")), w)
@@ -216,7 +219,7 @@ def card(e, n):
     )
 
 
-def build_index(entries, mp):
+def build_index(entries, mp, ville=()):
     nums = {e["id"]: i + 1 for i, e in enumerate(entries)}
     n_open = sum(1 for e in entries if e["access"] == "open")
     n_closed = len(entries) - n_open
@@ -300,7 +303,7 @@ def build_index(entries, mp):
       <div class="map-tools" role="group" aria-label="Show on map">
         <button type="button" class="seg on" data-map="all">All</button><button type="button" class="seg" data-map="open">Open</button><button type="button" class="seg" data-map="not-open">Closed</button>
       </div>
-      <div class="map-stage">{art.map_svg(entries, mp)}
+      <div class="map-stage">{art.map_svg(entries, mp, ville=ville)}
         <div class="map-zoom" role="group" aria-label="Zoom the map">
           <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
         </div>
@@ -537,10 +540,11 @@ def villa_card(v, n):
     )
 
 
-def build_ville_index(ville):
+def build_ville_index(ville, mp, entries):
     n = len(ville)
     n_open = sum(1 for v in ville if v["access"] == "open")
     cards = "".join(villa_card(v, i + 1) for i, v in enumerate(ville))
+    keys = "".join(f'<li><a href="ville/{v["id"]}.html">{esc(v["title"])}</a></li>' for v in ville)
     rows = "".join(
         f'<tr><td><a href="ville/{v["id"]}.html">{esc(v["title"])}</a></td>'
         f'<td>{esc(VKIND.get(v["kind"], "Villa"))}</td><td>{esc(v["area"])}</td>'
@@ -578,6 +582,19 @@ def build_ville_index(ville):
   <div class="vgrid" id="vresults">{cards}</div>
 </section>
 
+<section class="section tint" id="vmap">
+  <div class="sec-head">{eyebrow("The map")}<h2>How far out they are</h2>
+  <p class="lede">Wider than the palazzi map, because that is the point of a villa. The dotted box is the piece of
+  Rome the palazzi map covers; the small dots inside it are the palaces.</p></div>
+  <div class="map-stage">{art.ville_map_svg(ville, mp, entries=entries)}
+    <div class="map-zoom" role="group" aria-label="Zoom the map">
+      <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
+    </div>
+  </div>
+  <div class="pin-card" hidden></div>
+  <ol class="vmap-key">{keys}</ol>
+</section>
+
 <section class="section tint">
   <div class="sec-head">{eyebrow("At a glance")}<h2>The whole list</h2></div>
   <div class="vtable-wrap"><table class="vtable">
@@ -590,7 +607,7 @@ def build_ville_index(ville):
                 description="The villas, historic houses and castles of Rome, open and closed, with their stories.")
 
 
-def render_villa(v, ville, sources):
+def render_villa(v, ville, sources, mp):
     claims = {c["id"]: c for c in v["claims"]}
     order = []
 
@@ -665,6 +682,17 @@ def render_villa(v, ville, sources):
     <dt>Families and owners</dt><dd><ul>{fams}</ul></dd>
     <dt>Architects</dt><dd><ul>{archs}</ul></dd>
   </dl>
+</section>
+
+<section class="vwhere">
+  <h2>Where it is</h2>
+  <div class="map-stage">{art.ville_map_svg(ville, mp, root="", selected=v["id"])}
+    <div class="map-zoom" role="group" aria-label="Zoom the map">
+      <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
+    </div>
+  </div>
+  <div class="pin-card" hidden></div>
+  <p class="map-hint">Tap another marker to see which place it is. Pinch or use + to zoom, drag to move.</p>
 </section>
 
 <section class="when">
@@ -1010,19 +1038,19 @@ def main():
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     (DIST / "assets" / "favicon.svg").write_text(art.FAVICON, encoding="utf-8")
 
-    (DIST / "index.html").write_text(build_index(entries, mp), encoding="utf-8")
+    ville = sorted(load_entries(VILLE), key=lambda x: x["title"].lower()) if VILLE.exists() else []
+    (DIST / "index.html").write_text(build_index(entries, mp, ville), encoding="utf-8")
     (DIST / "families.html").write_text(build_families(entries), encoding="utf-8")
     (DIST / "dynasties.html").write_text(build_dynasty_index(dynasties, entries), encoding="utf-8")
     (DIST / "famiglie").mkdir(parents=True, exist_ok=True)
     for d in dynasties:
         (DIST / "famiglie" / f'{d["id"]}.html').write_text(
             render_dynasty(d, dynasties, entries, sources), encoding="utf-8")
-    ville = sorted(load_entries(VILLE), key=lambda x: x["title"].lower()) if VILLE.exists() else []
     if ville:
-        (DIST / "ville.html").write_text(build_ville_index(ville), encoding="utf-8")
+        (DIST / "ville.html").write_text(build_ville_index(ville, mp, entries), encoding="utf-8")
         (DIST / "ville").mkdir(parents=True, exist_ok=True)
         for v in ville:
-            (DIST / "ville" / f'{v["id"]}.html').write_text(render_villa(v, ville, sources), encoding="utf-8")
+            (DIST / "ville" / f'{v["id"]}.html').write_text(render_villa(v, ville, sources, mp), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
     (DIST / "sources.html").write_text(build_sources(entries, sources, meta), encoding="utf-8")
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")

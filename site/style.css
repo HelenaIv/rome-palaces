@@ -755,3 +755,23 @@ body.ville .tabbar{background:#fbfbf5f2}
   .vglance dl{grid-template-columns:repeat(3,1fr)}
   .vglance{max-width:1100px;margin:0 auto}
 }
+
+/* villa markers on the maps */
+.vdot{fill:var(--open);stroke:var(--ink);stroke-width:2}
+.vmk{cursor:pointer}
+.vmk .hit{fill:transparent}
+.vmk .mkin{transition:transform .18s ease}
+.vmk:hover .mkin{transform:scale(1.18)}
+.vmk.off .vdot{opacity:.75;stroke-dasharray:3 3}
+.vmk.faded{opacity:.45}
+.vmk.big text{font:700 13px var(--body);fill:#fff;text-anchor:middle}
+.vmk.big.closed .vdot{fill:var(--closed)}
+.vmk.big.sel .vdot{stroke-width:3.5}
+.map-centre{fill:none;stroke:var(--muted);stroke-width:2;stroke-dasharray:7 6}
+.centre-label{fill:var(--muted);font-size:13px}
+.map-pal{fill:var(--muted);opacity:.65}
+.vmap-key{margin:14px 0 0;padding:0 0 0 20px;columns:2;font-size:14px;color:var(--muted)}
+.vmap-key a{color:inherit}
+.vwhere{margin:30px 0 0}
+.vwhere h2{font-size:26px;margin:0 0 12px}
+@media (min-width:700px){ .vmap-key{columns:3} }

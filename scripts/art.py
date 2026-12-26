@@ -170,8 +170,8 @@ def motif(style, seed, big=False):
 
 # ---------------------------------------------------------------- map
 
-def _proj(mp, lon, lat, W=900, H=600):
-    b = mp["bounds"]
+def _proj(mp, lon, lat, W=900, H=600, key="bounds"):
+    b = mp[key]
     x = (lon - b["lonMin"]) / (b["lonMax"] - b["lonMin"]) * W
     y = (b["latMax"] - lat) / (b["latMax"] - b["latMin"]) * H
     return x, y
@@ -199,7 +199,7 @@ LABEL_OFFSET = {"stpeters": (14, 4, "start"), "castel": (-12, -8, "end"), "popol
                 "isola": (12, 12, "start"), "navona": (-30, 4, "end"), "campo": (18, -6, "start")}
 
 
-def map_svg(entries, mp, root="", selected=None, mini=False):
+def map_svg(entries, mp, root="", selected=None, mini=False, ville=None):
     W, H = 900, 600
     nums = {e["id"]: i + 1 for i, e in enumerate(entries)}
     pos = {}
@@ -276,8 +276,90 @@ def map_svg(entries, mp, root="", selected=None, mini=False):
             f'transform="translate({x:.1f} {y:.1f})" aria-label="{esc(title)}">'
             f'<title>{esc(title)}</title>{ring}<circle class="hit" r="{hitr[e["id"]]:.0f}"/>'
             f'<g class="mkin"><circle class="dot" r="12"/><text y="4.5">{nums[e["id"]]}</text></g></a>')
+    for v in (ville or []):
+        lon, lat = mp["ville"][v["id"]]
+        x, y = _proj(mp, lon, lat, W, H)
+        off = x < 14 or x > W - 14 or y < 14 or y > H - 14
+        x, y = min(max(x, 16), W - 16), min(max(y, 16), H - 16)
+        cls = "vmk" + (" off" if off else "") + (" faded" if selected else "")
+        parts.append(
+            f'<a class="{cls}" data-id="{v["id"]}" data-title="{esc(v["title"])}" '
+            f'data-visit="{esc(v["visit"])}" data-area="{esc(v["area"])}" data-access="{v["access"]}" '
+            f'href="{root}ville/{v["id"]}.html" transform="translate({x:.1f} {y:.1f})" '
+            f'aria-label="{esc(v["title"])}: {esc(v["visit"])}">'
+            f'<title>{esc(v["title"])}: {esc(v["visit"])}{" (beyond the edge of this map)" if off else ""}</title>'
+            f'<circle class="hit" r="17"/><g class="mkin"><path class="vdot" d="M0 -9L9 0L0 9L-9 0Z"/></g></a>')
     return (f'<svg class="map{" mini" if mini else ""}" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="Schematic map of central Rome with the palazzi marked">{"".join(parts)}</svg>')
+
+
+def ville_map_svg(ville, mp, root="", selected=None, entries=None):
+    """A wider schematic map: the villas, with the palazzi shown as a cluster of small dots."""
+    W, H = 900, 620
+    K = "villeBounds"
+    pos = {v["id"]: list(_proj(mp, *mp["ville"][v["id"]], W=W, H=H, key=K)) for v in ville}
+    ids = list(pos)
+    for _ in range(40):
+        moved = False
+        for i in range(len(ids)):
+            for j in range(i + 1, len(ids)):
+                a, b = pos[ids[i]], pos[ids[j]]
+                dx, dy = b[0] - a[0], b[1] - a[1]
+                dist = math.hypot(dx, dy) or 0.01
+                if dist < 44:
+                    k = (44 - dist) / 2
+                    ux, uy = dx / dist, dy / dist
+                    a[0] -= ux * k; a[1] -= uy * k
+                    b[0] += ux * k; b[1] += uy * k
+                    moved = True
+        if not moved:
+            break
+    river = [_proj(mp, lo, la, W, H, key=K) for lo, la in mp["river"]]
+    rpath = _smooth(river)
+    p = [f'<rect class="map-bg" width="{W}" height="{H}"/>']
+    for gx in range(0, W + 1, 100):
+        p.append(f'<path class="map-grid" d="M{gx} 0V{H}"/>')
+    for gy in range(0, H + 1, 100):
+        p.append(f'<path class="map-grid" d="M0 {gy}H{W}"/>')
+    p.append(f'<path class="river-wide" d="{rpath}"/><path class="river" d="{rpath}"/>')
+    p.append(f'<path id="rp-ville" d="{rpath}" fill="none" stroke="none"/>'
+             f'<text class="map-water" dy="5"><textPath href="#rp-ville" startOffset="62%">Tiber</textPath></text>')
+    b = mp["bounds"]
+    x0, y0 = _proj(mp, b["lonMin"], b["latMax"], W, H, key=K)
+    x1, y1 = _proj(mp, b["lonMax"], b["latMin"], W, H, key=K)
+    p.append(f'<rect class="map-centre" x="{x0:.1f}" y="{y0:.1f}" width="{x1-x0:.1f}" height="{y1-y0:.1f}" rx="6"/>'
+             f'<text class="map-label centre-label" x="{x0+10:.1f}" y="{y0+20:.1f}">the palazzi map covers this</text>')
+    for e in (entries or []):
+        lon, lat = mp["palazzi"][e["id"]]
+        if lat < b["latMin"] - 0.004:
+            continue
+        ex, ey = _proj(mp, lon, lat, W, H, key=K)
+        p.append(f'<circle class="map-pal" cx="{ex:.1f}" cy="{ey:.1f}" r="2.6"/>')
+    for lm in mp["landmarks"]:
+        x, y = _proj(mp, lm["lon"], lm["lat"], W, H, key=K)
+        if lm["id"] not in ("stpeters", "castel", "popolo", "colosseo", "pantheon"):
+            continue
+        p.append(f'<rect class="map-lm" x="{x-4:.1f}" y="{y-4:.1f}" width="8" height="8" '
+                 f'transform="rotate(45 {x:.1f} {y:.1f})"/>'
+                 f'<text class="map-label" x="{x+10:.1f}" y="{y+4:.1f}">{esc(lm["name"])}</text>')
+    p.append('<g class="map-north" transform="translate(850 44)"><path d="M0 14L-7 -4H7Z"/><text y="30" text-anchor="middle">N</text></g>')
+    for i, v in enumerate(ville):
+        x, y = pos[v["id"]]
+        cls = "vmk big " + ("open" if v["access"] == "open" else "closed")
+        if selected == v["id"]:
+            cls += " sel"
+        elif selected:
+            cls += " faded"
+        p.append(
+            f'<a class="{cls}" data-id="{v["id"]}" data-title="{esc(v["title"])}" '
+            f'data-visit="{esc(v["visit"])}" data-area="{esc(v["area"])}" data-access="{v["access"]}" '
+            f'href="{root}ville/{v["id"]}.html" transform="translate({x:.1f} {y:.1f})" '
+            f'aria-label="{esc(v["title"])}: {esc(v["visit"])}">'
+            f'<title>{esc(v["title"])}: {esc(v["visit"])}</title><circle class="hit" r="22"/>'
+            f'<g class="mkin"><path class="vdot" d="M0 -13L13 0L0 13L-13 0Z"/>'
+            f'<text y="4.5">{i + 1}</text></g></a>')
+    return (f'<svg class="map ville-map" viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Schematic map of Rome with the villas, houses and castles marked">{"".join(p)}</svg>')
 
 
 # ---------------------------------------------------------------- timeline

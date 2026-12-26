@@ -1,221 +1,273 @@
 {
-  "note": "Schematic map: positions are approximate.",
-  "bounds": {
-    "lonMin": 12.45,
-    "lonMax": 12.505,
-    "latMin": 41.886,
-    "latMax": 41.913
+ "note": "Schematic maps: positions are approximate.",
+ "bounds": {
+  "lonMin": 12.45,
+  "lonMax": 12.505,
+  "latMin": 41.886,
+  "latMax": 41.913
+ },
+ "river": [
+  [
+   12.4735,
+   41.913
+  ],
+  [
+   12.469,
+   41.9075
+  ],
+  [
+   12.465,
+   41.9035
+  ],
+  [
+   12.464,
+   41.9005
+  ],
+  [
+   12.4665,
+   41.8965
+  ],
+  [
+   12.4705,
+   41.893
+  ],
+  [
+   12.4745,
+   41.8906
+  ],
+  [
+   12.479,
+   41.8885
+  ],
+  [
+   12.483,
+   41.886
+  ]
+ ],
+ "landmarks": [
+  {
+   "id": "stpeters",
+   "name": "St Peter’s",
+   "lon": 12.4539,
+   "lat": 41.9022
   },
-  "river": [
-    [
-      12.4735,
-      41.913
-    ],
-    [
-      12.469,
-      41.9075
-    ],
-    [
-      12.465,
-      41.9035
-    ],
-    [
-      12.464,
-      41.9005
-    ],
-    [
-      12.4665,
-      41.8965
-    ],
-    [
-      12.4705,
-      41.893
-    ],
-    [
-      12.4745,
-      41.8906
-    ],
-    [
-      12.479,
-      41.8885
-    ],
-    [
-      12.483,
-      41.886
-    ]
-  ],
-  "landmarks": [
-    {
-      "id": "stpeters",
-      "name": "St Peter’s",
-      "lon": 12.4539,
-      "lat": 41.9022
-    },
-    {
-      "id": "castel",
-      "name": "Castel Sant’Angelo",
-      "lon": 12.4663,
-      "lat": 41.9031
-    },
-    {
-      "id": "popolo",
-      "name": "Piazza del Popolo",
-      "lon": 12.4766,
-      "lat": 41.9108
-    },
-    {
-      "id": "steps",
-      "name": "Spanish Steps",
-      "lon": 12.4828,
-      "lat": 41.906
-    },
-    {
-      "id": "pantheon",
-      "name": "Pantheon",
-      "lon": 12.4769,
-      "lat": 41.8986
-    },
-    {
-      "id": "trevi",
-      "name": "Trevi Fountain",
-      "lon": 12.4833,
-      "lat": 41.9009
-    },
-    {
-      "id": "venezia",
-      "name": "Piazza Venezia",
-      "lon": 12.4823,
-      "lat": 41.8959
-    },
-    {
-      "id": "colosseum",
-      "name": "Colosseum",
-      "lon": 12.4922,
-      "lat": 41.8902
-    },
-    {
-      "id": "termini",
-      "name": "Termini station",
-      "lon": 12.5016,
-      "lat": 41.9009
-    },
-    {
-      "id": "isola",
-      "name": "Tiber Island",
-      "lon": 12.4776,
-      "lat": 41.8906
-    },
-    {
-      "id": "navona",
-      "name": "Piazza Navona",
-      "lon": 12.4731,
-      "lat": 41.8992,
-      "area": true
-    },
-    {
-      "id": "campo",
-      "name": "Campo de’ Fiori",
-      "lon": 12.4722,
-      "lat": 41.8956,
-      "area": true
-    }
-  ],
-  "palazzi": {
-    "barberini": [
-      12.489,
-      41.9036
-    ],
-    "doria-pamphilj": [
-      12.4807,
-      41.8981
-    ],
-    "altemps": [
-      12.4743,
-      41.9001
-    ],
-    "spada": [
-      12.4718,
-      41.894
-    ],
-    "farnese": [
-      12.4708,
-      41.8947
-    ],
-    "colonna": [
-      12.4838,
-      41.897
-    ],
-    "pamphilj-navona": [
-      12.4728,
-      41.8991
-    ],
-    "consulta": [
-      12.4868,
-      41.8993
-    ],
-    "corsini": [
-      12.4669,
-      41.8933
-    ],
-    "venezia": [
-      12.4811,
-      41.8963
-    ],
-    "massimo": [
-      12.4983,
-      41.9018
-    ],
-    "braschi": [
-      12.4728,
-      41.897
-    ],
-    "quirinale": [
-      12.4872,
-      41.8992
-    ],
-    "madama": [
-      12.474,
-      41.8992
-    ],
-    "montecitorio": [
-      12.4787,
-      41.9008
-    ],
-    "chigi": [
-      12.4796,
-      41.9004
-    ],
-    "cancelleria": [
-      12.4721,
-      41.8965
-    ],
-    "altieri": [
-      12.4791,
-      41.8961
-    ],
-    "borghese": [
-      12.4766,
-      41.9039
-    ],
-    "valentini": [
-      12.4842,
-      41.896
-    ],
-    "giustizia": [
-      12.4697,
-      41.905
-    ],
-    "civilta": [
-      12.4653,
-      41.8367
-    ],
-    "capitolini": [
-      12.4828,
-      41.8929
-    ],
-    "senatorio": [
-      12.4833,
-      41.8927
-    ]
+  {
+   "id": "castel",
+   "name": "Castel Sant’Angelo",
+   "lon": 12.4663,
+   "lat": 41.9031
+  },
+  {
+   "id": "popolo",
+   "name": "Piazza del Popolo",
+   "lon": 12.4766,
+   "lat": 41.9108
+  },
+  {
+   "id": "steps",
+   "name": "Spanish Steps",
+   "lon": 12.4828,
+   "lat": 41.906
+  },
+  {
+   "id": "pantheon",
+   "name": "Pantheon",
+   "lon": 12.4769,
+   "lat": 41.8986
+  },
+  {
+   "id": "trevi",
+   "name": "Trevi Fountain",
+   "lon": 12.4833,
+   "lat": 41.9009
+  },
+  {
+   "id": "venezia",
+   "name": "Piazza Venezia",
+   "lon": 12.4823,
+   "lat": 41.8959
+  },
+  {
+   "id": "colosseum",
+   "name": "Colosseum",
+   "lon": 12.4922,
+   "lat": 41.8902
+  },
+  {
+   "id": "termini",
+   "name": "Termini station",
+   "lon": 12.5016,
+   "lat": 41.9009
+  },
+  {
+   "id": "isola",
+   "name": "Tiber Island",
+   "lon": 12.4776,
+   "lat": 41.8906
+  },
+  {
+   "id": "navona",
+   "name": "Piazza Navona",
+   "lon": 12.4731,
+   "lat": 41.8992,
+   "area": true
+  },
+  {
+   "id": "campo",
+   "name": "Campo de’ Fiori",
+   "lon": 12.4722,
+   "lat": 41.8956,
+   "area": true
   }
+ ],
+ "palazzi": {
+  "barberini": [
+   12.489,
+   41.9036
+  ],
+  "doria-pamphilj": [
+   12.4807,
+   41.8981
+  ],
+  "altemps": [
+   12.4743,
+   41.9001
+  ],
+  "spada": [
+   12.4718,
+   41.894
+  ],
+  "farnese": [
+   12.4708,
+   41.8947
+  ],
+  "colonna": [
+   12.4838,
+   41.897
+  ],
+  "pamphilj-navona": [
+   12.4728,
+   41.8991
+  ],
+  "consulta": [
+   12.4868,
+   41.8993
+  ],
+  "corsini": [
+   12.4669,
+   41.8933
+  ],
+  "venezia": [
+   12.4811,
+   41.8963
+  ],
+  "massimo": [
+   12.4983,
+   41.9018
+  ],
+  "braschi": [
+   12.4728,
+   41.897
+  ],
+  "quirinale": [
+   12.4872,
+   41.8992
+  ],
+  "madama": [
+   12.474,
+   41.8992
+  ],
+  "montecitorio": [
+   12.4787,
+   41.9008
+  ],
+  "chigi": [
+   12.4796,
+   41.9004
+  ],
+  "cancelleria": [
+   12.4721,
+   41.8965
+  ],
+  "altieri": [
+   12.4791,
+   41.8961
+  ],
+  "borghese": [
+   12.4766,
+   41.9039
+  ],
+  "valentini": [
+   12.4842,
+   41.896
+  ],
+  "giustizia": [
+   12.4697,
+   41.905
+  ],
+  "civilta": [
+   12.4653,
+   41.8367
+  ],
+  "capitolini": [
+   12.4828,
+   41.8929
+  ],
+  "senatorio": [
+   12.4833,
+   41.8927
+  ]
+ },
+ "ville": {
+  "farnesina": [
+   12.4675,
+   41.8936
+  ],
+  "borghese-pinciana": [
+   12.4922,
+   41.9142
+  ],
+  "medici": [
+   12.483,
+   41.908
+  ],
+  "giulia": [
+   12.4778,
+   41.9183
+  ],
+  "villa-madama": [
+   12.4466,
+   41.9276
+  ],
+  "villa-doria-pamphilj": [
+   12.4505,
+   41.8881
+  ],
+  "villa-torlonia": [
+   12.5113,
+   41.9157
+  ],
+  "villa-albani": [
+   12.4994,
+   41.9143
+  ],
+  "casino-aurora": [
+   12.4895,
+   41.9074
+  ],
+  "castel-santangelo": [
+   12.4663,
+   41.9031
+  ],
+  "keats-shelley": [
+   12.4826,
+   41.9058
+  ]
+ },
+ "villeBounds": {
+  "lonMin": 12.438,
+  "lonMax": 12.52,
+  "latMin": 41.88,
+  "latMax": 41.934
+ }
 }
