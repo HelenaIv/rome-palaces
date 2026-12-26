@@ -4,6 +4,7 @@ Usage: python scripts/build.py
 Validates content first and stops on any error.
 """
 import html
+import json
 import re
 import shutil
 import sys
@@ -29,9 +30,11 @@ NAV = [
     ("ville.html", "Villas", "ville"),
     ("dynasties.html", "Family trees", "dynasties"),
     ("sources.html", "Sources", "sources"),
+    ("list.html", "My list", "list"),
 ]
 
 ICONS = {
+    "heart": '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     "home": '<path d="M4 11l8-6 8 6v8H4z"/><path d="M10 19v-5h4v5"/>',
     "palazzi": '<rect x="4" y="5" width="16" height="14" rx="1"/><path d="M9 19v-6h6v6M4 9h16"/>',
     "map": '<path d="M9 5l-5 2v12l5-2 6 2 5-2V5l-5 2z"/><path d="M9 5v12M15 7v12"/>',
@@ -54,7 +57,9 @@ ASSET_V = _hl.sha1(b"".join(open(p, "rb").read() for p in sorted((Path(__file__)
 
 def page(title, body, root="", current="", description="", cls=""):
     links = "".join(
-        '<a href="%s%s"%s>%s</a>' % (root, href, ' aria-current="page"' if key == current else "", label)
+        '<a href="%s%s"%s%s>%s%s</a>' % (root, href, ' aria-current="page"' if key == current else "",
+                                        ' class="nav-list"' if key == "list" else "", label,
+                                        ' <span class="list-n" hidden></span>' if key == "list" else "")
         for href, label, key in NAV
     )
     desc = esc(description or "Rome’s great palaces, one by one: who built them, why they look the way they do, and what happened inside.")
@@ -64,7 +69,7 @@ def page(title, body, root="", current="", description="", cls=""):
         return (f'<a href="{root}{href}"{cur}><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg><span>{label}</span></a>')
 
     tabbar = (tab("index.html", "Home", "home", "home") + tab("index.html#browse", "Palazzi", "palazzi")
-              + tab("index.html#explore", "Map", "map") + tab("index.html#timeline", "Timeline", "timeline")
+              + tab("index.html#explore", "Map", "map") + tab("list.html", "My list", "heart", "list")
               + '<button type="button" id="more-btn" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true">'
               + ICONS["more"] + '</svg><span>More</span></button>')
     return f"""<!doctype html>
@@ -195,6 +200,19 @@ def tags(e):
     return f'<span class="tag {cls}">{esc(ACCESS[e["access"]])}</span><span class="tag">{esc(e["visit"])}</span>'
 
 
+HEART = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 '
+         '7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>')
+
+
+def want_btn(ref, title, big=False):
+    if big:
+        return (f'<button type="button" class="want big" data-want="{ref}" aria-pressed="false">'
+                f'{HEART}<span class="want-off">Add to my want-to-go list</span>'
+                f'<span class="want-on">On your want-to-go list</span></button>')
+    return (f'<button type="button" class="want" data-want="{ref}" aria-pressed="false" '
+            f'aria-label="Want to go: {esc(title)}" title="Add to my want-to-go list">{HEART}</button>')
+
+
 def card_visual(e, n):
     phs = PHOTOS.get(e["id"])
     img = (f'<img src="{photo_src(phs[0], 800)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">' if phs else "")
@@ -212,6 +230,7 @@ def card(e, n):
         f'data-area="{esc(e["area"])}" data-year="{e["sortYear"]}" data-name="{esc(e["title"])}" data-search="{esc(search)}">'
         f'<a class="card-photo" href="palazzi/{e["id"]}.html" aria-label="{esc(e["title"])}">{card_visual(e, n)}'
         f'<span class="num {cls}">{n}</span><span class="plaque tiny"><span>{esc(place(e))}</span></span></a>'
+        f'{want_btn("p:" + e["id"], e["title"])}'
         f'<div class="card-body"><p class="tags">{tags(e)}</p>'
         f'<h3><a href="palazzi/{e["id"]}.html">{esc(e["title"])}</a></h3>'
         f'<p class="sum">{esc(e["summary"])}</p>'
@@ -275,7 +294,6 @@ def build_index(entries, mp, ville=()):
     <div class="tool-row">
       <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search palazzi" autocomplete="off"></label>
       <button type="button" id="filter-btn" class="btn line sm" aria-expanded="false" aria-controls="filters">Filters<span id="fcount" class="fcount" hidden></span></button>
-      <button type="button" id="add-btn" class="btn line sm add-btn" aria-expanded="false" aria-controls="addsheet">+ Add a place</button>
     </div>
   </div>
   <div id="filters" class="filters" hidden>
@@ -286,7 +304,6 @@ def build_index(entries, mp, ville=()):
     </div>
     <div class="sheet-foot"><button type="button" id="reset" class="btn line sm">Clear all</button><button type="button" id="filter-done" class="btn solid sm">Show <span id="fshow">{n}</span> palazzi</button></div>
   </div>
-  {add_sheet("place")}
   <p id="count" class="count" aria-live="polite">{n} of {n} palazzi</p>
   <div class="card-grid" id="results">{cards}</div>
   <p id="empty" class="empty" hidden>No palazzi match these filters yet. The guide has {n} entries so far and more are on the way.</p>
@@ -442,6 +459,7 @@ def render_entry(e, entries, mp, sources):
     <a class="addr-link" href="{maps_url(e)}" target="_blank" rel="noopener"
        aria-label="Open {esc(e["title"])}, {esc(e["address"])}, on Google Maps"><span class="plaque small addr"><span>{esc(place(e))}</span></span>{EXT_ICON}</a>
     <p class="addr-line">{esc(e["address"])} · <span class="muted">opens in Google Maps</span></p>
+    {want_btn("p:" + e["id"], e["title"], big=True)}
   </div>
   <figure class="entry-art">{hero_art}</figure>
 </section>
@@ -503,7 +521,7 @@ def add_sheet(label="place"):
   <div id="addsheet" class="filters addsheet" hidden>
     <div class="sheet-head"><b>Add a {label}</b><button type="button" class="sheet-x" id="add-close" aria-label="Close">&times;</button></div>
     <form class="sheet-body" id="addform" autocomplete="off">
-      <p class="add-note">Your own entry, kept in this browser for 30 days. Nobody else sees it, and nothing is sent anywhere.</p>
+      <p class="add-note">Goes on your want-to-go list only, in this browser, for 30 days. Nobody else sees it.</p>
       <label class="field">Name<input name="title" required maxlength="80" placeholder="Villa Sciarra"></label>
       <label class="field">What is it<select name="kind"><option value="palazzo">Palazzo</option><option value="villa">Villa</option><option value="castle">Castle or fort</option><option value="house">Historic house</option></select></label>
       <label class="field">Street or square<input name="address" maxlength="90" placeholder="Via Calandrelli 35"></label>
@@ -515,6 +533,42 @@ def add_sheet(label="place"):
     </form>
     <div class="sheet-foot"><button type="button" id="add-cancel" class="btn line sm">Cancel</button><button type="button" id="add-save" class="btn solid sm">Save it</button></div>
   </div>"""
+
+
+def build_list(entries, ville):
+    cat = {}
+    for e in entries:
+        phs = PHOTOS.get(e["id"]) or []
+        cat["p:" + e["id"]] = {"t": e["title"], "k": "Palazzo", "u": f'palazzi/{e["id"]}.html',
+                               "i": photo_src(phs[0], 640) if phs else "", "a": e["area"],
+                               "o": e["access"] == "open", "s": e["summary"], "m": maps_url(e)}
+    for v in ville:
+        phs = PHOTOS.get(v["id"]) or []
+        cat["v:" + v["id"]] = {"t": v["title"], "k": VKIND.get(v["kind"], "Villa"), "u": f'ville/{v["id"]}.html',
+                               "i": photo_src(phs[0], 640) if phs else "", "a": v["area"],
+                               "o": v["access"] == "open", "s": v["summary"], "m": maps_url(v)}
+    data = json.dumps(cat, ensure_ascii=False).replace("</", "<\\/")
+    body = f"""
+<section class="section list-page">
+  <div class="sec-head">{eyebrow("Yours")}<h1>Want to go</h1>
+  <p class="lede">Tap the heart on any palazzo, villa, house or castle in the guide and it lands here. You can add
+  places the guide doesn’t cover too. Everything stays in this browser for 30 days after you last touch it: no account,
+  and nothing is sent anywhere.</p></div>
+  <div class="list-tools">
+    <button type="button" id="add-btn" class="btn solid sm" aria-expanded="false" aria-controls="addsheet">+ Add your own place</button>
+    <a class="btn line sm" href="index.html#browse">Browse palazzi</a><a class="btn line sm" href="ville.html#browse">Browse villas</a>
+  </div>
+  {add_sheet("place to your list")}
+  <p id="list-count" class="count" aria-live="polite"></p>
+  <div class="list-grid" id="mylist"></div>
+  <div id="list-empty" class="list-empty" hidden>
+    <p><b>Nothing here yet.</b> Tap the heart on a palazzo or villa to keep it for your trip.</p>
+  </div>
+</section>
+<script type="application/json" id="catalogue">{data}</script>
+"""
+    return page(f"My want-to-go list – {TITLE}", body, current="list",
+                description="Your own list of Roman palaces and villas to visit, kept in this browser.")
 
 
 VKIND = {"villa": "Villa", "castle": "Castle", "house": "Historic house"}
@@ -534,6 +588,7 @@ def villa_card(v, n):
         f'<a class="vcard-photo" href="ville/{v["id"]}.html" aria-label="{esc(v["title"])}">'
         f'{img}{art.motif(v["styles"][0] if v["styles"] else "Baroque", n)}'
         f'<span class="vkind">{esc(VKIND.get(v["kind"], "Villa"))}</span></a>'
+        f'{want_btn("v:" + v["id"], v["title"])}'
         f'<div class="vcard-body"><h3><a href="ville/{v["id"]}.html">{esc(v["title"])}</a></h3>'
         f'<p class="vsum">{esc(v["summary"])}</p>'
         f'<p class="vmeta"><span class="dot {cls}"></span>{esc(ACCESS[v["access"]])} · {esc(v["area"])}</p></div></article>'
@@ -576,9 +631,7 @@ def build_ville_index(ville, mp, entries):
     <button type="button" class="vtab on" data-f="all" aria-pressed="true">All <small>{n}</small></button>
     <button type="button" class="vtab" data-f="open" aria-pressed="false">Open <small>{n_open}</small></button>
     <button type="button" class="vtab" data-f="not-open" aria-pressed="false">Closed <small>{n - n_open}</small></button>
-    <button type="button" id="add-btn" class="btn line sm add-btn" aria-expanded="false" aria-controls="addsheet">+ Add a place</button>
   </div>
-  {add_sheet("villa, house or castle")}
   <div class="vgrid" id="vresults">{cards}</div>
 </section>
 
@@ -661,6 +714,7 @@ def render_villa(v, ville, sources, mp):
     <p class="lede">{esc(v["summary"])}</p>
     <a class="addr-link" href="{maps_url(v)}" target="_blank" rel="noopener"
        aria-label="Open {esc(v["title"])} on Google Maps"><span class="vaddr">{esc(v["address"])}</span>{EXT_ICON}</a>
+    {want_btn("v:" + v["id"], v["title"], big=True)}
   </div>
 </header>
 
@@ -1051,6 +1105,7 @@ def main():
         (DIST / "ville").mkdir(parents=True, exist_ok=True)
         for v in ville:
             (DIST / "ville" / f'{v["id"]}.html').write_text(render_villa(v, ville, sources, mp), encoding="utf-8")
+    (DIST / "list.html").write_text(build_list(entries, ville), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
     (DIST / "sources.html").write_text(build_sources(entries, sources, meta), encoding="utf-8")
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")

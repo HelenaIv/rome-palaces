@@ -471,147 +471,158 @@
 })();
 
 /* ------------------------------------------------------------------ *
- * Places the visitor adds. Kept in this browser only, for 30 days.
+ * Want-to-go list. Kept in this browser only, 30 days after last change.
+ * Guide places are saved by reference ("p:barberini", "v:farnesina");
+ * places the visitor adds live only on the list, never in the guide.
  * ------------------------------------------------------------------ */
 (function () {
-  var KEY = 'rome.places.v1', DAYS = 30, MS = DAYS * 864e5;
-  var grid = document.getElementById('results') || document.getElementById('vresults');
-  var sheet = document.getElementById('addsheet');
-  if (!grid || !sheet) return;
-  var isVille = grid.id === 'vresults';
+  var KEY = 'rome.list.v1', OLD = 'rome.places.v1', MS = 30 * 864e5;
 
-  function load() {
-    var out = [];
-    try { out = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { out = []; }
-    if (!Array.isArray(out)) out = [];
-    var now = Date.now(), live = out.filter(function (p) { return p && p.saved && now - p.saved < MS; });
-    if (live.length !== out.length) save(live);
-    return live;
+  function read() {
+    var d;
+    try { d = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { d = null; }
+    if (!d || typeof d !== 'object') d = { refs: [], own: [] };
+    if (!Array.isArray(d.refs)) d.refs = [];
+    if (!Array.isArray(d.own)) d.own = [];
+    try {                                   // bring over places added with the old feature
+      var old = JSON.parse(localStorage.getItem(OLD) || '[]');
+      if (Array.isArray(old) && old.length) { d.own = d.own.concat(old); localStorage.removeItem(OLD); write(d); }
+    } catch (e) {}
+    var now = Date.now(), n = d.refs.length + d.own.length;
+    d.refs = d.refs.filter(function (r) { return r && r.ref && now - r.saved < MS; });
+    d.own = d.own.filter(function (p) { return p && p.title && now - p.saved < MS; });
+    if (d.refs.length + d.own.length !== n) write(d);
+    return d;
   }
-  function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+  function write(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+  function has(ref) { return read().refs.some(function (r) { return r.ref === ref; }); }
+  function toggle(ref) {
+    var d = read(), on = d.refs.some(function (r) { return r.ref === ref; });
+    if (on) d.refs = d.refs.filter(function (r) { return r.ref !== ref; });
+    else d.refs.unshift({ ref: ref, saved: Date.now() });
+    write(d); sync(); return !on;
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
-  function daysLeft(p) { return Math.max(0, Math.ceil((p.saved + MS - Date.now()) / 864e5)); }
-  function maps(p) {
-    return 'https://www.google.com/maps/search/?api=1&query=' +
-      encodeURIComponent([p.title, p.address, 'Roma, Italia'].filter(Boolean).join(', '));
-  }
-  var KINDS = { palazzo: 'Palazzo', villa: 'Villa', castle: 'Castle', house: 'Historic house' };
+  function daysLeft(t) { var n = Math.max(0, Math.ceil((t + MS - Date.now()) / 864e5)); return n + ' day' + (n === 1 ? '' : 's'); }
 
-  function cardFor(p) {
-    var el = document.createElement('article');
-    el.className = isVille ? 'vcard card-user' : 'card card-user';
-    var d = el.dataset;
-    d.id = p.id; d.access = p.access || 'open'; d.visit = 'Added by you';
-    d.eras = p.era || ''; d.styles = p.style || ''; d.families = ''; d.architects = '';
-    d.area = p.address || ''; d.year = p.year || 9999; d.name = p.title;
-    d.search = [p.title, p.address, p.note, p.style, p.era].join(' ').toLowerCase();
-    var photo = safeUrl(p.photo);
-    if (isVille) {
-      el.innerHTML =
-        '<a class="vcard-photo" href="' + esc(maps(p)) + '" target="_blank" rel="noopener" aria-label="' + esc(p.title) + ' on Google Maps">' +
-          (photo ? '<img src="' + esc(photo) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
-          '<span class="vkind">' + esc(KINDS[p.kind] || 'Place') + ' · yours</span>' +
-        '</a>' +
-        '<div class="vcard-body"><h3>' + esc(p.title) + '</h3>' +
-          (p.note ? '<p class="vsum">' + esc(p.note) + '</p>' : '') +
-          '<p class="vmeta"><span class="dot ' + (p.access === 'open' ? 'open' : 'closed') + '"></span>' +
-            esc([p.address, p.era, p.style].filter(Boolean).join(' · ')) + '</p>' +
-          '<p class="vmeta user-meta">Kept for ' + daysLeft(p) + ' more day' + (daysLeft(p) === 1 ? '' : 's') +
-            ' · <button type="button" class="linkish" data-act="edit">Edit</button>' +
-            ' · <button type="button" class="linkish" data-act="del">Remove</button></p></div>';
-      wire(el, p);
-      return el;
-    }
-    el.innerHTML =
-      '<a class="card-photo" href="' + esc(maps(p)) + '" target="_blank" rel="noopener" aria-label="' + esc(p.title) + ' on Google Maps">' +
-        (photo ? '<img src="' + esc(photo) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
-        '<span class="num user">+</span>' +
-        (p.address ? '<span class="plaque tiny"><span>' + esc(p.address) + '</span></span>' : '') +
-      '</a>' +
-      '<div class="card-body">' +
-        '<p class="tags"><span class="tag ' + (p.access === 'open' ? 'open' : 'closed') + '">' +
-          (p.access === 'open' ? 'Open' : 'Not open') + '</span><span class="tag">Yours</span></p>' +
-        '<h3>' + esc(p.title) + '</h3>' +
-        (p.note ? '<p class="sum">' + esc(p.note) + '</p>' : '') +
-        '<p class="meta">' + esc([KINDS[p.kind] || 'Place', p.era, p.style].filter(Boolean).join(' · ')) + '</p>' +
-        '<p class="meta user-meta">Kept in this browser for ' + daysLeft(p) + ' more day' + (daysLeft(p) === 1 ? '' : 's') +
-          ' · <button type="button" class="linkish" data-act="edit">Edit</button>' +
-          ' · <button type="button" class="linkish" data-act="del">Remove</button></p>' +
-      '</div>';
-    wire(el, p);
-    return el;
-  }
-
-  function wire(el, p) {
-    el.addEventListener('click', function (ev) {
-      var b = ev.target.closest('button[data-act]');
-      if (!b) return;
-      if (b.dataset.act === 'del') {
-        save(load().filter(function (x) { return x.id !== p.id; }));
-        el.remove();
-        if (window.__refreshCards) window.__refreshCards();
-        if (window.__villeFilter) window.__villeFilter();
-      } else {
-        openSheet(p);
-      }
+  // hearts everywhere + the count in the menu
+  function sync() {
+    var d = read(), set = {};
+    d.refs.forEach(function (r) { set[r.ref] = 1; });
+    Array.prototype.forEach.call(document.querySelectorAll('.want'), function (b) {
+      var on = !!set[b.dataset.want];
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var n = d.refs.length + d.own.length;
+    Array.prototype.forEach.call(document.querySelectorAll('.list-n'), function (el) {
+      el.textContent = n; el.hidden = !n;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.tabbar a[href$="list.html"]'), function (el) {
+      el.classList.toggle('has', n > 0);
     });
   }
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest('.want');
+    if (!b) return;
+    ev.preventDefault(); ev.stopPropagation();
+    var on = toggle(b.dataset.want);
+    b.classList.remove('pop'); void b.offsetWidth; if (on) b.classList.add('pop');
+    if (window.__paintList) window.__paintList();
+  });
+  window.addEventListener('storage', function (e) { if (e.key === KEY) { sync(); if (window.__paintList) window.__paintList(); } });
+  sync();
 
-  function paint() {
-    Array.prototype.forEach.call(grid.querySelectorAll('.card-user'), function (n) { n.remove(); });
-    load().filter(function (p) { return !isVille || p.kind !== 'palazzo'; })
-      .forEach(function (p) { grid.insertBefore(cardFor(p), grid.firstChild); });
-    if (window.__refreshCards) window.__refreshCards();
-    if (window.__villeFilter) window.__villeFilter();
+  // the list page
+  var grid = document.getElementById('mylist');
+  if (!grid) return;
+  var cat = {};
+  try { cat = JSON.parse(document.getElementById('catalogue').textContent); } catch (e) {}
+  var KINDS = { palazzo: 'Palazzo', villa: 'Villa', castle: 'Castle', house: 'Historic house' };
+
+  function item(o) {
+    var img = o.img ? '<img src="' + esc(o.img) + '" alt="" loading="lazy" onerror="this.remove()">' : '';
+    var link = o.href ? '<a class="li-photo" href="' + esc(o.href) + '">' + img + '</a>' : '<span class="li-photo">' + img + '</span>';
+    var title = o.href ? '<a href="' + esc(o.href) + '">' + esc(o.title) + '</a>' : esc(o.title);
+    return '<article class="li-card' + (o.own ? ' own' : '') + '">' + link +
+      '<div class="li-body"><p class="li-kind"><span class="dot ' + (o.open ? 'open' : 'closed') + '"></span>' +
+      esc(o.kind) + (o.own ? ' · added by you' : '') + '</p><h3>' + title + '</h3>' +
+      (o.text ? '<p class="li-sum">' + esc(o.text) + '</p>' : '') +
+      (o.area ? '<p class="li-meta">' + esc(o.area) + '</p>' : '') +
+      '<p class="li-actions"><a class="linkish" href="' + esc(o.maps) + '" target="_blank" rel="noopener">Google Maps</a>' +
+      (o.own ? ' · <button type="button" class="linkish" data-edit="' + esc(o.id) + '">Edit</button>' : '') +
+      ' · <button type="button" class="linkish" data-del="' + esc(o.id) + '">Remove</button>' +
+      ' <span class="li-keep">kept ' + daysLeft(o.saved) + ' more</span></p></div></article>';
   }
+  function paint() {
+    var d = read(), rows = [];
+    d.refs.forEach(function (r) {
+      var c = cat[r.ref]; if (!c) return;
+      rows.push({ id: r.ref, title: c.t, kind: c.k, href: c.u, img: c.i, area: c.a, open: c.o, text: c.s,
+                  maps: c.m, saved: r.saved });
+    });
+    d.own.forEach(function (p) {
+      rows.push({ id: p.id, own: true, title: p.title, kind: KINDS[p.kind] || 'Place', img: safeUrl(p.photo),
+                  area: [p.address, p.era, p.style].filter(Boolean).join(' · '), open: p.access === 'open',
+                  text: p.note, saved: p.saved,
+                  maps: 'https://www.google.com/maps/search/?api=1&query=' +
+                        encodeURIComponent([p.title, p.address, 'Roma, Italia'].filter(Boolean).join(', ')) });
+    });
+    grid.innerHTML = rows.map(item).join('');
+    document.getElementById('list-empty').hidden = rows.length > 0;
+    var c = document.getElementById('list-count');
+    c.textContent = rows.length ? rows.length + (rows.length === 1 ? ' place' : ' places') + ' on your list' : '';
+    sync();
+  }
+  window.__paintList = paint;
 
-  var form = document.getElementById('addform'), editing = null;
-  function openSheet(p) {
-    editing = p || null;
-    form.reset();
-    if (p) {
-      ['title', 'kind', 'address', 'access', 'era', 'style', 'note', 'photo'].forEach(function (k) {
-        if (form[k]) form[k].value = p[k] || '';
-      });
+  grid.addEventListener('click', function (ev) {
+    var del = ev.target.closest('[data-del]'), ed = ev.target.closest('[data-edit]');
+    if (del) {
+      var id = del.dataset.del, d = read();
+      d.refs = d.refs.filter(function (r) { return r.ref !== id; });
+      d.own = d.own.filter(function (p) { return p.id !== id; });
+      write(d); paint();
+    } else if (ed) {
+      var p = read().own.filter(function (x) { return x.id === ed.dataset.edit; })[0];
+      if (p) openSheet(p);
     }
-    if (window.__closeFilters) window.__closeFilters();
-    sheet.hidden = false;
-    document.body.classList.add('sheet-open');
+  });
+
+  var sheet = document.getElementById('addsheet'), form = document.getElementById('addform'), editing = null;
+  var FIELDS = ['title', 'kind', 'address', 'access', 'era', 'style', 'note', 'photo'];
+  function openSheet(p) {
+    editing = p || null; form.reset();
+    if (p) FIELDS.forEach(function (k) { if (form[k]) form[k].value = p[k] || ''; });
+    sheet.hidden = false; document.body.classList.add('sheet-open');
     var sc = document.querySelector('.scrim'); if (sc) sc.hidden = false;
     setTimeout(function () { form.title.focus(); }, 30);
   }
   function closeSheet() {
-    sheet.hidden = true; editing = null;
-    document.body.classList.remove('sheet-open');
+    sheet.hidden = true; editing = null; document.body.classList.remove('sheet-open');
     var sc = document.querySelector('.scrim'); if (sc) sc.hidden = true;
   }
-
   document.getElementById('add-btn').addEventListener('click', function () { sheet.hidden ? openSheet(null) : closeSheet(); });
   document.getElementById('add-close').addEventListener('click', closeSheet);
   document.getElementById('add-cancel').addEventListener('click', closeSheet);
+  var scrim = document.querySelector('.scrim'); if (scrim) scrim.addEventListener('click', function () { if (!sheet.hidden) closeSheet(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sheet.hidden) closeSheet(); });
   document.getElementById('add-save').addEventListener('click', function () {
     if (!form.title.value.trim()) { form.title.focus(); return; }
-    var list = load();
+    var d = read();
     var rec = editing || { id: 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) };
-    ['title', 'kind', 'address', 'access', 'era', 'style', 'note', 'photo'].forEach(function (k) {
-      rec[k] = form[k] ? form[k].value.trim() : '';
-    });
-    rec.photo = safeUrl(rec.photo);
-    rec.saved = Date.now();
-    if (!editing) list.push(rec);
-    else list = list.map(function (x) { return x.id === rec.id ? rec : x; });
-    save(list);
-    closeSheet();
-    paint();
+    FIELDS.forEach(function (k) { rec[k] = form[k] ? form[k].value.trim() : ''; });
+    rec.photo = safeUrl(rec.photo); rec.saved = Date.now();
+    if (editing) d.own = d.own.map(function (x) { return x.id === rec.id ? rec : x; });
+    else d.own.unshift(rec);
+    write(d); closeSheet(); paint();
   });
   form.addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('add-save').click(); });
-
   paint();
 })();
 
