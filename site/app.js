@@ -74,7 +74,7 @@
         c.hidden = !v;
         if (v) { shown++; ids[c.dataset.id] = 1; c.classList.add('in'); }
       });
-      $('#count').textContent = shown + ' of ' + cards.length + ' palazzi';
+      $('#count').textContent = shown + ' of ' + cards.length + ' places';
       var fs = $('#fshow'); if (fs) fs.textContent = shown;
       $('#empty').hidden = shown !== 0;
       $$('.map .mk').forEach(function (m) {
@@ -82,6 +82,7 @@
         m.classList.toggle('dim', !(ids[m.getAttribute('data-id')] && inMode));
       });
     }
+    window.__refreshCards = function () { cards = $$('.card', grid); render(); };
     function updateBadge() {
       var n = state.visit.length + state.era.length + state.style.length + state.family.length + state.architect.length;
       var fc = $('#fcount'); fc.textContent = n; fc.hidden = !n;
@@ -467,4 +468,173 @@
       if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
     });
   })();
+})();
+
+/* ------------------------------------------------------------------ *
+ * Places the visitor adds. Kept in this browser only, for 30 days.
+ * ------------------------------------------------------------------ */
+(function () {
+  var KEY = 'rome.places.v1', DAYS = 30, MS = DAYS * 864e5;
+  var grid = document.getElementById('results') || document.getElementById('vresults');
+  var sheet = document.getElementById('addsheet');
+  if (!grid || !sheet) return;
+  var isVille = grid.id === 'vresults';
+
+  function load() {
+    var out = [];
+    try { out = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { out = []; }
+    if (!Array.isArray(out)) out = [];
+    var now = Date.now(), live = out.filter(function (p) { return p && p.saved && now - p.saved < MS; });
+    if (live.length !== out.length) save(live);
+    return live;
+  }
+  function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
+  function daysLeft(p) { return Math.max(0, Math.ceil((p.saved + MS - Date.now()) / 864e5)); }
+  function maps(p) {
+    return 'https://www.google.com/maps/search/?api=1&query=' +
+      encodeURIComponent([p.title, p.address, 'Roma, Italia'].filter(Boolean).join(', '));
+  }
+  var KINDS = { palazzo: 'Palazzo', villa: 'Villa', castle: 'Castle', house: 'Historic house' };
+
+  function cardFor(p) {
+    var el = document.createElement('article');
+    el.className = isVille ? 'vcard card-user' : 'card card-user';
+    var d = el.dataset;
+    d.id = p.id; d.access = p.access || 'open'; d.visit = 'Added by you';
+    d.eras = p.era || ''; d.styles = p.style || ''; d.families = ''; d.architects = '';
+    d.area = p.address || ''; d.year = p.year || 9999; d.name = p.title;
+    d.search = [p.title, p.address, p.note, p.style, p.era].join(' ').toLowerCase();
+    var photo = safeUrl(p.photo);
+    if (isVille) {
+      el.innerHTML =
+        '<a class="vcard-photo" href="' + esc(maps(p)) + '" target="_blank" rel="noopener" aria-label="' + esc(p.title) + ' on Google Maps">' +
+          (photo ? '<img src="' + esc(photo) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
+          '<span class="vkind">' + esc(KINDS[p.kind] || 'Place') + ' · yours</span>' +
+        '</a>' +
+        '<div class="vcard-body"><h3>' + esc(p.title) + '</h3>' +
+          (p.note ? '<p class="vsum">' + esc(p.note) + '</p>' : '') +
+          '<p class="vmeta"><span class="dot ' + (p.access === 'open' ? 'open' : 'closed') + '"></span>' +
+            esc([p.address, p.era, p.style].filter(Boolean).join(' · ')) + '</p>' +
+          '<p class="vmeta user-meta">Kept for ' + daysLeft(p) + ' more day' + (daysLeft(p) === 1 ? '' : 's') +
+            ' · <button type="button" class="linkish" data-act="edit">Edit</button>' +
+            ' · <button type="button" class="linkish" data-act="del">Remove</button></p></div>';
+      wire(el, p);
+      return el;
+    }
+    el.innerHTML =
+      '<a class="card-photo" href="' + esc(maps(p)) + '" target="_blank" rel="noopener" aria-label="' + esc(p.title) + ' on Google Maps">' +
+        (photo ? '<img src="' + esc(photo) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
+        '<span class="num user">+</span>' +
+        (p.address ? '<span class="plaque tiny"><span>' + esc(p.address) + '</span></span>' : '') +
+      '</a>' +
+      '<div class="card-body">' +
+        '<p class="tags"><span class="tag ' + (p.access === 'open' ? 'open' : 'closed') + '">' +
+          (p.access === 'open' ? 'Open' : 'Not open') + '</span><span class="tag">Yours</span></p>' +
+        '<h3>' + esc(p.title) + '</h3>' +
+        (p.note ? '<p class="sum">' + esc(p.note) + '</p>' : '') +
+        '<p class="meta">' + esc([KINDS[p.kind] || 'Place', p.era, p.style].filter(Boolean).join(' · ')) + '</p>' +
+        '<p class="meta user-meta">Kept in this browser for ' + daysLeft(p) + ' more day' + (daysLeft(p) === 1 ? '' : 's') +
+          ' · <button type="button" class="linkish" data-act="edit">Edit</button>' +
+          ' · <button type="button" class="linkish" data-act="del">Remove</button></p>' +
+      '</div>';
+    wire(el, p);
+    return el;
+  }
+
+  function wire(el, p) {
+    el.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button[data-act]');
+      if (!b) return;
+      if (b.dataset.act === 'del') {
+        save(load().filter(function (x) { return x.id !== p.id; }));
+        el.remove();
+        if (window.__refreshCards) window.__refreshCards();
+        if (window.__villeFilter) window.__villeFilter();
+      } else {
+        openSheet(p);
+      }
+    });
+  }
+
+  function paint() {
+    Array.prototype.forEach.call(grid.querySelectorAll('.card-user'), function (n) { n.remove(); });
+    load().filter(function (p) { return !isVille || p.kind !== 'palazzo'; })
+      .forEach(function (p) { grid.insertBefore(cardFor(p), grid.firstChild); });
+    if (window.__refreshCards) window.__refreshCards();
+    if (window.__villeFilter) window.__villeFilter();
+  }
+
+  var form = document.getElementById('addform'), editing = null;
+  function openSheet(p) {
+    editing = p || null;
+    form.reset();
+    if (p) {
+      ['title', 'kind', 'address', 'access', 'era', 'style', 'note', 'photo'].forEach(function (k) {
+        if (form[k]) form[k].value = p[k] || '';
+      });
+    }
+    if (window.__closeFilters) window.__closeFilters();
+    sheet.hidden = false;
+    document.body.classList.add('sheet-open');
+    var sc = document.querySelector('.scrim'); if (sc) sc.hidden = false;
+    setTimeout(function () { form.title.focus(); }, 30);
+  }
+  function closeSheet() {
+    sheet.hidden = true; editing = null;
+    document.body.classList.remove('sheet-open');
+    var sc = document.querySelector('.scrim'); if (sc) sc.hidden = true;
+  }
+
+  document.getElementById('add-btn').addEventListener('click', function () { sheet.hidden ? openSheet(null) : closeSheet(); });
+  document.getElementById('add-close').addEventListener('click', closeSheet);
+  document.getElementById('add-cancel').addEventListener('click', closeSheet);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sheet.hidden) closeSheet(); });
+  document.getElementById('add-save').addEventListener('click', function () {
+    if (!form.title.value.trim()) { form.title.focus(); return; }
+    var list = load();
+    var rec = editing || { id: 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) };
+    ['title', 'kind', 'address', 'access', 'era', 'style', 'note', 'photo'].forEach(function (k) {
+      rec[k] = form[k] ? form[k].value.trim() : '';
+    });
+    rec.photo = safeUrl(rec.photo);
+    rec.saved = Date.now();
+    if (!editing) list.push(rec);
+    else list = list.map(function (x) { return x.id === rec.id ? rec : x; });
+    save(list);
+    closeSheet();
+    paint();
+  });
+  form.addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('add-save').click(); });
+
+  paint();
+})();
+
+/* ---------------------------------------------- villas: open / closed tabs */
+(function () {
+  var grid = document.getElementById('vresults');
+  if (!grid) return;
+  var mode = 'all';
+  function apply() {
+    Array.prototype.forEach.call(grid.querySelectorAll('.vcard'), function (c) {
+      c.hidden = !(mode === 'all' || c.dataset.access === mode);
+    });
+  }
+  window.__villeFilter = apply;
+  Array.prototype.forEach.call(document.querySelectorAll('.vtab'), function (b) {
+    b.addEventListener('click', function () {
+      mode = b.dataset.f;
+      Array.prototype.forEach.call(document.querySelectorAll('.vtab'), function (o) {
+        o.classList.toggle('on', o === b);
+        o.setAttribute('aria-pressed', o === b ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+  apply();
 })();

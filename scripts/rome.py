@@ -13,10 +13,13 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 ENTRIES = CONTENT / "palazzi"
+VILLE = ENTRIES.parent / "ville"
 
 ACCESS = {"open": "Open to the public", "not-open": "Not open"}
 VISIT = [
     "Regular opening",
+    "Booked timed entry",
+    "Park open, casino by request",
     "Booked guided tours",
     "Limited days",
     "Special programs only",
@@ -89,9 +92,9 @@ def split_front_matter(text, name):
     return meta, body
 
 
-def load_entries():
+def load_entries(folder=None):
     entries = []
-    for path in sorted(ENTRIES.glob("*.md")):
+    for path in sorted((folder or ENTRIES).glob("*.md")):
         meta, body = split_front_matter(path.read_text(encoding="utf-8"), path.name)
         meta["_file"] = path.name
         meta["_body"] = body
@@ -107,7 +110,8 @@ def era_order(label):
 def validate():
     errors, warnings = [], []
     sources, _ = load_sources()
-    entries = load_entries()
+    palazzi = load_entries()
+    entries = palazzi + (load_entries(VILLE) if VILLE.exists() else [])
     seen_ids = set()
 
     for sid, s in sources.items():
@@ -208,7 +212,10 @@ def validate():
 
 
     mp = load_map()
+    villa_ids = {e.get("id") for e in (load_entries(VILLE) if VILLE.exists() else [])}
     for e in entries:
+        if e.get("id") in villa_ids:
+            continue
         if e.get("id") not in mp["palazzi"]:
             errors.append(f"map.json: no position for '{e.get('id')}'")
     for sid in mp["palazzi"]:
@@ -294,7 +301,7 @@ def validate():
         for term in BANNED_TERMS:
             if term in text:
                 errors.append(f"{path.relative_to(ROOT)}: contains '{term}', which does not belong in this project")
-    return entries, errors, warnings
+    return palazzi, errors, warnings
 
 
 if __name__ == "__main__":

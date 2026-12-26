@@ -12,9 +12,9 @@ from pathlib import Path
 import markdown
 
 import art
-from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VISIT, era_order,
-                  load_anatomy, load_dynasties, load_map, load_pictures, load_schemas, load_photos,
-                  load_sources, validate)
+from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VILLE, VISIT, era_order,
+                  load_anatomy, load_dynasties, load_entries, load_map, load_pictures, load_schemas,
+                  load_photos, load_sources, validate)
 
 DIST = ROOT / "dist"
 SITE = ROOT / "site"
@@ -26,9 +26,9 @@ NAV = [
     ("index.html#timeline", "Timeline", "timeline"),
     ("anatomy.html", "Anatomy", "anatomy"),
     ("families.html", "Who built what", "families"),
+    ("ville.html", "Villas", "ville"),
     ("dynasties.html", "Family trees", "dynasties"),
     ("sources.html", "Sources", "sources"),
-    ("method.html", "Method", "method"),
 ]
 
 ICONS = {
@@ -52,7 +52,7 @@ import hashlib as _hl
 ASSET_V = _hl.sha1(b"".join(open(p, "rb").read() for p in sorted((Path(__file__).resolve().parent.parent / "site").iterdir()))).hexdigest()[:8]
 
 
-def page(title, body, root="", current="", description=""):
+def page(title, body, root="", current="", description="", cls=""):
     links = "".join(
         '<a href="%s%s"%s>%s</a>' % (root, href, ' aria-current="page"' if key == current else "", label)
         for href, label, key in NAV
@@ -77,7 +77,7 @@ def page(title, body, root="", current="", description=""):
 <link rel="stylesheet" href="{root}assets/style.css?v={ASSET_V}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
+<body class="{cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a href="{root}index.html" class="brand" aria-label="Palazzi of Rome, home">{art.logo()}<span class="brand-name">Palazzi<small>of Rome</small></span></a>
   <nav id="main-nav" class="main-nav" aria-label="Main navigation"><button type="button" class="nav-close" aria-label="Close menu">&times;</button>{links}</nav>
@@ -272,6 +272,7 @@ def build_index(entries, mp):
     <div class="tool-row">
       <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search palazzi" autocomplete="off"></label>
       <button type="button" id="filter-btn" class="btn line sm" aria-expanded="false" aria-controls="filters">Filters<span id="fcount" class="fcount" hidden></span></button>
+      <button type="button" id="add-btn" class="btn line sm add-btn" aria-expanded="false" aria-controls="addsheet">+ Add a place</button>
     </div>
   </div>
   <div id="filters" class="filters" hidden>
@@ -282,6 +283,7 @@ def build_index(entries, mp):
     </div>
     <div class="sheet-foot"><button type="button" id="reset" class="btn line sm">Clear all</button><button type="button" id="filter-done" class="btn solid sm">Show <span id="fshow">{n}</span> palazzi</button></div>
   </div>
+  {add_sheet("place")}
   <p id="count" class="count" aria-live="polite">{n} of {n} palazzi</p>
   <div class="card-grid" id="results">{cards}</div>
   <p id="empty" class="empty" hidden>No palazzi match these filters yet. The guide has {n} entries so far and more are on the way.</p>
@@ -490,6 +492,196 @@ def render_entry(e, entries, mp, sources):
 </article>
 """
     return page(f'{e["title"]} – {TITLE}', body, root="../", description=e["summary"])
+
+
+
+def add_sheet(label="place"):
+    return f"""
+  <div id="addsheet" class="filters addsheet" hidden>
+    <div class="sheet-head"><b>Add a {label}</b><button type="button" class="sheet-x" id="add-close" aria-label="Close">&times;</button></div>
+    <form class="sheet-body" id="addform" autocomplete="off">
+      <p class="add-note">Your own entry, kept in this browser for 30 days. Nobody else sees it, and nothing is sent anywhere.</p>
+      <label class="field">Name<input name="title" required maxlength="80" placeholder="Villa Sciarra"></label>
+      <label class="field">What is it<select name="kind"><option value="palazzo">Palazzo</option><option value="villa">Villa</option><option value="castle">Castle or fort</option><option value="house">Historic house</option></select></label>
+      <label class="field">Street or square<input name="address" maxlength="90" placeholder="Via Calandrelli 35"></label>
+      <label class="field">Can you get in<select name="access"><option value="open">Open to visitors</option><option value="not-open">Not open</option></select></label>
+      <label class="field">Era<input name="era" maxlength="40" placeholder="17th century"></label>
+      <label class="field">Style<input name="style" maxlength="40" placeholder="Baroque"></label>
+      <label class="field wide">Why it is worth it<textarea name="note" rows="3" maxlength="400" placeholder="What you saw, what to look for."></textarea></label>
+      <label class="field wide">Photo link, if you have one<input name="photo" type="url" maxlength="400" placeholder="https://..."></label>
+    </form>
+    <div class="sheet-foot"><button type="button" id="add-cancel" class="btn line sm">Cancel</button><button type="button" id="add-save" class="btn solid sm">Save it</button></div>
+  </div>"""
+
+
+VKIND = {"villa": "Villa", "castle": "Castle", "house": "Historic house"}
+
+
+def villa_card(v, n):
+    phs = PHOTOS.get(v["id"]) or []
+    img = (f'<img src="{photo_src(phs[0], 800)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">'
+           if phs else "")
+    search = " ".join([v["title"], v["area"], v["summary"]] + v["styles"] + v["eras"]
+                      + v["architects"] + [f["name"] for f in v["families"]]).lower()
+    cls = "open" if v["access"] == "open" else "closed"
+    return (
+        f'<article class="vcard" data-id="{v["id"]}" data-access="{v["access"]}" data-kind="{v["kind"]}" '
+        f'data-eras="{esc("|".join(v["eras"]))}" data-styles="{esc("|".join(v["styles"]))}" '
+        f'data-name="{esc(v["title"])}" data-year="{v["sortYear"]}" data-search="{esc(search)}">'
+        f'<a class="vcard-photo" href="ville/{v["id"]}.html" aria-label="{esc(v["title"])}">'
+        f'{img}{art.motif(v["styles"][0] if v["styles"] else "Baroque", n)}'
+        f'<span class="vkind">{esc(VKIND.get(v["kind"], "Villa"))}</span></a>'
+        f'<div class="vcard-body"><h3><a href="ville/{v["id"]}.html">{esc(v["title"])}</a></h3>'
+        f'<p class="vsum">{esc(v["summary"])}</p>'
+        f'<p class="vmeta"><span class="dot {cls}"></span>{esc(ACCESS[v["access"]])} · {esc(v["area"])}</p></div></article>'
+    )
+
+
+def build_ville_index(ville):
+    n = len(ville)
+    n_open = sum(1 for v in ville if v["access"] == "open")
+    cards = "".join(villa_card(v, i + 1) for i, v in enumerate(ville))
+    rows = "".join(
+        f'<tr><td><a href="ville/{v["id"]}.html">{esc(v["title"])}</a></td>'
+        f'<td>{esc(VKIND.get(v["kind"], "Villa"))}</td><td>{esc(v["area"])}</td>'
+        f'<td>{esc(ACCESS[v["access"]])}</td></tr>' for v in ville)
+    body = f"""
+<section class="section vhead">
+  <div class="section-head">{eyebrow("Villas, houses and castles")}<h1>Out of the <em>street.</em></h1>
+  <p class="lede">A palazzo is a house wedged into a city block. These are the other kind: built for air, water and
+  a view, on ground the owner did not have to share. {n} of them here, {n_open} you can walk into.</p></div>
+</section>
+
+<section class="section">
+  <div class="prose">
+    <h2>What a villa was for</h2>
+    <p>The Roman villa suburbana was a device for leaving the city without going anywhere. Close enough to ride out
+    to after lunch, far enough for the air to change, and laid out so that the garden, not the street, was the thing
+    the building faced. The great families kept one of each: a palace for business and a villa for everything else.</p>
+    <p>The pattern held for four hundred years, through the banker’s pleasure house of the 1500s, the
+    cardinal-nephew’s gallery of the 1600s, the collector’s museum of the 1700s and the banker’s park of the 1800s.
+    What changed was who had the money. Castles and writers’ houses sit alongside them here because they answer the
+    same question from the other side: what people built in Rome when they wanted to be somewhere else, or when they
+    wanted not to be reached at all.</p>
+  </div>
+</section>
+
+<section class="section" id="browse">
+  <div class="sec-head">{eyebrow("The list")}<h2>Where to go</h2></div>
+  <div class="vtabs" role="group" aria-label="Show">
+    <button type="button" class="vtab on" data-f="all" aria-pressed="true">All <small>{n}</small></button>
+    <button type="button" class="vtab" data-f="open" aria-pressed="false">Open <small>{n_open}</small></button>
+    <button type="button" class="vtab" data-f="not-open" aria-pressed="false">Closed <small>{n - n_open}</small></button>
+    <button type="button" id="add-btn" class="btn line sm add-btn" aria-expanded="false" aria-controls="addsheet">+ Add a place</button>
+  </div>
+  {add_sheet("villa, house or castle")}
+  <div class="vgrid" id="vresults">{cards}</div>
+</section>
+
+<section class="section tint">
+  <div class="sec-head">{eyebrow("At a glance")}<h2>The whole list</h2></div>
+  <div class="vtable-wrap"><table class="vtable">
+    <thead><tr><th>Name</th><th>Kind</th><th>Where</th><th>Access</th></tr></thead>
+    <tbody>{rows}</tbody>
+  </table></div>
+</section>
+"""
+    return page(f"Villas, houses and castles – {TITLE}", body, current="ville", cls="ville",
+                description="The villas, historic houses and castles of Rome, open and closed, with their stories.")
+
+
+def render_villa(v, ville, sources):
+    claims = {c["id"]: c for c in v["claims"]}
+    order = []
+
+    def repl(m):
+        cid = m.group(1)
+        if cid not in order:
+            order.append(cid)
+        k = order.index(cid) + 1
+        return f'<sup class="cite"><a href="#claim-{cid}" title="Evidence {k}">{k}</a></sup>'
+
+    html = markdown.markdown(re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, v["_body"]))
+    for cid in (c["id"] for c in v["claims"]):
+        if cid not in order:
+            order.append(cid)
+    ev = []
+    for cid in order:
+        c = claims[cid]
+        cites = "".join(
+            f'<li><a href="../sources.html#{esc(ci["source"])}">{esc(sources[ci["source"]]["publisher"])}: '
+            f'{esc(sources[ci["source"]]["title"])}</a> <span class="locator">({esc(ci["locator"])})</span></li>'
+            for ci in c["citations"])
+        ev.append(f'<li id="claim-{cid}"><span class="badge cert-{c["certainty"]}">{esc(CERTAINTY[c["certainty"]])}</span> '
+                  f'{esc(c["text"])}<details class="mini"><summary>{len(c["citations"])} source'
+                  f'{"s" if len(c["citations"]) != 1 else ""}</summary><ul class="cites">{cites}</ul></details></li>')
+    srcs = "".join(f'<li><a href="../sources.html#{esc(x)}">{esc(sources[x]["publisher"])}: '
+                   f'{esc(sources[x]["title"])}</a></li>' for x in v["sources"])
+
+    phs = PHOTOS.get(v["id"]) or []
+    hero = (arch_photo(phs[0], root="../", w=1600, lazy=False, cap=True, zoom=True) if phs
+            else f'<div class="vhero-art">{art.motif(v["styles"][0] if v["styles"] else "Baroque", 3, big=True)}</div>')
+    gallery = ""
+    if len(phs) > 1:
+        gallery = ('<section class="vgallery"><h2>The place</h2><div class="vgal-grid">'
+                   + "".join(arch_photo(ph, root="../", w=1100, zoom=True) for ph in phs[1:]) + "</div></section>")
+    glance = "".join(f'<div class="gtile"><dt>{esc(g["label"])}</dt><dd>{esc(g["value"])}</dd></div>'
+                     for g in v.get("glance", []))
+    fams = "".join(f'<li>{esc(f["name"])} <span class="muted">({esc(f["role"])})</span></li>' for f in v["families"])
+    archs = "".join(f"<li>{esc(a)}</li>" for a in v["architects"]) or "<li class=\"muted\">Not recorded here</li>"
+    i = [x["id"] for x in ville].index(v["id"])
+    prev_, next_ = ville[i - 1], ville[(i + 1) % len(ville)]
+    pager = (f'<a class="pg prev" href="{prev_["id"]}.html"><small>Previous</small>{esc(prev_["title"])}</a>'
+             f'<a class="pg next" href="{next_["id"]}.html"><small>Next</small>{esc(next_["title"])}</a>')
+    body = f"""
+<article class="ventry">
+<header class="vhero">
+  <div class="vhero-img">{hero}</div>
+  <div class="vhero-copy">
+    <nav class="crumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../ville.html">Villas</a></nav>
+    <p class="vribbon">{esc(VKIND.get(v["kind"], "Villa"))} · {esc(ACCESS[v["access"]])}</p>
+    <h1>{esc(v["title"])}</h1>
+    <p class="lede">{esc(v["summary"])}</p>
+    <a class="addr-link" href="{maps_url(v)}" target="_blank" rel="noopener"
+       aria-label="Open {esc(v["title"])} on Google Maps"><span class="vaddr">{esc(v["address"])}</span>{EXT_ICON}</a>
+  </div>
+</header>
+
+<section class="vglance"><dl>{glance}</dl></section>
+
+<div class="vwrap">
+<div class="prose">{html}</div>
+
+{gallery}
+
+<section class="vfacts">
+  <h2>The file</h2>
+  <dl>
+    <dt>Built</dt><dd>{esc(v["built"])}</dd>
+    <dt>Era</dt><dd>{esc(", ".join(v["eras"]))}</dd>
+    <dt>Style</dt><dd>{esc(", ".join(v["styles"]))}</dd>
+    <dt>Where</dt><dd>{esc(v["area"])}</dd>
+    <dt>Visiting</dt><dd>{esc(v["visit"])}</dd>
+    <dt>Families and owners</dt><dd><ul>{fams}</ul></dd>
+    <dt>Architects</dt><dd><ul>{archs}</ul></dd>
+  </dl>
+</section>
+
+<section class="when">
+  <h2>Key dates</h2>
+  {art.ladder_html(v)}
+</section>
+
+<section class="backing">
+  <details class="acc" id="evidence"><summary><span>Evidence behind the facts</span><small>{len(ev)} claims</small></summary>
+  <ol class="evidence">{"".join(ev)}</ol></details>
+  <details class="acc" id="sources"><summary><span>Sources</span><small>{len(v["sources"])} listed</small></summary><ul>{srcs}</ul></details>
+</section>
+</div>
+<nav class="pager" aria-label="Other places">{pager}</nav>
+</article>
+"""
+    return page(f'{v["title"]} – {TITLE}', body, root="../", description=v["summary"], cls="ville")
 
 
 # ------------------------------------------------------------------ other pages
@@ -825,12 +1017,18 @@ def main():
     for d in dynasties:
         (DIST / "famiglie" / f'{d["id"]}.html').write_text(
             render_dynasty(d, dynasties, entries, sources), encoding="utf-8")
+    ville = sorted(load_entries(VILLE), key=lambda x: x["title"].lower()) if VILLE.exists() else []
+    if ville:
+        (DIST / "ville.html").write_text(build_ville_index(ville), encoding="utf-8")
+        (DIST / "ville").mkdir(parents=True, exist_ok=True)
+        for v in ville:
+            (DIST / "ville" / f'{v["id"]}.html').write_text(render_villa(v, ville, sources), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
     (DIST / "sources.html").write_text(build_sources(entries, sources, meta), encoding="utf-8")
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")
     for e in entries:
         (DIST / "palazzi" / f'{e["id"]}.html').write_text(render_entry(e, entries, mp, sources), encoding="utf-8")
-    print(f"Built {len(entries)} entries and {len(sources)} sources into {DIST}")
+    print(f"Built {len(entries)} entries, {len(ville)} villas and {len(sources)} sources into {DIST}")
 
 
 if __name__ == "__main__":
