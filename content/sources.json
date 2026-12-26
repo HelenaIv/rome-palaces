@@ -1811,6 +1811,636 @@
    "kind": "news",
    "accessed": "2026-12-26",
    "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-palatine",
+   "title": "Palatine Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palatine_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "itwp-palatino",
+   "title": "Palatino",
+   "publisher": "Wikipedia (Italian)",
+   "url": "https://it.wikipedia.org/wiki/Palatino",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "pcol-palatium",
+   "title": "‘Palatium’. Living on the Palatine from the Foundation of Rome to the Modern Age",
+   "publisher": "Parco archeologico del Colosseo",
+   "url": "https://colosseo.it/en/itineraries/palatium-living-on-the-palatine-from-the-foundation-of-rome-to-the-modern-age/",
+   "kind": "museum",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-palace-domitian",
+   "title": "Palace of Domitian",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palace_of_Domitian",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-apollo-palatinus",
+   "title": "Temple of Apollo Palatinus",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_Palatinus",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "er-palatine",
+   "title": "Palatine",
+   "publisher": "Encyclopaedia Romana, University of Chicago",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_romana/romanurbs/palatine.html",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "ww-septizodium",
+   "title": "Septizodium",
+   "publisher": "Wikiwand (Wikipedia)",
+   "url": "https://www.wikiwand.com/en/articles/Septizodium",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mc-jupiter",
+   "title": "Area of the temple of Jupiter Capitolinus",
+   "publisher": "Musei Capitolini",
+   "url": "https://museicapitolini.org/en/node/2528",
+   "kind": "museum",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mc-site",
+   "title": "The Capitoline Hill",
+   "publisher": "Musei Capitolini",
+   "url": "https://www.museicapitolini.org/en/node/158",
+   "kind": "museum",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-aracoeli",
+   "title": "The Basilica of Santa Maria in Aracoeli",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/places/basilica-santa-maria-aracoeli",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-campidoglio-q",
+   "title": "Campidoglio – Piazza Venezia",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/en/quartieri/campidoglio-piazza-venezia",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-capitol-legends",
+   "title": "The Capitoline Hill: a place of legends",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/page/capitoline-hill-place-legends",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-aventine",
+   "title": "Aventine Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aventine_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "tr-aventino",
+   "title": "Aventino",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/places/aventino",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-savello",
+   "title": "The Savello Park or the Orange Garden",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/places/savello-park-or-orange-garden",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-savello-it",
+   "title": "Parco Savello o Giardino degli Aranci",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/it/node/1925",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "ao-santa-sabina",
+   "title": "Basilica of Santa Sabina",
+   "publisher": "Atlas Obscura",
+   "url": "https://assets.atlasobscura.com/places/basilica-of-santa-sabina",
+   "kind": "travel-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-aventino-q",
+   "title": "Aventino – Terme di Caracalla – Circo Massimo",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/en/quartieri/aventinotermedicaracalla",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "ao-keyhole",
+   "title": "The Aventine Keyhole",
+   "publisher": "Atlas Obscura",
+   "url": "https://atlasobscura.com/places/the-aventine-keyhole-rome",
+   "kind": "travel-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-aventine-secession",
+   "title": "Aventine Secession (20th century)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aventine_Secession_(20th_century)",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-caelian",
+   "title": "Caelian Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caelian_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-tempio-claudio",
+   "title": "Tempio di Claudio",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/it/luoghi/tempio-di-claudio",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-ssgp",
+   "title": "Santi Giovanni e Paolo al Celio",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santi_Giovanni_e_Paolo,_Rome",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mo-ssgp",
+   "title": "Basilica dei Santi Giovanni e Paolo al Celio",
+   "publisher": "MuseiOnline",
+   "url": "https://www.museionline.info/tipologie-museo/basilica-dei-santi-giovanni-e-paolo-al-celio",
+   "kind": "guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mcid-ssr",
+   "title": "Basilica of St. Stephen in the Round on the Caelian Hill",
+   "publisher": "Media Center for Art History, Columbia University",
+   "url": "https://mcid.mcah.columbia.edu/node/220413",
+   "kind": "institution",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-villa-celimontana",
+   "title": "Villa Celimontana",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Villa_Celimontana",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-celio-rione",
+   "title": "Celio (rione of Rome)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Celio_(rione_of_Rome)",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-esquiline",
+   "title": "Esquiline Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Esquiline_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-maecenas-gardens",
+   "title": "Gardens of Maecenas",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gardens_of_Maecenas",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-campus-esquilinus",
+   "title": "Campus Esquilinus",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Campus_Esquilinus",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "penn-domus",
+   "title": "Ancient and Moderns in Rome’s Visual Culture",
+   "publisher": "University of Pennsylvania, History 230",
+   "url": "https://web.sas.upenn.edu/hist230-rome/11-ancient-and-moderns-in-romes-visual-culture/",
+   "kind": "study-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mm-smm",
+   "title": "Rome, S Maria Maggiore",
+   "publisher": "Medieval Mosaics",
+   "url": "https://medievalmosaics.com/mosaics/41",
+   "kind": "art-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-viminal",
+   "title": "Viminal Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viminal_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mnr-diocleziano",
+   "title": "Baths of Diocletian",
+   "publisher": "Museo Nazionale Romano",
+   "url": "https://museonazionaleromano.beniculturali.it/en/?p=3701",
+   "kind": "museum",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "mnr-certosa",
+   "title": "The Charterhouse of Santa Maria degli Angeli",
+   "publisher": "Museo Nazionale Romano",
+   "url": "https://museonazionaleromano.beniculturali.it/en/?p=3705",
+   "kind": "museum",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-diocleziano",
+   "title": "Terme di Diocleziano",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/it/luoghi/terme-di-diocleziano",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "gac-diocleziano",
+   "title": "Terme di Diocleziano",
+   "publisher": "Google Arts & Culture",
+   "url": "https://artsandculture.google.com/partner/terme-di-diocleziano",
+   "kind": "museum",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-viminale-palace",
+   "title": "Palazzo del Viminale",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_del_Viminale",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "int-termini",
+   "title": "Stazione Termini, 70 anni",
+   "publisher": "Internazionale",
+   "url": "https://www.internazionale.it/notizie/pasquale-cavorsi/2020/12/21/stazione-termini-70-anni",
+   "kind": "news",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-quirinal",
+   "title": "Quirinal Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quirinal_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "ww-quirinal",
+   "title": "Quirinal Hill",
+   "publisher": "Wikiwand (Wikipedia)",
+   "url": "https://wikiwand.com/en/articles/Quirinal",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-temple-quirinus",
+   "title": "Temple of Quirinus",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Quirinus",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "quir-storia",
+   "title": "The History",
+   "publisher": "Presidenza della Repubblica, Palazzo del Quirinale",
+   "url": "https://palazzo.quirinale.it/storia/storia_en.html",
+   "kind": "institution",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-quirinal-palace",
+   "title": "Quirinal Palace",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quirinal_Palace",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wv-quirinal",
+   "title": "Rom/Quirinal",
+   "publisher": "Wikivoyage (German)",
+   "url": "https://de.wikivoyage.org/wiki/Rom/Quirinal",
+   "kind": "travel-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-janiculum",
+   "title": "Janiculum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Janiculum",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-cannon",
+   "title": "The Janiculum Hill cannon",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/en/page/janiculum-hill-cannon",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-cannon-b",
+   "title": "Janiculum Hill",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/node/49749",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-fontanone",
+   "title": "Fontanone del Gianicolo (Mostra dell'Acqua Paola)",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/places/fontanone-del-gianicolo-mostra-dellacqua-paola",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-fontanone-es",
+   "title": "Fontanone del Gianicolo (Mostra dell'Acqua Paola)",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/es/places/fontanone-del-gianicolo-mostra-dellacqua-paola",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-aqua-traiana",
+   "title": "Aqua Traiana",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aqua_Traiana",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "uen-tempietto",
+   "title": "Donato Bramante, Tempietto",
+   "publisher": "Utah Education Network, Art history",
+   "url": "https://uen.pressbooks.pub/arth2720/chapter/bramante-tempietto/",
+   "kind": "study-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-villa-lante",
+   "title": "Villa Lante al Gianicolo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Villa_Lante_al_Gianicolo",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "avc-janiculum",
+   "title": "Janiculum",
+   "publisher": "A View On Cities",
+   "url": "https://aviewoncities.com/rome/janiculum",
+   "kind": "travel-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-vaticano-q",
+   "title": "Vaticano – Gianicolo – Prati",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/en/quartieri/prati-vaticano",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-pincian",
+   "title": "Pincian Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pincian_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "ww-pincian",
+   "title": "Pincian Hill",
+   "publisher": "Wikiwand (Wikipedia)",
+   "url": "https://wikiwand.com/en/articles/Pincio",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-pincio",
+   "title": "The Pincio terrace and promenade",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/en/node/1915",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-pincio-it",
+   "title": "Terrazza e Passeggiata del Pincio",
+   "publisher": "Turismo Roma",
+   "url": "https://www.turismoroma.it/it/luoghi/terrazza-e-passeggiata-del-pincio",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wir-pincio",
+   "title": "Pincian Terrace",
+   "publisher": "Walks Inside Rome",
+   "url": "https://www.walksinsiderome.com/?p=8887",
+   "kind": "tour-operator",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "ig-pincio",
+   "title": "Pincian Hill (Pincio)",
+   "publisher": "Italy Guides",
+   "url": "https://www.italyguides.it/en/lazio/rome/parks-and-gardens/villa-borghese/pincian-hill",
+   "kind": "travel-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-vatican-hill",
+   "title": "Vatican Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vatican_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-circus-nero",
+   "title": "Circus of Nero",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Circus_of_Nero",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "cia-vatican",
+   "title": "Holy See (Vatican City): images",
+   "publisher": "CIA World Factbook",
+   "url": "https://www.cia.gov/the-world-factbook/countries/holy-see-vatican-city/images",
+   "kind": "government",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-st-peters",
+   "title": "St. Peter's Basilica",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-vatican-necropolis",
+   "title": "Vatican Necropolis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vatican_Necropolis",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "vs-through-time",
+   "title": "Vatican City through time",
+   "publisher": "Vatican City State",
+   "url": "https://vaticanstate.va/en/state-and-government/history/vatican-city-through-time.html",
+   "kind": "government",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "wp-capitoline-hill",
+   "title": "Capitoline Hill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capitoline_Hill",
+   "kind": "reference",
+   "accessed": "2026-12-26",
+   "consulted": "page summary"
+  },
+  {
+   "id": "ral-gianicolo",
+   "title": "Casino Farnese al Gianicolo",
+   "publisher": "Roman Art Lover",
+   "url": "https://romeartlover.it/Vasi198a.htm",
+   "kind": "art-guide",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
+  },
+  {
+   "id": "tr-pincio-fr",
+   "title": "Terrasse et Promenade du Pincio",
+   "publisher": "Turismo Roma",
+   "url": "https://turismoroma.it/fr/places/terrasse-et-promenade-du-pincio",
+   "kind": "tourism-authority",
+   "accessed": "2026-12-26",
+   "consulted": "search-result excerpt only"
   }
  ]
 }

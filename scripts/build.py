@@ -13,7 +13,7 @@ from pathlib import Path
 import markdown
 
 import art
-from rome import (ACCESS, CERTAINTY, MARKER, ROOT, STATUS, VILLE, VISIT, era_order,
+from rome import (ACCESS, CERTAINTY, COLLI, HILL_STATUS, MARKER, ROOT, STATUS, VILLE, VISIT, era_order,
                   load_anatomy, load_dynasties, load_entries, load_map, load_pictures, load_schemas,
                   load_photos, load_sources, validate)
 
@@ -28,6 +28,7 @@ NAV = [
     ("anatomy.html", "Anatomy", "anatomy"),
     ("families.html", "Who built what", "families"),
     ("ville.html", "Villas", "ville"),
+    ("colli.html", "Hills", "colli"),
     ("dynasties.html", "Family trees", "dynasties"),
     ("sources.html", "Sources", "sources"),
     ("list.html", "My list", "list"),
@@ -535,8 +536,13 @@ def add_sheet(label="place"):
   </div>"""
 
 
-def build_list(entries, ville):
+def build_list(entries, ville, hills=()):
     cat = {}
+    for h in hills:
+        phs = PHOTOS.get("colle-" + h["id"]) or []
+        cat["h:" + h["id"]] = {"t": h["title"], "k": "Hill", "u": f'colli/{h["id"]}.html',
+                               "i": photo_src(phs[0], 640) if phs else "", "a": h["italian"],
+                               "o": True, "s": h["summary"], "m": hill_maps(h)}
     for e in entries:
         phs = PHOTOS.get(e["id"]) or []
         cat["p:" + e["id"]] = {"t": e["title"], "k": "Palazzo", "u": f'palazzi/{e["id"]}.html',
@@ -551,7 +557,7 @@ def build_list(entries, ville):
     body = f"""
 <section class="section list-page">
   <div class="sec-head">{eyebrow("Yours")}<h1>Want to go</h1>
-  <p class="lede">Tap the heart on any palazzo, villa, house or castle in the guide and it lands here. You can add
+  <p class="lede">Tap the heart on any palazzo, villa, house, castle or hill in the guide and it lands here. You can add
   places the guide doesn’t cover too. Everything stays in this browser for 30 days after you last touch it: no account,
   and nothing is sent anywhere.</p></div>
   <div class="list-tools">
@@ -764,6 +770,172 @@ def render_villa(v, ville, sources, mp):
 </article>
 """
     return page(f'{v["title"]} – {TITLE}', body, root="../", description=v["summary"], cls="ville")
+
+
+
+# ------------------------------------------------------------------ the hills
+
+ROMAN = "I II III IV V VI VII".split()
+
+
+def hill_maps(h):
+    from urllib.parse import quote_plus
+    q = {"gianicolo": "Gianicolo", "pincio": "Terrazza del Pincio", "vaticano": "Città del Vaticano"}.get(
+        h["id"], f'Colle {h["italian"]}' if h["id"] != "campidoglio" else "Campidoglio")
+    return "https://www.google.com/maps/search/?api=1&query=" + quote_plus(f"{q}, Roma, Italia")
+
+
+def hill_photos(h):
+    return PHOTOS.get("colle-" + h["id"]) or []
+
+
+def hill_card(h):
+    phs = hill_photos(h)
+    img = (f'<img src="{photo_src(phs[0], 800)}" alt="" loading="lazy">' if phs else "")
+    first = min(h["events"], key=lambda e: e["year"])
+    num = ROMAN[h["order"] - 1] if h["group"] == "seven" else ""
+    return (f'<article class="hcard {h["group"]}" data-id="{h["id"]}"><a class="hc-link" href="colli/{h["id"]}.html">'
+            f'<span class="hc-img">{img}</span>'
+            f'<span class="hc-body">{f"<b class=hc-num>{num}</b>" if num else ""}'
+            f'<span class="hc-it">{esc(h["italian"])}</span><span class="hc-en">{esc(h["title"])}</span>'
+            f'<span class="hc-tag">{esc(h["tagline"])}</span>'
+            f'<span class="hc-first">Earliest date here: {esc(art.fmt_year(first["year"], first.get("circa")))}</span>'
+            f'</span></a>{want_btn("h:" + h["id"], h["title"])}</article>')
+
+
+def build_colli_index(hills, mp):
+    seven = [h for h in hills if h["group"] == "seven"]
+    beyond = [h for h in hills if h["group"] == "beyond"]
+    n_ev = sum(len(h["events"]) for h in hills)
+    body = f"""
+<section class="chero">
+  <div class="chero-copy">
+    {eyebrow("The hills of Rome")}
+    <h1>Seven hills, <em>and three more.</em></h1>
+    <p class="lede">Every story in this guide happened on one of them. Here is each hill on its own: what was built on
+    it, what was lost, who lived there, and when it all began, with {n_ev} dated moments on the timelines.</p>
+    <p class="chero-jump"><a class="btn solid sm" href="#hills">The hills</a> <a class="btn line sm" href="#band">One timeline for all</a></p>
+  </div>
+  <div class="chero-map">{art.colli_map_svg(hills, mp)}</div>
+</section>
+
+<section class="section" id="hills">
+  <div class="sec-head">{eyebrow("I to VII")}<h2>The seven</h2>
+  <p class="lede">The Palatine, Capitoline, Aventine, Caelian, Esquiline, Viminal and Quirinal: the hills Rome counted as its own.</p></div>
+  <div class="hgrid">{"".join(hill_card(h) for h in seven)}</div>
+</section>
+
+<section class="section beyond-sec">
+  <div class="sec-head">{eyebrow("Beyond the seven")}<h2>Across the river and to the north</h2>
+  <p class="lede">Never part of the count, but as much a part of the city: the Janiculum and the Vatican across the
+  Tiber, and the Pincian, the old Hill of Gardens, to the north.</p></div>
+  <div class="hgrid">{"".join(hill_card(h) for h in beyond)}</div>
+</section>
+
+<section class="section tint" id="band">
+  <div class="sec-head">{eyebrow("Timeline")}<h2>Three thousand years, hill by hill</h2>
+  <p class="lede">Each line starts at the earliest date on record for that hill. The scale squeezes the deep past
+  so the busy centuries have room.</p></div>
+  {art.colli_band_html(hills)}
+</section>
+"""
+    return page(f"The hills of Rome – {TITLE}", body, current="colli", cls="colli",
+                description="The seven hills of Rome and three more: history, timelines, buildings past and present, and photographs.")
+
+
+def render_hill(h, hills, sources, mp, entries_by_href):
+    claims = {c["id"]: c for c in h["claims"]}
+    order = []
+
+    def repl(m):
+        cid = m.group(1)
+        if cid not in order:
+            order.append(cid)
+        k = order.index(cid) + 1
+        return f'<sup class="cite"><a href="#claim-{cid}" title="Evidence {k}">{k}</a></sup>'
+
+    html = markdown.markdown(re.sub(r"\{\{c:([a-z0-9-]+)\}\}", repl, h["_body"]))
+    for cid in claims:
+        if cid not in order:
+            order.append(cid)
+    ev = []
+    for cid in order:
+        c = claims[cid]
+        cites = "".join(
+            f'<li><a href="../sources.html#{esc(ci["source"])}">{esc(sources[ci["source"]]["publisher"])}: '
+            f'{esc(sources[ci["source"]]["title"])}</a> <span class="locator">({esc(ci["locator"])})</span></li>'
+            for ci in c["citations"])
+        ev.append(f'<li id="claim-{cid}"><span class="badge cert-{c["certainty"]}">{esc(CERTAINTY[c["certainty"]])}</span> '
+                  f'{esc(c["text"])}<details class="mini"><summary>{len(c["citations"])} source'
+                  f'{"s" if len(c["citations"]) != 1 else ""}</summary><ul class="cites">{cites}</ul></details></li>')
+    srcs = "".join(f'<li><a href="../sources.html#{esc(x)}">{esc(sources[x]["publisher"])}: '
+                   f'{esc(sources[x]["title"])}</a></li>' for x in h["sources"])
+    phs = hill_photos(h)
+    hero = arch_photo(phs[0], root="../", w=1800, lazy=False, cap=True, zoom=True) if phs else ""
+    gallery = ""
+    if len(phs) > 1:
+        gallery = ('<section class="hgallery" id="photos"><div class="sec-head">' + eyebrow("Photographs")
+                   + '<h2>On the hill</h2></div><div class="hgal-grid">'
+                   + "".join(arch_photo(ph, root="../", w=1100, zoom=True) for ph in phs[1:]) + "</div></section>")
+    glance = "".join(f'<div class="gtile"><dt>{esc(g["label"])}</dt><dd>{esc(g["value"])}</dd></div>' for g in h["glance"])
+    blds = "".join(
+        f'<li class="bl st-{b["status"]}"><span class="bl-st">{esc(HILL_STATUS[b["status"]])}</span>'
+        f'<strong>{esc(b["name"])}</strong><span class="bl-yr">{esc(b["years"])}</span>'
+        f'<a class="bl-ev" href="#claim-{b["claim"]}" aria-label="Evidence">source</a></li>' for b in h["buildings"])
+    rel = ""
+    if h["related"]:
+        rel = ('<section class="hrel"><h2>In this guide</h2><ul>' + "".join(
+            f'<li><a href="../{r["href"]}">{esc(r["label"])}</a></li>' for r in h["related"]
+            if r["href"] in entries_by_href) + "</ul></section>")
+    i = [x["id"] for x in hills].index(h["id"])
+    prev_, next_ = hills[i - 1], hills[(i + 1) % len(hills)]
+    pager = (f'<a class="pg prev" href="{prev_["id"]}.html"><small>Previous hill</small>{esc(prev_["title"])}</a>'
+             f'<a class="pg next" href="{next_["id"]}.html"><small>Next hill</small>{esc(next_["title"])}</a>')
+    num = ROMAN[h["order"] - 1] if h["group"] == "seven" else "Beyond the seven"
+    body = f"""
+<article class="hentry">
+<header class="hhero">
+  <div class="hhero-img">{hero}</div>
+  <div class="hhero-copy">
+    <nav class="crumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../colli.html">Hills</a></nav>
+    <p class="hnum">{esc(num)}</p>
+    <h1><span class="h-it">{esc(h["italian"])}</span><span class="h-en">{esc(h["title"])}</span></h1>
+    <p class="h-lat">{esc(h["latin"])}</p>
+    <p class="lede">{esc(h["summary"])}</p>
+    <p class="h-acts"><a class="addr-link" href="{hill_maps(h)}" target="_blank" rel="noopener" aria-label="Open {esc(h["title"])} on Google Maps"><span class="vaddr">On the map</span>{EXT_ICON}</a>
+    {want_btn("h:" + h["id"], h["title"], big=True)}</p>
+  </div>
+</header>
+
+<section class="vglance hglance"><dl>{glance}</dl></section>
+
+<div class="hwrap">
+<div class="hcols">
+  <div class="prose">{html}</div>
+  <aside class="hside">
+    <section class="htime"><h2>Timeline</h2>{art.colli_timeline_html(h)}</section>
+  </aside>
+</div>
+
+<section class="hbuild"><div class="sec-head">{eyebrow("Then and now")}<h2>What stands, what stood</h2></div>
+  <ul class="bl-list">{blds}</ul></section>
+
+{gallery}
+
+<section class="hwhere"><h2>Where it is</h2>{art.colli_map_svg(hills, mp, root="../", selected=h["id"])}</section>
+
+{rel}
+
+<section class="backing">
+  <details class="acc" id="evidence"><summary><span>Evidence behind the facts</span><small>{len(ev)} claims</small></summary>
+  <ol class="evidence">{"".join(ev)}</ol></details>
+  <details class="acc" id="sources"><summary><span>Sources</span><small>{len(h["sources"])} listed</small></summary><ul>{srcs}</ul></details>
+</section>
+</div>
+<nav class="pager" aria-label="Other hills">{pager}</nav>
+</article>
+"""
+    return page(f'{h["title"]} – {TITLE}', body, root="../", description=h["summary"], cls="colli")
 
 
 # ------------------------------------------------------------------ other pages
@@ -1006,16 +1178,22 @@ KIND_LABEL = {"art-guide": "Art guides", "guide": "Guides", "heritage-ngo": "Her
               "travel-guide": "Travel guides"}
 
 
-def build_sources(entries, sources, meta):
+def build_sources(entries, sources, meta, ville=(), hills=()):
     used = {}
     for e in entries:
         for s in e["sources"]:
             used.setdefault(s, []).append(e)
+    for e in ville:
+        for s in e["sources"]:
+            used.setdefault(s, []).append(dict(e, _dir="ville"))
+    for e in hills:
+        for s in e["sources"]:
+            used.setdefault(s, []).append(dict(e, _dir="colli"))
     anatomy_ids = {c["source"] for st in load_anatomy()["steps"] for c in st["citations"]}
     groups = {}
     for sid in sorted(sources, key=lambda k: (sources[k]["publisher"].lower(), sources[k]["title"].lower())):
         s_ = sources[sid]
-        cited = [f'<a href="palazzo/{e["id"]}.html">{esc(short(e["title"]))}</a>'.replace("palazzo/", "palazzi/") for e in used.get(sid, [])]
+        cited = [f'<a href="{e.get("_dir", "palazzi")}/{e["id"]}.html">{esc(short(e["title"]) if e.get("_dir") != "colli" else e["title"])}</a>' for e in used.get(sid, [])]
         if sid in anatomy_ids:
             cited.append('<a href="anatomy.html">Anatomy</a>')
         groups.setdefault(s_["kind"], []).append(
@@ -1105,13 +1283,20 @@ def main():
         (DIST / "ville").mkdir(parents=True, exist_ok=True)
         for v in ville:
             (DIST / "ville" / f'{v["id"]}.html').write_text(render_villa(v, ville, sources, mp), encoding="utf-8")
-    (DIST / "list.html").write_text(build_list(entries, ville), encoding="utf-8")
+    hills = sorted(load_entries(COLLI), key=lambda h: h["order"]) if COLLI.exists() else []
+    if hills:
+        hrefs = {f'palazzi/{e["id"]}.html' for e in entries} | {f'ville/{v["id"]}.html' for v in ville}
+        (DIST / "colli.html").write_text(build_colli_index(hills, mp), encoding="utf-8")
+        (DIST / "colli").mkdir(parents=True, exist_ok=True)
+        for h in hills:
+            (DIST / "colli" / f'{h["id"]}.html').write_text(render_hill(h, hills, sources, mp, hrefs), encoding="utf-8")
+    (DIST / "list.html").write_text(build_list(entries, ville, hills), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
-    (DIST / "sources.html").write_text(build_sources(entries, sources, meta), encoding="utf-8")
+    (DIST / "sources.html").write_text(build_sources(entries, sources, meta, ville, hills), encoding="utf-8")
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")
     for e in entries:
         (DIST / "palazzi" / f'{e["id"]}.html').write_text(render_entry(e, entries, mp, sources), encoding="utf-8")
-    print(f"Built {len(entries)} entries, {len(ville)} villas and {len(sources)} sources into {DIST}")
+    print(f"Built {len(entries)} entries, {len(ville)} villas, {len(hills)} hills and {len(sources)} sources into {DIST}")
 
 
 if __name__ == "__main__":

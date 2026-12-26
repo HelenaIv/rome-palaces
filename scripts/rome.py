@@ -14,6 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 ENTRIES = CONTENT / "palazzi"
 VILLE = ENTRIES.parent / "ville"
+COLLI = ENTRIES.parent / "colli"
+HILL_STATUS = {"standing": "Standing", "ruin": "Ruins to see", "lost": "Gone"}
+HILL_KINDS = {"built", "lost", "event", "people"}
 
 ACCESS = {"open": "Open to the public", "not-open": "Not open"}
 VISIT = [
@@ -210,6 +213,64 @@ def validate():
         if body.count("\n## ") + (1 if body.lstrip().startswith("## ") else 0) < 3:
             errors.append(f"{name}: the story needs at least three '## ' sections")
 
+
+    colli = load_entries(COLLI) if COLLI.exists() else []
+    hill_ids = set()
+    for h in colli:
+        name = "colli/" + h["_file"]
+        for key in ("id", "title", "italian", "latin", "group", "order", "tagline", "summary", "glance",
+                    "events", "buildings", "related", "claims", "sources"):
+            if key not in h:
+                errors.append(f"{name}: missing field '{key}'")
+        if any(k not in h for k in ("id", "claims", "events", "buildings", "sources")):
+            continue
+        if h["id"] != Path(h["_file"]).stem:
+            errors.append(f"{name}: id does not match the file name")
+        hill_ids.add(h["id"])
+        if h.get("group") not in ("seven", "beyond"):
+            errors.append(f"{name}: group must be seven or beyond")
+        cids, cited = set(), set()
+        for c in h["claims"]:
+            cid = c.get("id")
+            if not cid or cid in cids:
+                errors.append(f"{name}: missing or duplicate claim id '{cid}'")
+            cids.add(cid)
+            if c.get("certainty") not in CERTAINTY:
+                errors.append(f"{name}: claim {cid} has bad certainty")
+            for cit in c.get("citations") or []:
+                if cit.get("source") not in sources:
+                    errors.append(f"{name}: claim {cid} cites unknown source '{cit.get('source')}'")
+                if not cit.get("locator"):
+                    errors.append(f"{name}: claim {cid} has a citation without locator")
+                cited.add(cit.get("source"))
+            if not c.get("citations"):
+                errors.append(f"{name}: claim {cid} has no citation")
+        for ev in h["events"]:
+            if not isinstance(ev.get("year"), int):
+                errors.append(f"{name}: event year must be an integer")
+            if ev.get("claim") not in cids:
+                errors.append(f"{name}: event '{ev.get('label')}' points at unknown claim")
+            if ev.get("kind") not in HILL_KINDS or ev.get("certainty") not in CERTAINTY:
+                errors.append(f"{name}: event '{ev.get('label')}' has bad kind or certainty")
+        for b in h["buildings"]:
+            if b.get("status") not in HILL_STATUS or b.get("claim") not in cids:
+                errors.append(f"{name}: building '{b.get('name')}' has bad status or claim")
+        for sid in cited - set(h["sources"]):
+            errors.append(f"{name}: source '{sid}' is cited but not listed")
+        for sid in set(h["sources"]) - cited:
+            warnings.append(f"{name}: source '{sid}' is listed but not cited")
+        used = set(MARKER.findall(h["_body"]))
+        for cid in used - cids:
+            errors.append(f"{name}: body cites undefined claim '{cid}'")
+        for cid in cids - used:
+            warnings.append(f"{name}: claim '{cid}' is not cited in the body")
+        if h["_body"].count("\n## ") + (1 if h["_body"].lstrip().startswith("## ") else 0) < 3:
+            errors.append(f"{name}: the story needs at least three '## ' sections")
+        low = (h["_body"] + json.dumps([h["claims"], h["summary"]])).lower()
+        for t in BANNED_TERMS:
+            if t in low:
+                errors.append(f"{name}: banned term '{t}'")
+    seen_ids |= {"colle-" + x for x in hill_ids}
 
     mp = load_map()
     villa_ids = {e.get("id") for e in (load_entries(VILLE) if VILLE.exists() else [])}

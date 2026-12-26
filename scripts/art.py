@@ -765,3 +765,135 @@ def tree_svg(dyn):
         parts.append('</g>')
     parts.append('</svg>')
     return "".join(parts)
+
+
+# ---------------------------------------------------------------- the hills
+
+def fmt_year(y, circa=False):
+    c = "c. " if circa else ""
+    if y < 0:
+        return f"{c}{-y} BC"
+    if y < 500:
+        return f"{c}AD {y}"
+    return f"{c}{y}"
+
+
+HILL_ERAS = [(-10000, -509, "Before the Republic"), (-509, -27, "Republic"), (-27, 476, "Empire"),
+             (476, 1400, "Middle Ages"), (1400, 1800, "Renaissance and Baroque"), (1800, 3000, "Modern Rome")]
+
+
+def hill_era(y):
+    for a, b, name in HILL_ERAS:
+        if a <= y < b:
+            return name
+    return HILL_ERAS[-1][2]
+
+
+def colli_map_svg(hills, mp, root="", selected=None, mini=False):
+    """An illustrated relief map: each hill drawn as nested contour rings, the Tiber, a few landmarks."""
+    b = mp["colliBounds"]
+    W = 900
+    kx = 83.0 * 1000  # metres per degree of longitude at Rome
+    ky = 111.0 * 1000
+    H = round(W * (b["latMax"] - b["latMin"]) * ky / ((b["lonMax"] - b["lonMin"]) * kx))
+    sx = W / ((b["lonMax"] - b["lonMin"]) * kx)  # px per metre
+
+    def P(lon, lat):
+        return ((lon - b["lonMin"]) / (b["lonMax"] - b["lonMin"]) * W,
+                (b["latMax"] - lat) / (b["latMax"] - b["latMin"]) * H)
+
+    river = _smooth([P(lo, la) for lo, la in mp["colliRiver"]])
+    p = [f'<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">'
+         f'<path d="M0 0V7" class="hatch"/></pattern></defs>',
+         f'<rect class="cm-bg" width="{W}" height="{H}"/>']
+    for gx in range(0, W + 1, 90):
+        p.append(f'<path class="cm-grid" d="M{gx} 0V{H}"/>')
+    for gy in range(0, H + 1, 90):
+        p.append(f'<path class="cm-grid" d="M0 {gy}H{W}"/>')
+    p.append(f'<path class="cm-river-wide" d="{river}"/><path class="cm-river" d="{river}"/>'
+             f'<path id="cm-rp" d="{river}" fill="none" stroke="none"/>'
+             f'<text class="cm-water" dy="-9"><textPath href="#cm-rp" startOffset="24%">TEVERE</textPath></text>')
+    by_id = {h["id"]: h for h in hills}
+    order = sorted(hills, key=lambda h: -mp["colli"][h["id"]]["rx"] * mp["colli"][h["id"]]["ry"])
+    labels = []
+    for h in order:
+        g = mp["colli"][h["id"]]
+        cx, cy = P(*g["c"])
+        rx, ry = g["rx"] * sx, g["ry"] * sx
+        cls = "hill " + h["group"]
+        if selected == h["id"]:
+            cls += " sel"
+        elif selected:
+            cls += " dim"
+        rings = []
+        for k, f_ in enumerate((1.0, 0.74, 0.5, 0.27)):
+            rings.append(f'<ellipse class="ring r{k}" rx="{rx*f_:.1f}" ry="{ry*f_:.1f}"/>')
+        hatch = f'<ellipse class="hatched" rx="{rx:.1f}" ry="{ry:.1f}" fill="url(#hatch)"/>'
+        p.append(f'<a class="{cls}" href="{root}colli/{h["id"]}.html" data-id="{h["id"]}" '
+                 f'aria-label="{esc(h["title"])}"><title>{esc(h["title"])} · {esc(h["italian"])}</title>'
+                 f'<g transform="translate({cx:.1f} {cy:.1f}) rotate({g["rot"]})">{hatch}{"".join(rings)}</g></a>')
+        lx, ly = cx + g["lab"][0], cy + g["lab"][1]
+        n = h["order"]
+        labels.append(f'<a class="hill-lab {h["group"]}{" sel" if selected == h["id"] else ""}{" dim" if selected and selected != h["id"] else ""}" '
+                      f'href="{root}colli/{h["id"]}.html" tabindex="-1" aria-hidden="true">'
+                      f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle">{esc(h["italian"].replace("Colle ", "").upper())}</text>'
+                      f'<text class="n" x="{lx:.1f}" y="{ly + 17:.1f}" text-anchor="middle">{"I II III IV V VI VII".split()[n - 1] if n <= 7 else "·"}</text></a>')
+    if not mini:
+        for lm in mp["colliLandmarks"]:
+            x, y = P(lm["lon"], lm["lat"])
+            p.append(f'<g class="cm-lm"><rect x="{x-3.5:.1f}" y="{y-3.5:.1f}" width="7" height="7" transform="rotate(45 {x:.1f} {y:.1f})"/>'
+                     f'<text x="{x+9:.1f}" y="{y+4:.1f}">{esc(lm["name"])}</text></g>')
+    p.extend(labels)
+    p.append(f'<g class="cm-north" transform="translate({W-40} 46)"><path d="M0 14L-7 -4H7Z"/><text y="30" text-anchor="middle">N</text></g>')
+    bar = 500 * sx
+    p.append(f'<g class="cm-scale" transform="translate(30 {H-30})"><path d="M0 0H{bar:.1f}M0 -5V5M{bar:.1f} -5V5"/>'
+             f'<text x="{bar/2:.1f}" y="-9" text-anchor="middle">500 m, roughly</text></g>')
+    return (f'<svg class="colli-map{" mini" if mini else ""}" viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Illustrated map of the hills of Rome">{"".join(p)}</svg>')
+
+
+_BRK = [(-1600, 0.0), (-500, 0.14), (0, 0.30), (500, 0.44), (1000, 0.56), (1500, 0.68), (2030, 1.0)]
+
+
+def _tx(y):
+    for (a, fa), (b, fb) in zip(_BRK, _BRK[1:]):
+        if y <= b:
+            return fa + (max(y, a) - a) / (b - a) * (fb - fa)
+    return 1.0
+
+
+def colli_band_html(hills):
+    """Every hill on one shared timeline, one lane each; a dot per dated event."""
+    ticks = "".join(f'<span class="tk" style="left:{_tx(y)*100:.2f}%">{fmt_year(y) if y else "AD 1"}</span>'
+                    for y in (-1500, -500, 0, 500, 1000, 1500, 2000))
+    rows = []
+    for h in hills:
+        evs = sorted(h["events"], key=lambda e: e["year"])
+        first = _tx(evs[0]["year"])
+        dots = "".join(
+            f'<button type="button" class="bd k-{e["kind"]}" style="left:{_tx(e["year"])*100:.2f}%" '
+            f'data-y="{esc(fmt_year(e["year"], e.get("circa")))}" data-l="{esc(e["label"])}" data-h="{esc(h["title"])}" '
+            f'aria-label="{esc(fmt_year(e["year"], e.get("circa")))}: {esc(e["label"])}"></button>' for e in evs)
+        rows.append(f'<li class="lane {h["group"]}"><a class="ln" href="colli/{h["id"]}.html">{esc(h["italian"])}</a>'
+                    f'<div class="track"><span class="life" style="left:{first*100:.2f}%"></span>{dots}</div></li>')
+    return (f'<div class="band"><div class="band-axis">{ticks}</div><ol class="lanes">{"".join(rows)}</ol>'
+            f'<p class="band-read" aria-live="polite">Tap a dot to read what happened.</p>'
+            f'<ul class="band-key"><li><i class="k-built"></i>Built</li><li><i class="k-lost"></i>Lost or destroyed</li>'
+            f'<li><i class="k-people"></i>People</li><li><i class="k-event"></i>Events</li></ul></div>')
+
+
+KIND_WORD = {"built": "Built", "lost": "Lost", "people": "People", "event": "Event"}
+
+
+def colli_timeline_html(h):
+    out, era = [], None
+    for e in sorted(h["events"], key=lambda v: v["year"]):
+        er = hill_era(e["year"])
+        if er != era:
+            out.append(f'<li class="era"><span>{esc(er)}</span></li>')
+            era = er
+        alts = "".join(f" / {fmt_year(a)}" for a in e.get("alts", []))
+        out.append(f'<li class="tev k-{e["kind"]} ev-{e["certainty"]}"><b class="ty">{esc(fmt_year(e["year"], e.get("circa")))}{esc(alts)}</b>'
+                   f'<span class="tdot"></span><div><span class="tk">{KIND_WORD[e["kind"]]}</span>'
+                   f'<strong><a href="#claim-{e["claim"]}">{esc(e["label"])}</a></strong></div></li>')
+    return f'<ol class="htl">{"".join(out)}</ol>'

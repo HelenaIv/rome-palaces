@@ -649,3 +649,37 @@
   });
   apply();
 })();
+
+/* ------------------------------------------------ hills: read a dot on the shared timeline */
+(function () {
+  var band = document.querySelector('.band');
+  if (!band) return;
+  var out = band.querySelector('.band-read');
+  function show(list) {
+    Array.prototype.forEach.call(band.querySelectorAll('.bd.on'), function (b) { b.classList.remove('on'); });
+    list.forEach(function (b) { b.classList.add('on'); });
+    out.innerHTML = '<span class="br-h">' + list[0].dataset.h + '</span>' + list.map(function (b) {
+      return '<span class="br-e"><b>' + b.dataset.y + '</b> ' + b.dataset.l + '</span>';
+    }).join('');
+  }
+  // A tap anywhere on a lane reads every event within a finger's width of it,
+  // so dots that overlap on a phone can all be read.
+  band.addEventListener('click', function (ev) {
+    var track = ev.target.closest('.track');
+    if (!track) return;
+    var x = ev.clientX, near = [];
+    Array.prototype.forEach.call(track.querySelectorAll('.bd'), function (b) {
+      var r = b.getBoundingClientRect(), c = r.left + r.width / 2;
+      if (Math.abs(c - x) <= 14) near.push([Math.abs(c - x), b]);
+    });
+    if (!near.length) return;
+    near.sort(function (a, b) { return a[0] - b[0]; });
+    var list = near.map(function (n) { return n[1]; });
+    list.sort(function (a, b) { return a.style.left.localeCompare(b.style.left, undefined, { numeric: true }); });
+    show(list);
+  });
+  band.addEventListener('keydown', function (ev) {
+    var b = ev.target.closest && ev.target.closest('.bd');
+    if (b && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); show([b]); }
+  });
+})();
