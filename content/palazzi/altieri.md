@@ -63,10 +63,6 @@ sources: [wp-altieri, tr-altieri-it, tr-altieri-es, ral-altieri]
 
 Giambattista Altieri had been made a cardinal by Urban VIII and found the family house too small for the rank, so in 1650 he put **Giovanni Antonio de Rossi** to work on it.{{c:altieri-begin}} What turned a renovation into one of the largest palaces of Baroque Rome was an election: when **Clement X** became pope in 1670, his cardinal-nephew Paluzzo Paluzzi Altieri degli Albertoni carried the building much further.{{c:altieri-clement}} The front it ended up with faces the church of the Gesù across the square.{{c:altieri-facade}}
 
-
-
-{{img:altieri-p07}}
-
 ## The widow in the façade
 
 Romans tell a story about the two small windows that sit above the main ones on the right of the entrance. A **widow** called Berta lived in a little house on that spot and would not sell, so De Rossi built the palace around her. The tale comes from guidebook tradition rather than documents, and it is repeated because it fits what the stonework looks like.{{c:altieri-berta}}

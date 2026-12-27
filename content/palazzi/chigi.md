@@ -77,10 +77,6 @@ sources: [wp-chigi]
 
 Building on this corner of Piazza Colonna started in 1562 under **Giacomo della Porta**.{{c:chigi-begin}} The patron who shaped it was Pietro Aldobrandini, a consistorial lawyer and brother of the future Clement VIII, who bought a house on Via del Corso in January 1578 and handed the work to **Matteo Bartolini**. The property slipped out of the family after his death, was carried on by its new owner Paolo Fossano, and came back in 1616 when Cardinal Pietro Aldobrandini repurchased it and resumed building.{{c:chigi-aldobrandini}}
 
-
-
-{{img:chigi-p01}}
-
 ## Bankers from Siena
 
 The Chigi, bankers from Siena, bought the palace in 1659 and had **Felice della Greca** and **Giovanni Battista Contini** rework it into the five-storey building with its broad stair to the living rooms.{{c:chigi-chigi}} In the courtyard stands a fountain by **Giacomo della Porta** that proved popular enough to be copied across Rome and other Italian cities.{{c:chigi-court}}

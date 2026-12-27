@@ -2,6 +2,26 @@
  "note": "Photos are hot-linked from Wikimedia Commons and shown with author, licence and a link to the file page. Every licence was read from the Commons API; captions describe what the Commons file title or description says. Not every photo has been looked at by the author of this guide, so check each one on the page.",
  "photos": [
   {
+   "id": "borghese-pinciana-ext1",
+   "palazzo": "borghese-pinciana",
+   "file": "Museo Galleria Borghese Roma.jpg",
+   "caption": "The casino lit up at dusk",
+   "author": "Stella aboaf",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
+   "id": "borghese-pinciana-ext2",
+   "palazzo": "borghese-pinciana",
+   "file": "Galleria Borghese3.jpg",
+   "caption": "Statues and reliefs set into the front",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
    "id": "borghese-pinciana-p01",
    "palazzo": "borghese-pinciana",
    "flickr": "5681/30073310634_38e09cfb9b",
@@ -132,6 +152,16 @@
    "license": "Unsplash License",
    "license_url": "https://unsplash.com/license",
    "checked": "Free Unsplash photo, looked at before use, 2026-12-26"
+  },
+  {
+   "id": "casino-aurora-ext1",
+   "palazzo": "casino-aurora",
+   "file": "Villa Aurora, about 1900 - Archivio Accademia delle Scienze Torino, Millon 64 05 098.jpg",
+   "caption": "The casino in its garden, photographed about 1900",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
   },
   {
    "id": "casino-aurora-p01",
@@ -316,6 +346,18 @@
    "checked": "Free Unsplash photo, looked at before use, 2026-12-26"
   },
   {
+   "id": "farnesina-p09",
+   "palazzo": "farnesina",
+   "flickr": "4171/34029492720_1a83def87b",
+   "source": "Flickr",
+   "page": "https://www.flickr.com/photos/dalbera/34029492720/",
+   "caption": "The villa from the garden",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
+  },
+  {
    "id": "farnesina-p01",
    "palazzo": "farnesina",
    "flickr": "2891/33458074643_1cee3d84b1",
@@ -412,16 +454,24 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
-   "id": "farnesina-p09",
-   "palazzo": "farnesina",
-   "flickr": "4171/34029492720_1a83def87b",
-   "source": "Flickr",
-   "page": "https://www.flickr.com/photos/dalbera/34029492720/",
-   "caption": "The villa from the garden",
+   "id": "giulia-ext1",
+   "palazzo": "giulia",
+   "file": "Villa Giulia (Roma) 2.jpg",
+   "caption": "Vignola’s entrance front of the villa",
+   "author": "Mongolo1984",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
+   "id": "giulia-ext2",
+   "palazzo": "giulia",
+   "file": "La façade extérieure de la Villa Giulia (Rome) (5883873496).jpg",
+   "caption": "The villa front from the street",
    "author": "Jean-Pierre Dalbéra",
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0",
-   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
   },
   {
    "id": "giulia-p01",
@@ -682,6 +732,16 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "villa-albani-p03",
+   "palazzo": "villa-albani",
+   "file": "Villa Albani 1030546.JPG",
+   "caption": "The approach to the casino",
+   "author": "Lalupa",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
+  },
+  {
    "id": "villa-albani-p01",
    "palazzo": "villa-albani",
    "file": "Anton Raphael Mengs - Parnassus (FondazioneTorlonia).jpg",
@@ -699,16 +759,6 @@
    "author": "Fortepan",
    "license": "Public domain",
    "license_url": "",
-   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
-  },
-  {
-   "id": "villa-albani-p03",
-   "palazzo": "villa-albani",
-   "file": "Villa Albani 1030546.JPG",
-   "caption": "The approach to the casino",
-   "author": "Lalupa",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
   },
   {
@@ -986,6 +1036,16 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "altemps-ext1",
+   "palazzo": "altemps",
+   "file": "Roma 2011 08 07 Palazzo Altemps.jpg",
+   "caption": "The palace and its rooftop belvedere tower",
+   "author": "Blackcat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
    "id": "altemps-p01",
    "palazzo": "altemps",
    "flickr": "5555/29675925804_0c8ecbe249",
@@ -1082,6 +1142,16 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "altieri-ext1",
+   "palazzo": "altieri",
+   "file": "Pigna - Palazzo Altieri 1020544.JPG",
+   "caption": "The long front on Piazza del Gesù",
+   "author": "Lalupa",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
    "id": "altieri-p01",
    "palazzo": "altieri",
    "file": "Palazzo Altieri fresco by Canuti.jpg",
@@ -1142,14 +1212,14 @@
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
   },
   {
-   "id": "altieri-p07",
-   "palazzo": "altieri",
-   "file": "Roma-palazzoaltieri.jpg",
-   "caption": "The long front on Piazza del Gesù",
-   "author": "Anthony Majanlahti",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0",
-   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
+   "id": "barberini-ext1",
+   "palazzo": "barberini",
+   "file": "Roma - Palazzo Barberini - 2025-10-14 003.jpg",
+   "caption": "Bernini’s front among the palms",
+   "author": "C_messier",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
   },
   {
    "id": "barberini-p01",
@@ -1248,6 +1318,18 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "borghese-p03",
+   "palazzo": "borghese",
+   "flickr": "65535/48077154397_f02552c948",
+   "source": "Flickr",
+   "page": "https://www.flickr.com/photos/warrenlemay/48077154397/",
+   "caption": "The narrow end of the palace, which Romans call the harpsichord",
+   "author": "Warren LeMay",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
+  },
+  {
    "id": "borghese-p01",
    "palazzo": "borghese",
    "flickr": "4829/45900621952_55bea81aef",
@@ -1269,18 +1351,6 @@
    "author": "Luigi Guarino",
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0",
-   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
-  },
-  {
-   "id": "borghese-p03",
-   "palazzo": "borghese",
-   "flickr": "65535/48077154397_f02552c948",
-   "source": "Flickr",
-   "page": "https://www.flickr.com/photos/warrenlemay/48077154397/",
-   "caption": "The narrow end of the palace, which Romans call the harpsichord",
-   "author": "Warren LeMay",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
@@ -1338,6 +1408,16 @@
    "license": "CC BY-SA 3.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
+  },
+  {
+   "id": "braschi-ext1",
+   "palazzo": "braschi",
+   "file": "Palais Braschi - Rome (IT62) - 2021-08-29 - 2.jpg",
+   "caption": "The palace on Piazza di San Pantaleo",
+   "author": "Chabe01",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
   },
   {
    "id": "braschi-p01",
@@ -1452,6 +1532,18 @@
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
   },
   {
+   "id": "cancelleria-p09",
+   "palazzo": "cancelleria",
+   "flickr": "65535/52854259954_09faa35060",
+   "source": "Flickr",
+   "page": "https://www.flickr.com/photos/kentwang/52854259954/",
+   "caption": "The travertine front on the piazza",
+   "author": "Kent Wang",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
+  },
+  {
    "id": "cancelleria-p01",
    "palazzo": "cancelleria",
    "flickr": "65535/52854260444_e874dbcbd1",
@@ -1540,18 +1632,6 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
-   "id": "cancelleria-p09",
-   "palazzo": "cancelleria",
-   "flickr": "65535/52854259954_09faa35060",
-   "source": "Flickr",
-   "page": "https://www.flickr.com/photos/kentwang/52854259954/",
-   "caption": "The travertine front on the piazza",
-   "author": "Kent Wang",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
-  },
-  {
    "id": "cancelleria-p10",
    "palazzo": "cancelleria",
    "file": "Palazzo della cancelleria, roma, cortile 06 stemma riario.JPG",
@@ -1560,6 +1640,26 @@
    "license": "CC BY-SA 3.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
+  },
+  {
+   "id": "capitolini-ext1",
+   "palazzo": "capitolini",
+   "file": "Palazzo dei Conservatori in Rome (1).jpg",
+   "caption": "The Palazzo dei Conservatori lit up at night",
+   "author": "Tournasol7",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
+   "id": "capitolini-ext2",
+   "palazzo": "capitolini",
+   "file": "Piazza del Campidoglio - Palazzo dei Conservatori - panoramio.jpg",
+   "caption": "Michelangelo’s giant pilasters on the Palazzo dei Conservatori in evening sun",
+   "author": "Mister No",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
   },
   {
    "id": "capitolini-p01",
@@ -1820,6 +1920,26 @@
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
   },
   {
+   "id": "colonna-ext1",
+   "palazzo": "colonna",
+   "file": "Roma - Palazzo Colonna - 2024-09-26 22-03-29 001.JPG",
+   "caption": "The palace on Piazza dei Santi Apostoli",
+   "author": "Parsifall",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
+   "id": "colonna-ext2",
+   "palazzo": "colonna",
+   "file": "Roma - Palazzo Colonna - 2024-09-26 22-03-29 014.jpg",
+   "caption": "The fountain in the palace courtyard",
+   "author": "Parsifall",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
    "id": "colonna-p01",
    "palazzo": "colonna",
    "flickr": "65535/52831623449_6a4eea4d3b",
@@ -1972,6 +2092,26 @@
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
   },
   {
+   "id": "corsini-ext1",
+   "palazzo": "corsini",
+   "file": "Palazzo Corsini rear entrance angle AvL.JPG",
+   "caption": "The garden front of the palace, among the palms",
+   "author": "AlexanderVanLoon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
+   "id": "corsini-ext2",
+   "palazzo": "corsini",
+   "file": "2016 Palazzo Corsini - Lungara 02.jpg",
+   "caption": "The long front on Via della Lungara",
+   "author": "Jordiferrer",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
    "id": "corsini-p01",
    "palazzo": "corsini",
    "file": "Palazzo corsini alla lungara, atrio e scalone, 01.JPG",
@@ -2050,6 +2190,26 @@
    "license": "CC BY-SA 3.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
+  },
+  {
+   "id": "doria-pamphilj-ext1",
+   "palazzo": "doria-pamphilj",
+   "file": "Roma-palazzodoriapamphili.jpg",
+   "caption": "The Rococo front on Via del Corso",
+   "author": "antmoose",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
+   "id": "doria-pamphilj-ext2",
+   "palazzo": "doria-pamphilj",
+   "file": "De Corso a Ponte Vittorio Emanuele II 26.jpg",
+   "caption": "The palace name over the main portal on the Corso",
+   "author": "Álvaro de la Paz Franco",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
   },
   {
    "id": "doria-pamphilj-p01",
@@ -2160,6 +2320,16 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "farnese-p03",
+   "palazzo": "farnese",
+   "file": "Le Palais Farnèse à Rome (5974253943).jpg",
+   "caption": "The palace in afternoon light, with Michelangelo’s cornice",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
+  },
+  {
    "id": "farnese-p01",
    "palazzo": "farnese",
    "file": "Volta della Galleria Farnese dopo il restauro del 2015.jpg",
@@ -2177,16 +2347,6 @@
    "author": "Fabrizio Faraco",
    "license": "CC BY 3.0",
    "license_url": "https://creativecommons.org/licenses/by/3.0",
-   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
-  },
-  {
-   "id": "farnese-p03",
-   "palazzo": "farnese",
-   "file": "Le Palais Farnèse à Rome (5974253943).jpg",
-   "caption": "The palace in afternoon light, with Michelangelo’s cornice",
-   "author": "Jean-Pierre Dalbéra",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0",
    "checked": "Licence read from the Commons API and the photo looked at, 2026-12-26"
   },
   {
@@ -2404,6 +2564,16 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "massimo-ext1",
+   "palazzo": "massimo",
+   "file": "Palazzo Massimo alle Terme NE.jpg",
+   "caption": "The palace front on Largo di Villa Peretti",
+   "author": "Jensens",
+   "license": "Public domain",
+   "license_url": "",
+   "checked": "Licence read from the Commons API and the photo looked at, 2026-12-27"
+  },
+  {
    "id": "massimo-p01",
    "palazzo": "massimo",
    "flickr": "8514/8534614956_a402dedca2",
@@ -2578,18 +2748,6 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
-   "id": "pamphilj-navona-p01",
-   "palazzo": "pamphilj-navona",
-   "flickr": "5598/15493319608_f72745c5f3",
-   "source": "Flickr",
-   "page": "https://www.flickr.com/photos/7474079@N02/15493319608/",
-   "caption": "Piazza Navona painted by Caspar van Wittel, with the Pamphilj palace on the left",
-   "author": "Caspar van Wittel",
-   "license": "Public domain",
-   "license_url": "https://creativecommons.org/publicdomain/mark/1.0",
-   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
-  },
-  {
    "id": "pamphilj-navona-p02",
    "palazzo": "pamphilj-navona",
    "flickr": "65535/48077023498_ae7c709368",
@@ -2599,6 +2757,18 @@
    "author": "Warren LeMay",
    "license": "CC0",
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
+  },
+  {
+   "id": "pamphilj-navona-p01",
+   "palazzo": "pamphilj-navona",
+   "flickr": "5598/15493319608_f72745c5f3",
+   "source": "Flickr",
+   "page": "https://www.flickr.com/photos/7474079@N02/15493319608/",
+   "caption": "Piazza Navona painted by Caspar van Wittel, with the Pamphilj palace on the left",
+   "author": "Caspar van Wittel",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0",
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
@@ -2866,6 +3036,18 @@
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
   },
   {
+   "id": "spada-p08",
+   "palazzo": "spada",
+   "flickr": "1734/42794651401_d876f477c0",
+   "source": "Flickr",
+   "page": "https://www.flickr.com/photos/129231073@N06/42794651401/",
+   "caption": "The façade on Piazza Capodiferro",
+   "author": "Fred Romero",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
+  },
+  {
    "id": "spada-p01",
    "palazzo": "spada",
    "flickr": "5785/22519149028_3b1f5ab81a",
@@ -2945,18 +3127,6 @@
    "page": "https://www.flickr.com/photos/edenpictures/30546296698/",
    "caption": "Stucco statues and garlands on the façade",
    "author": "Eden, Janine and Jim",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0",
-   "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"
-  },
-  {
-   "id": "spada-p08",
-   "palazzo": "spada",
-   "flickr": "1734/42794651401_d876f477c0",
-   "source": "Flickr",
-   "page": "https://www.flickr.com/photos/129231073@N06/42794651401/",
-   "caption": "The façade on Piazza Capodiferro",
-   "author": "Fred Romero",
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0",
    "checked": "Licence read from the Flickr photo page and the photo looked at, 2026-12-26"

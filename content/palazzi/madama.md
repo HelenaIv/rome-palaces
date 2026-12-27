@@ -96,10 +96,6 @@ Alessandro de’ Medici inherited it in 1534 and died three years later, and the
 
 What people photograph today is younger than the Medici house behind it. **Paolo Marucelli** rebuilt the façade between 1638 and 1642, three storeys of nine windows each, held at the ends by rusticated corners, with Romano Monanni directing the ceilings and friezes inside.{{c:madama-facade}}
 
-
-
-{{img:madama-p01}}
-
 ## From the Lorraine to the Senate
 
 The Medici line in Tuscany ran out in 1737, and the palace followed the Grand Duchy to the house of Lorraine, until Benedict XIV bought it in 1755 and turned it into a public building of the Papal State, with the pontifical post office moving in in 1851.{{c:madama-pope}} When Rome became the capital of Italy, the **Senate** of the Kingdom was installed here in February 1871, and the building still holds the **Senate** Chamber and the offices of its President.{{c:madama-senate}} To fit a parliament inside a palace, **Luigi Gabet** gutted much of the interior and opened the large chamber in what had been the post office courtyard.{{c:madama-gabet}}

@@ -137,10 +137,6 @@ A 17th-century biographer, Bellori, read it as human love governed by heavenly l
 
 The palace once held the Farnese Hercules and the rest of the family’s antique sculpture, which now fill rooms in the National Archaeological Museum of Naples, with the Farnese pictures at Capodimonte.{{c:farnese-collection}} After Odoardo’s death in 1626 the palace stood almost empty for twenty years, until Queen Christina of Sweden moved in for several months, and her servants are said to have walked off with silver, tapestries and paintings.{{c:farnese-empty}}
 
-
-
-{{img:farnese-p03}}
-
 ## From Naples to Paris
 
 The **Bourbon kings of Naples** inherited the building from the Farnese, and the French government bought it from them in 1874.{{c:farnese-french}} Since 1936 it has been the **French Embassy**, for a symbolic rent of one euro a month, and it also houses the library of the École Française de Rome.{{c:farnese-embassy}} Its reputation travelled: London’s Reform Club is modelled on it, and Puccini put Tosca and Scarpia face to face inside it.{{c:farnese-legacy}}

@@ -158,3 +158,7 @@ The site is built twice: `build_site("en")` writes `dist/`, `build_site("uk")` w
 - After a build, `dist/uk-leftovers.json` lists English text still visible on UK pages. Source titles, addresses, photo credits and Italian/Latin names stay in the original on purpose.
 - Ukrainian floor numbering: English ground floor = «перший поверх», first floor = «другий поверх».
 - When an English text changes, change the Ukrainian string or body too, or the English version shows through on the UK page.
+
+## Hero photos must show the building (pk26)
+
+The hero of every palace and villa page is the first photo of that entry in `content/photos.json` that is not used inline in the story. It must be an outside view of the building. Ids ending `-ext1`, `-ext2` are the exterior shots added on 2026-12-27. Two or more `{{img:…}}` paragraphs in a row are now set side by side in a `.fig-row` instead of floating in a column.

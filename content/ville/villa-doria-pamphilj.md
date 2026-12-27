@@ -72,8 +72,6 @@ sources: [gov-bel-respiro, wp-doria-pamphili, tr-bel-respiro]
 
 The name says what the place was for. **Bel Respiro**, the good breath. Innocent X commissioned the casino in 1644, the year of his election, on the family land along the Via Aurelia Antica beside the old aqueduct.{{c:vdp-built}}
 
-{{img:villa-doria-pamphilj-p01}}
-
 The man who built it was not an architect by trade. **Alessandro Algardi** was a sculptor from Bologna, working with **Giovan Francesco Grimaldi**, and he designed the casino as a setting for the **Pamphilj** collection of ancient and modern sculpture, which is why it is also called the casino of the many statues.{{c:vdp-algardi}}{{c:vdp-dates}}
 
 ### What was already in the ground

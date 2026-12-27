@@ -109,8 +109,6 @@ sources: [wp-venezia, vive-venezia-foundation, vive-venezia-mappamondo, vive-ven
 
 Pietro Barbo was a Venetian, a nephew of Pope Eugenius IV and a cardinal, and in the middle of the 15th century he began a palace for himself in Rome. Sources date the start to 1451 or 1455.{{c:venezia-barbo}} He held the title of the basilica of San Marco.{{c:venezia-barbo}} Then his own career overtook the building. He was elected Pope **Paul II** in 1464, and the house had to be enlarged to suit a pope, with a garden cloister added at the corner, a tower, and a status as papal residence from 1469.{{c:venezia-pope}}
 
-{{img:venezia-p01}}
-
 A Danish encyclopedia calls it the first larger civil Renaissance building in Rome.{{c:venezia-years}} The east front facing the square is 77 metres long and the north wing 122.{{c:venezia-size}} Its designer is a puzzle: it has long been attributed to **Leon Battista Alberti**, while others point to his pupil **Francesco del Borgo**.{{c:venezia-architect}}
 
 ### The garden that moved

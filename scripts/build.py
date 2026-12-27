@@ -182,6 +182,11 @@ def inline_figs(html):
         if m.group(1) not in ALLPH:
             return ""
         return artwork_fig(m.group(1), m.group(2) or "")
+    one = r"<p>\{\{img:[a-z0-9-]+(?:\|[a-z]+)?\}\}</p>"
+    def row(m):
+        figs = re.sub(r"<p>\{\{img:([a-z0-9-]+)(?:\|([a-z]+))?\}\}</p>", lambda k: sub(k).replace(" wide", ""), m.group(0))
+        return f'<div class="fig-row">{figs}</div>'
+    html = re.sub(rf"{one}(?:\s*{one})+", row, html)
     return re.sub(r"<p>\{\{img:([a-z0-9-]+)(?:\|([a-z]+))?\}\}</p>", sub, html)
 
 
