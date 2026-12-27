@@ -162,3 +162,10 @@ The site is built twice: `build_site("en")` writes `dist/`, `build_site("uk")` w
 ## Hero photos must show the building (pk26)
 
 The hero of every palace and villa page is the first photo of that entry in `content/photos.json` that is not used inline in the story. It must be an outside view of the building. Ids ending `-ext1`, `-ext2` are the exterior shots added on 2026-12-27. Two or more `{{img:…}}` paragraphs in a row are now set side by side in a `.fig-row` instead of floating in a column.
+
+## Navigation and home page (pk27)
+
+- `NAV` in build.py lists every section with an icon and whether it shows in the desktop header. Desktop header: Palazzi, Villas, Hills, Families, Map, Timeline, Anatomy, My list. Who built what, How it works and Sources are in the mobile More sheet and the footer.
+- Mobile tab bar: Palazzi, Villas, Hills, My list, More. The More sheet shows the remaining sections as tiles (`.nl` links; `.in-tab` ones are hidden there because they are already in the tab bar).
+- Detail pages pass `current` so the right tab lights up: palazzo pages → Palazzi, villa pages → Villas, hill pages → Hills, family pages → Families.
+- Home page order: hero (counts link to each chapter) → palazzi browser → "Beyond the palazzi" chapter cards (`home_chapters()`) → map → timeline.

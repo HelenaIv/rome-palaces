@@ -23,16 +23,20 @@ SITE = ROOT / "site"
 TITLE = "Palazzi of Rome"
 
 NAV = [
-    ("index.html#browse", "Palazzi", "browse"),
-    ("index.html#explore", "Map", "explore"),
-    ("index.html#timeline", "Timeline", "timeline"),
-    ("anatomy.html", "Anatomy", "anatomy"),
-    ("families.html", "Who built what", "families"),
-    ("ville.html", "Villas", "ville"),
-    ("colli.html", "Hills", "colli"),
-    ("dynasties.html", "Family trees", "dynasties"),
-    ("list.html", "My list", "list"),
+    # href, label, key, icon, in desktop header
+    ("index.html#browse", "Palazzi", "browse", "palazzi", True),
+    ("ville.html", "Villas", "ville", "villa", True),
+    ("colli.html", "Hills", "colli", "hill", True),
+    ("dynasties.html", "Families", "dynasties", "tree", True),
+    ("index.html#explore", "Map", "explore", "map", True),
+    ("index.html#timeline", "Timeline", "timeline", "timeline", True),
+    ("anatomy.html", "Anatomy", "anatomy", "anatomy", True),
+    ("families.html", "Who built what", "families", "links", False),
+    ("list.html", "My list", "list", "heart", True),
+    ("method.html", "How it works", "method", "info", False),
+    ("sources.html", "Sources", "sources", "book", False),
 ]
+TABS = ("browse", "ville", "colli", "list")
 
 ICONS = {
     "heart": '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
@@ -40,6 +44,13 @@ ICONS = {
     "palazzi": '<rect x="4" y="5" width="16" height="14" rx="1"/><path d="M9 19v-6h6v6M4 9h16"/>',
     "map": '<path d="M9 5l-5 2v12l5-2 6 2 5-2V5l-5 2z"/><path d="M9 5v12M15 7v12"/>',
     "timeline": '<path d="M4 7h10M4 12h16M4 17h7"/><circle cx="17" cy="7" r="2"/><circle cx="14" cy="17" r="2"/>',
+    "villa": '<path d="M3 20h18M5 20v-8l7-5 7 5v8"/><path d="M10 20v-4h4v4M8 12h.01M16 12h.01"/>',
+    "hill": '<path d="M2 19l6-8 4 5 3-4 7 7z"/><circle cx="17" cy="6" r="2"/>',
+    "tree": '<circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v5M6 16v-4h12v4"/>',
+    "anatomy": '<path d="M4 20h16M5 20V9h14v11M3 9l9-5 9 5M9 20v-6h6v6"/>',
+    "links": '<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 8.5l3 7M16 8.5l-3 7M8.5 7h7"/>',
+    "info": '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
+    "book": '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>',
     "more": '<circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/>',
 }
 
@@ -57,20 +68,24 @@ ASSET_V = _hl.sha1(b"".join(open(p, "rb").read() for p in sorted((Path(__file__)
 
 
 def page(title, body, root="", current="", description="", cls=""):
+    def is_cur(key):
+        return key == current or (key == "browse" and current in ("home", "palazzo"))
+
     links = "".join(
-        '<a href="%s%s"%s%s>%s%s</a>' % (root, href, ' aria-current="page"' if key == current else "",
-                                        ' class="nav-list"' if key == "list" else "", label,
-                                        ' <span class="list-n" hidden></span>' if key == "list" else "")
-        for href, label, key in NAV
+        '<a href="%s%s"%s class="nl%s%s"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span>%s</a>' % (
+            root, href, ' aria-current="page"' if is_cur(key) else "",
+            "" if desk else " sheet-only", " in-tab" if key in TABS else "", ICONS[icon], label,
+            ' <span class="list-n" hidden></span>' if key == "list" else "")
+        for href, label, key, icon, desk in NAV
     )
     desc = esc(description or "Rome’s great palaces, one by one: who built them, why they look the way they do, and what happened inside.")
 
-    def tab(href, label, icon, key=""):
-        cur = ' aria-current="page"' if key and key == current else ""
+    def tab(href, label, icon, key):
+        cur = ' aria-current="page"' if is_cur(key) else ""
         return (f'<a href="{root}{href}"{cur}><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg><span>{label}</span></a>')
 
-    tabbar = (tab("index.html", "Home", "home", "home") + tab("index.html#browse", "Palazzi", "palazzi")
-              + tab("index.html#explore", "Map", "map") + tab("list.html", "My list", "heart", "list")
+    tabbar = (tab("index.html", "Palazzi", "palazzi", "browse") + tab("ville.html", "Villas", "villa", "ville")
+              + tab("colli.html", "Hills", "hill", "colli") + tab("list.html", "My list", "heart", "list")
               + '<button type="button" id="more-btn" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true">'
               + ICONS["more"] + '</svg><span>More</span></button>')
     return f"""<!doctype html>
@@ -86,7 +101,7 @@ def page(title, body, root="", current="", description="", cls=""):
 <body class="{cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a href="{root}index.html" class="brand" aria-label="Palazzi of Rome, home">{art.logo()}<span class="brand-name">Palazzi<small>of Rome</small></span></a>
-  <!--LANG--><nav id="main-nav" class="main-nav" aria-label="Main navigation"><button type="button" class="nav-close" aria-label="Close menu">&times;</button>{links}</nav>
+  <!--LANG--><nav id="main-nav" class="main-nav" aria-label="Main navigation"><div class="sheet-top"><b>Explore</b><button type="button" class="nav-close" aria-label="Close menu">&times;</button></div>{links}</nav>
 </header>
 <main id="main" tabindex="-1">
 {body}
@@ -259,7 +274,7 @@ def card(e, n):
     )
 
 
-def build_index(entries, mp, ville=()):
+def build_index(entries, mp, ville=(), hills=(), dynasties=()):
     nums = {e["id"]: i + 1 for i, e in enumerate(entries)}
     n_open = sum(1 for e in entries if e["access"] == "open")
     n_closed = len(entries) - n_open
@@ -286,15 +301,16 @@ def build_index(entries, mp, ville=()):
     )
     cards = "".join(card(e, nums[e["id"]]) for e in entries)
     n = len(entries)
+    chapters = home_chapters(entries, ville, hills, dynasties)
 
     body = f"""
 <section class="hero">
   <div class="hero-wall">
     <div class="hero-in">
       <h1 class="plaque xl"><span>Palazzi</span><span>of Rome</span></h1>
-      <p class="intro">The great houses of Rome, one by one: who built them, why they look the way they do, and what happened inside their walls.</p>
+      <p class="intro">The great houses of Rome, one by one: who built them, why they look the way they do, and what happened inside their walls. Around them: the villas and castles of the same families, the hills of Rome and the dynasties behind it all.</p>
       <div class="hero-cta"><a class="btn solid" href="#browse">Browse palazzi</a><a class="btn line" href="#explore">See the map</a></div>
-      <ul class="counts"><li><b data-count="{n}">{n}</b> palazzi</li><li class="o"><b data-count="{n_open}">{n_open}</b> open to visit</li><li class="c"><b data-count="{n_closed}">{n_closed}</b> closed to visitors</li></ul>
+      <ul class="counts"><li><a href="#browse"><b data-count="{n}">{n}</b> palazzi</a></li><li><a href="ville.html"><b data-count="{len(ville)}">{len(ville)}</b> villas</a></li><li><a href="colli.html"><b data-count="{len(hills)}">{len(hills)}</b> hills</a></li><li><a href="dynasties.html"><b data-count="{len(dynasties)}">{len(dynasties)}</b> families</a></li></ul>
     </div>
   </div>
   <div class="hero-scene">{art.hero_svg()}</div>
@@ -330,11 +346,13 @@ def build_index(entries, mp, ville=()):
   <p id="empty" class="empty" hidden>No palazzi match these filters yet. The guide has {n} entries so far and more are on the way.</p>
 </section>
 
+{chapters}
+
 <section class="section tint" id="explore">
   <div class="sec-head">
     {eyebrow("The map")}
     <h2>Where they stand</h2>
-    <p class="lede">The historic centre on one map. Green is open to visitors, red is closed.</p>
+    <p class="lede">The historic centre on one map, palazzi and villas together. Green is open to visitors, red is closed.</p>
   </div>
   <div class="explore">
     <div class="map-wrap">
@@ -365,22 +383,41 @@ def build_index(entries, mp, ville=()):
   </div>
 </section>
 
-<section class="section learn">
-  <a class="callout red" href="anatomy.html">
-    {eyebrow("Learn to read a façade")}
-    <h3>Base, main floor, cornice, courtyard</h3>
-    <p>Why the stone gets smoother as it rises, where the family lived and what the courtyard is for.</p>
-    <span class="go">Step through the drawing →</span>
-  </a>
-  <a class="callout green" href="families.html">
-    {eyebrow("Families and architects")}
-    <h3>Who built what, and who bought it next</h3>
-    <p>Every family, owner and architect linked to the palazzi they shaped.</p>
-    <span class="go">See the connections →</span>
-  </a>
+"""
+    return page("Palazzi of Rome: the stories behind the city’s great houses", body, current="home")
+
+
+def home_chapters(entries, ville, hills, dynasties):
+    def pic(pid):
+        ph = ALLPH.get(pid)
+        return f'<img src="{photo_src(ph, 900)}" alt="" loading="lazy" decoding="async">' if ph else ""
+
+    def big(href, pid, eb, title, text, go, cls):
+        return (f'<a class="chap {cls}" href="{href}"><div class="chap-img">{pic(pid)}</div>'
+                f'<div class="chap-txt">{eyebrow(eb)}<h3>{esc(title)}</h3><p>{esc(text)}</p><span class="go">{esc(go)} →</span></div></a>')
+
+    def small(href, icon, title, text):
+        return (f'<a class="chap-s" href="{href}"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg>'
+                f'<span><b>{esc(title)}</b><small>{esc(text)}</small></span></a>')
+
+    return f"""<section class="section chapters" id="chapters">
+  <div class="sec-head">
+    {eyebrow("Beyond the palazzi")}
+    <h2>The rest of the city they built</h2>
+    <p class="lede">The same families built out of town and on the hilltops, married into each other and passed their houses on. Each chapter follows one side of that story.</p>
+  </div>
+  <div class="chap-grid">
+    {big("ville.html", "borghese-pinciana-ext1", f"{len(ville)} villas, houses and castles", "Villas", "Pleasure houses in their gardens, a papal fortress and the rooms where poets lived.", "Open the villas", "c-villa")}
+    {big("colli.html", "colle-palatino-p01", f"{len(hills)} hills", "The hills of Rome", "Where the city began, what stood on each hill and what stands there now.", "Climb the hills", "c-hill")}
+    {big("dynasties.html", "art-doria-velazquez", f"{len(dynasties)} families", "Family trees", "Popes, nephews and heiresses: who was related to whom, and which houses they left.", "See the families", "c-fam")}
+  </div>
+  <div class="chap-row">
+    {small("families.html", "links", "Who built what", "Every family, owner and architect, linked to their buildings")}
+    {small("anatomy.html", "anatomy", "Anatomy of a palazzo", "Base, main floor, cornice, courtyard: learn to read a façade")}
+    {small("list.html", "heart", "My want-to-go list", "Save places as you browse, no sign-up, kept for a month")}
+  </div>
 </section>
 """
-    return page("Palazzi of Rome: the stories behind the city’s great houses", body)
 
 
 # ------------------------------------------------------------------ entries
@@ -534,7 +571,7 @@ def render_entry(e, entries, mp, sources):
 <nav class="pager" aria-label="Other palazzi">{pager}</nav>
 </article>
 """
-    return page(f'{e["title"]} – {TITLE}', body, root="../", description=e["summary"])
+    return page(f'{e["title"]} – {TITLE}', body, root="../", description=e["summary"], current="palazzo")
 
 
 
@@ -790,7 +827,7 @@ def render_villa(v, ville, sources, mp):
 <nav class="pager" aria-label="Other places">{pager}</nav>
 </article>
 """
-    return page(f'{v["title"]} – {TITLE}', body, root="../", description=v["summary"], cls="ville")
+    return page(f'{v["title"]} – {TITLE}', body, root="../", description=v["summary"], cls="ville", current="ville")
 
 
 
@@ -962,7 +999,7 @@ def render_hill(h, hills, sources, mp, entries_by_href):
 <nav class="pager" aria-label="Other hills">{pager}</nav>
 </article>
 """
-    return page(f'{h["title"]} – {TITLE}', body, root="../", description=h["summary"], cls="colli")
+    return page(f'{h["title"]} – {TITLE}', body, root="../", description=h["summary"], cls="colli", current="colli")
 
 
 # ------------------------------------------------------------------ other pages
@@ -1158,7 +1195,7 @@ def render_dynasty(d, dyns, entries, sources):
 <nav class="pager" aria-label="Other families">{pager}</nav>
 </article>
 """
-    return page(f'{d["name"]} – {TITLE}', body, root="../", description=d["lede"])
+    return page(f'{d["name"]} – {TITLE}', body, root="../", description=d["lede"], current="dynasties")
 
 
 def build_anatomy(sources):
@@ -1326,7 +1363,6 @@ def build_site(lang="en"):
     ville = sorted(load_entries(VILLE), key=lambda x: x["title"].lower()) if VILLE.exists() else []
     if uk:
         ville = [i18n.entry(v, "ville") for v in ville]
-    (DIST / "index.html").write_text(build_index(entries, mp, ville), encoding="utf-8")
     (DIST / "families.html").write_text(build_families(entries), encoding="utf-8")
     (DIST / "dynasties.html").write_text(build_dynasty_index(dynasties, entries), encoding="utf-8")
     (DIST / "famiglie").mkdir(parents=True, exist_ok=True)
@@ -1347,6 +1383,7 @@ def build_site(lang="en"):
         (DIST / "colli").mkdir(parents=True, exist_ok=True)
         for h in hills:
             (DIST / "colli" / f'{h["id"]}.html').write_text(render_hill(h, hills, sources, mp, hrefs), encoding="utf-8")
+    (DIST / "index.html").write_text(build_index(entries, mp, ville, hills, dynasties), encoding="utf-8")
     (DIST / "list.html").write_text(build_list(entries, ville, hills), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
     (DIST / "sources.html").write_text(build_sources(entries, sources, meta, ville, hills), encoding="utf-8")
