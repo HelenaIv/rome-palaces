@@ -1041,38 +1041,172 @@ body.colli .prose strong{color:var(--night)}
 }
 @media (min-width:1000px) and (max-width:1199px){.main-nav a{padding:10px 8px;font-size:14px}}
 
-/* ---------- home: hero counts as links ---------- */
-.counts li{padding:0;background:none}
-.counts a{display:flex;align-items:baseline;gap:7px;background:rgba(246,243,236,.92);border-radius:4px;padding:8px 12px;color:#2a2112;text-decoration:none;transition:background .2s}
-.counts a:hover{background:#fff}
-.counts li:nth-child(1) b{color:var(--rosso)}.counts li:nth-child(2) b{color:var(--persiana)}.counts li:nth-child(3) b{color:#3d5f70}.counts li:nth-child(4) b{color:var(--giallo-d)}
+/* ============================================================ home: a front door to every chapter */
+.hero-copy{display:grid;gap:22px;justify-items:start;min-width:0}
+.home-hero .plaque.xl{font-size:clamp(46px,13.5vw,96px);padding:.3em 1.25em .36em}
+.home-hero .plaque.xl::before,.home-hero .plaque.xl::after{width:.24em;height:.24em;margin-top:-.12em}
+.home-hero .plaque.xl span+span{font-size:.25em;letter-spacing:.2em;margin-top:.7em;white-space:nowrap}
+.doors{display:grid;width:100%;gap:10px;grid-template-columns:repeat(3,1fr);grid-template-rows:150px 112px}
+.door{position:relative;display:block;overflow:hidden;border-radius:6px;background:#3a2c18;color:#fff;box-shadow:0 0 0 4px var(--marble),0 10px 22px rgba(60,35,0,.28)}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.door:hover img{transform:scale(1.05)}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,6,0) 30%,rgba(20,14,6,.86))}
+.door-txt{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:12px;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:0 7px}
+.door-txt b{font:700 15px/1 var(--body);color:#f4d08a}
+.door-txt strong{font:700 17px/1.1 var(--display)}
+.door-txt small{display:none;grid-column:1/-1;font:500 15px/1.35 var(--body);margin-top:5px}
+.d-pal{grid-column:1/-1}
+.d-pal .door-txt{padding:18px}
+.d-pal .door-txt strong{font-size:36px}.d-pal .door-txt b{font-size:20px}
+.d-pal .door-txt small{display:block}
+.d-fam img{object-position:50% 12%}
 
-/* ---------- home: chapters ---------- */
-.chapters{background:var(--tint)}
-.chap-grid{display:grid;gap:16px}
-.chap{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}
-.chap:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(28,26,23,.14)}
-.chap-img{aspect-ratio:16/10;background:#26221e;overflow:hidden}
-.chap-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.chap:hover .chap-img img{transform:scale(1.04)}
-.chap-txt{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.chap-txt h3{font-size:26px;font-weight:800;margin-bottom:6px}
-.chap-txt p{color:#413b33;margin:0 0 14px;flex:1}
-.chap .go{font-weight:700;color:var(--rosso)}
-.c-villa{border-top:4px solid var(--persiana)}.c-villa .go{color:var(--persiana)}
-.c-hill{border-top:4px solid #3d5f70}.c-hill .go{color:#3d5f70}
-.c-fam{border-top:4px solid var(--giallo-d)}.c-fam .go{color:var(--giallo-d)}
-.chap-row{display:grid;gap:10px;margin-top:16px}
-.chap-s{display:flex;gap:14px;align-items:center;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}
+.home-head{display:grid;gap:0;margin-bottom:24px}
+.home-head .sec-head{margin-bottom:16px}
+.home-head .btn{justify-self:start}
+.home h2 em{color:inherit;font-weight:500}
+
+/* story tiles: photo first, the hook as the headline */
+.tales{display:grid;gap:14px}
+.tale{position:relative;min-width:0}
+.tale>a{position:relative;display:block;height:100%;color:inherit}
+.tale-img{display:block;overflow:hidden;border-radius:6px;background:#2f2820}
+.tale-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tale:hover .tale-img img{transform:scale(1.04)}
+.tale-name{display:block;font:400 12.5px/1.3 var(--caps);letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}
+.tale strong{display:block;font:700 24px/1.12 var(--display);letter-spacing:-.01em}
+.tale-line{display:block;font-size:16px;line-height:1.45;margin-top:7px}
+.tale>.want{position:absolute;top:10px;right:10px;width:44px;height:44px;z-index:3}
+.h-pal .tale-img{height:100%;min-height:270px;position:relative}
+.h-pal .tale-img img{position:absolute;inset:0}
+.h-pal .tale-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,6,0) 26%,rgba(20,14,6,.9))}
+.h-pal .tale-txt{position:absolute;left:0;right:0;bottom:0;padding:18px;color:#fff}
+.h-pal .tale-name{color:#f4d08a}
+.h-pal .lead .tale-img{min-height:430px}
+.h-pal .lead strong{font-size:34px}
+
+/* villas: green garden, arched windows */
+.h-vil{background:#dfe5d3;--rosso:#46633d;--rosso-d:#46633d}
+.arches .tale-img{aspect-ratio:4/5;border-radius:200px 200px 6px 6px}
+.arches .tale-txt{display:block;padding:14px 4px 0}
+.arches .tale-name{color:#46633d}
+.arches .tale-img{position:relative}
+.arches .tale{container-type:inline-size}.arches .tale>.want{right:12px;top:calc(125cqw - 56px)}
+
+/* hills: night blue with the relief map */
+.h-hil{background:#20263a;color:#f2ece1;--night:#20263a;--olive:#5f6f45;--rosso:#b8562f}
+.h-hil .eyebrow{color:#e5b264}.h-hil .eyebrow::before{background:#e5b264}
+.h-hil .lede{color:#d5d2cb}
+.h-hil .btn.line{border-color:#f2ece1}.h-hil .btn.line:hover{background:#f2ece1;color:#20263a}
+.hills-map{margin:0 calc(-1*var(--pad)) 18px}
+.hill-rows{list-style:none;margin:0;padding:0;display:grid}
+.hill-rows a{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #434a63}
+.hr-img{display:block;height:68px;border-radius:5px;overflow:hidden;background:#39436a}
+.hr-img img{width:100%;height:100%;object-fit:cover;display:block}
+.hr-txt b{display:block;font:700 21px/1.15 var(--display)}
+.hr-txt small{display:block;font-size:14.5px;line-height:1.35;color:#c9c6c0;margin-top:3px}
+.hill-rows a:hover b{color:#e5b264}
+
+/* families: a wall of portraits */
+.h-fam{background:#8f3222;color:#fdf3e6}
+.h-fam .eyebrow{color:#f4d08a}.h-fam .eyebrow::before{background:#f4d08a}
+.h-fam .lede{color:#f7dfd2}
+.h-fam .btn.line{border-color:#fdf3e6}.h-fam .btn.line:hover{background:#fdf3e6;color:#8f3222}
+.faces{--n:3;--g:12px;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:20px var(--g)}
+.faces li{flex:0 0 calc((100% - (var(--n) - 1)*var(--g))/var(--n))}
+.faces a{display:block;text-align:center}
+.face{display:block;aspect-ratio:4/5;border-radius:50%;overflow:hidden;background:#5e1f14;border:3px solid #e6ae3a;box-shadow:0 0 0 3px #6f2517,0 8px 18px rgba(0,0,0,.3);margin:0 auto 10px;max-width:150px}
+.face img{width:100%;height:100%;object-fit:cover;object-position:50% 14%;display:block;transition:transform .5s}
+.faces a:hover img{transform:scale(1.06)}
+.faces b{display:block;font:700 15.5px/1.2 var(--display)}
+
+/* one family through every chapter */
+.thread{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.thread a{display:grid;grid-template-columns:112px 1fr;column-gap:16px;align-content:start}
+.st-img{grid-row:1/4;height:132px;border-radius:6px;overflow:hidden;background:var(--tint)}
+.st-img img{width:100%;height:100%;object-fit:cover;display:block}
+.thread li:first-child .st-img img{object-position:50% 12%}
+.st-kind{font:400 12.5px/1.3 var(--caps);letter-spacing:.14em;text-transform:uppercase;color:var(--rosso);align-self:end}
+.thread b{font:700 22px/1.2 var(--display)}
+.st-line{font-size:15.5px;line-height:1.45;color:#413b33}
+
+/* the home map: palazzi, villas and hills as layers */
+.map-tools.four{grid-template-columns:repeat(4,1fr)}
+.hseg{border:0;border-right:2px solid var(--ink);background:transparent;min-height:46px;padding:0 4px;font:700 15px var(--body)}
+.hseg:last-child{border-right:0}
+.hseg.on{background:var(--ink);color:var(--marble)}
+.mhill ellipse{fill:#b9a06c;fill-opacity:.24;stroke:#a3884f;stroke-width:1.5;stroke-dasharray:5 4}
+.mhill-lab text{font:400 21px var(--caps);letter-spacing:.08em;fill:#7b5f22;paint-order:stroke;stroke:#f3ecd9;stroke-width:4px}
+.map .mk,.map .vmk,.mhill,.mhill-lab{transition:opacity .3s}
+.map[data-layer=palazzi] :is(.vmk,.mhill,.mhill-lab),.map[data-layer=villas] :is(.mk,.mhill,.mhill-lab),.map[data-layer=hills] :is(.mk,.vmk,.map-label,.map-lm,.map-area){opacity:0;pointer-events:none;visibility:hidden}
+.map[data-layer=hills] .mhill ellipse{fill-opacity:.55}
+.map[data-layer=hills] .mhill-lab text{font-size:27px;fill:#4a3710}
+.vmk.pick .mkin{transform:scale(1.5)}
+
+/* small links to the tools */
+.chap-row{display:grid;gap:10px}
+.chap-s{display:flex;gap:14px;align-items:center;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:inherit}
 .chap-s:hover{border-color:var(--ink)}
 .chap-s svg{width:28px;height:28px;flex:none;fill:none;stroke:var(--rosso);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .chap-s b{display:block;font:700 17px/1.2 var(--display)}
-.chap-s small{display:block;color:var(--muted);font-size:13.5px;line-height:1.35;margin-top:2px}
+.chap-s small{display:block;color:var(--muted);font-size:14px;line-height:1.35;margin-top:2px}
+
+.pal-head{padding-bottom:0}.pal-browse{padding-top:14px}
+
 @media (max-width:699px){
-  .chap-grid{grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 6px;scrollbar-width:none}
-  .chap-grid::-webkit-scrollbar{display:none}
-  .chap{scroll-snap-align:start}
+  .home-hero .hero-wall{padding-top:22px}
+  .home-hero .hero-in{gap:18px}.hero-copy{gap:16px}
+  .home-hero .intro{font-size:17.5px;line-height:1.45}
+  .d-pal .door-txt{padding:14px}.d-pal .door-txt strong{font-size:30px}
+  .home-hero .hero-scene{height:150px}
+  .h-pal .tales{grid-template-columns:1fr 1fr;gap:10px}.h-pal .lead{grid-column:1/-1}
+  .h-pal .tale:not(.lead) .tale-img{min-height:236px}
+  .h-pal .tale:not(.lead) .tale-txt{padding:12px}.h-pal .tale:not(.lead) strong{font-size:19.5px}
+  .h-pal .tale:not(.lead) .tale-line{display:none}
+  .h-pal .tale:not(.lead) .tale-name{font-size:11px;letter-spacing:.07em}
+  .home-map .map:not([data-layer=palazzi]):not([data-layer=villas]) .map-label{display:none}
+  .mhill-lab text{font-size:25px}
+  .arches{grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--pad);margin:0 calc(-1*var(--pad));padding:0 var(--pad) 6px;scrollbar-width:none}
+  .arches::-webkit-scrollbar{display:none}
+  .arches .tale{scroll-snap-align:start}
 }
-@media (min-width:700px){.chap-grid{grid-template-columns:repeat(3,1fr)}.chap-row{grid-template-columns:repeat(3,1fr)}}
-.chap .go{align-self:flex-start}
-.c-fam .chap-img img{object-position:50% 18%}
+@media (min-width:700px){
+  .doors{grid-template-rows:260px 200px}
+  .door-txt strong{font-size:26px}.door-txt b{font-size:18px}
+  .d-pal .door-txt strong{font-size:38px}.d-pal .door-txt b{font-size:22px}
+  .door-txt{padding:16px}
+  .door-txt small{display:block}
+  .home-head{grid-template-columns:1fr auto;align-items:end;gap:24px;margin-bottom:30px}
+  .home-head .sec-head{margin:0}
+  .h-pal .tales{grid-template-columns:1fr 1fr}
+  .h-pal .lead{grid-column:1/-1}
+  .arches{grid-template-columns:repeat(4,1fr);gap:20px}
+  .arches strong{font-size:21px}
+  .hill-rows{grid-template-columns:1fr 1fr;column-gap:26px}
+  .faces{--n:5;--g:18px;row-gap:28px}
+  .thread{grid-template-columns:repeat(4,1fr);gap:20px}
+  .thread a{display:block}
+  .st-img{display:block;height:auto;aspect-ratio:4/5;margin-bottom:14px}
+  .st-kind,.thread b,.st-line{display:block}
+  .thread b{margin:4px 0 6px}
+  .chap-row{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1000px){
+  .home-hero .hero-in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;max-width:1200px}
+  .home-hero .hero-in .plaque{grid-row:auto}
+  .hero-copy{gap:32px}
+  .home-hero .hero-scene{height:200px;aspect-ratio:auto}
+  .doors{grid-template-rows:290px 200px;gap:14px}
+  .h-pal .tales{grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;gap:16px}
+  .h-pal .lead{grid-column:span 2;grid-row:span 2}
+  .h-pal .tale:nth-child(n+6){grid-column:span 2}
+  .h-pal .tale-img,.h-pal .lead .tale-img{min-height:0}
+  .h-pal .tale strong{font-size:22px}.h-pal .tale-line{font-size:15px}
+  .h-pal .lead strong{font-size:44px}.h-pal .lead .tale-line{font-size:18px;max-width:32em}
+  .h-pal .lead .tale-txt{padding:28px}
+  .hills-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+  .hills-map{margin:0}.hills-map .colli-map{border-radius:10px}
+  .faces{--n:7}
+  .chap-row{grid-template-columns:repeat(4,1fr)}
+  .home-map{margin-inline:auto;max-width:1040px;border:2px solid var(--ink);border-radius:6px;padding:14px}
+}

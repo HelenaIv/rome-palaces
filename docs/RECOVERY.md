@@ -165,7 +165,15 @@ The hero of every palace and villa page is the first photo of that entry in `con
 
 ## Navigation and home page (pk27)
 
-- `NAV` in build.py lists every section with an icon and whether it shows in the desktop header. Desktop header: Palazzi, Villas, Hills, Families, Map, Timeline, Anatomy, My list. Who built what, How it works and Sources are in the mobile More sheet and the footer.
+- `NAV` in build.py lists every section with an icon and whether it shows in the desktop header. Desktop header: Palazzi (its own page, `palazzi.html`), Villas, Hills, Families, Map, Timeline, Anatomy, My list. Who built what, How it works and Sources are in the mobile More sheet and the footer.
 - Mobile tab bar: Palazzi, Villas, Hills, My list, More. The More sheet shows the remaining sections as tiles (`.nl` links; `.in-tab` ones are hidden there because they are already in the tab bar).
 - Detail pages pass `current` so the right tab lights up: palazzo pages → Palazzi, villa pages → Villas, hill pages → Hills, family pages → Families.
-- Home page order: hero (counts link to each chapter) → palazzi browser → "Beyond the palazzi" chapter cards (`home_chapters()`) → map → timeline.
+
+## Home page as a front door (2026-12-29, replaces the pk27 home)
+
+Owner: the home page must show everything the site has, with palazzi central but not taking it over.
+
+- `build_index()` = home. Order: hero with four photo doors (palazzi biggest, then villas, hills, families) -> seven palazzo stories (`HOME_PALAZZI`: photo, hook, line) -> villas in arches (`HOME_VILLE`) -> hills (relief map plus ten rows) -> wall of family portraits -> the Farnese thread through all four chapters -> one map with All / Palazzi / Villas / Hills layers -> tools.
+- `build_palazzi_index()` = `palazzi.html`: the full list with tabs, search, filters, the synced map and the timeline. Old links `index.html#browse` and `#timeline` redirect there.
+- Hooks only use facts already told in the entries. Their Ukrainian versions are in `content/uk/strings/ui.json`.
+- Villa markers now open the preview card on touch screens too, on every map.

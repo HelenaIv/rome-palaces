@@ -24,12 +24,12 @@ TITLE = "Palazzi of Rome"
 
 NAV = [
     # href, label, key, icon, in desktop header
-    ("index.html#browse", "Palazzi", "browse", "palazzi", True),
+    ("palazzi.html", "Palazzi", "browse", "palazzi", True),
     ("ville.html", "Villas", "ville", "villa", True),
     ("colli.html", "Hills", "colli", "hill", True),
     ("dynasties.html", "Families", "dynasties", "tree", True),
     ("index.html#explore", "Map", "explore", "map", True),
-    ("index.html#timeline", "Timeline", "timeline", "timeline", True),
+    ("palazzi.html#timeline", "Timeline", "timeline", "timeline", True),
     ("anatomy.html", "Anatomy", "anatomy", "anatomy", True),
     ("families.html", "Who built what", "families", "links", False),
     ("list.html", "My list", "list", "heart", True),
@@ -69,7 +69,7 @@ ASSET_V = _hl.sha1(b"".join(open(p, "rb").read() for p in sorted((Path(__file__)
 
 def page(title, body, root="", current="", description="", cls=""):
     def is_cur(key):
-        return key == current or (key == "browse" and current in ("home", "palazzo"))
+        return key == current or (key == "browse" and current == "palazzo")
 
     links = "".join(
         '<a href="%s%s"%s class="nl%s%s"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span>%s</a>' % (
@@ -78,13 +78,13 @@ def page(title, body, root="", current="", description="", cls=""):
             ' <span class="list-n" hidden></span>' if key == "list" else "")
         for href, label, key, icon, desk in NAV
     )
-    desc = esc(description or "Rome’s great palaces, one by one: who built them, why they look the way they do, and what happened inside.")
+    desc = esc(description or "The palaces, villas, hills and families of Rome: who built what, why it looks the way it does, and what happened inside.")
 
     def tab(href, label, icon, key):
         cur = ' aria-current="page"' if is_cur(key) else ""
         return (f'<a href="{root}{href}"{cur}><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg><span>{label}</span></a>')
 
-    tabbar = (tab("index.html", "Palazzi", "palazzi", "browse") + tab("ville.html", "Villas", "villa", "ville")
+    tabbar = (tab("palazzi.html", "Palazzi", "palazzi", "browse") + tab("ville.html", "Villas", "villa", "ville")
               + tab("colli.html", "Hills", "hill", "colli") + tab("list.html", "My list", "heart", "list")
               + '<button type="button" id="more-btn" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true">'
               + ICONS["more"] + '</svg><span>More</span></button>')
@@ -108,7 +108,7 @@ def page(title, body, root="", current="", description="", cls=""):
 </main>
 <footer class="site-footer">
   <div class="plaque small"><span>Palazzi of Rome</span></div>
-  <p>Stories, plans and photographs of the great houses of Rome.</p>
+  <p>Stories, plans and photographs of the palaces, villas, hills and families of Rome.</p>
   <div class="foot-links"><a href="{root}method.html">How it works</a><a href="{root}sources.html">Sources</a><a href="{root}families.html">Who built what</a></div>
 </footer>
 <nav class="tabbar" aria-label="Quick navigation">{tabbar}</nav>
@@ -274,7 +274,7 @@ def card(e, n):
     )
 
 
-def build_index(entries, mp, ville=(), hills=(), dynasties=()):
+def build_palazzi_index(entries, mp, ville=()):
     nums = {e["id"]: i + 1 for i, e in enumerate(entries)}
     n_open = sum(1 for e in entries if e["access"] == "open")
     n_closed = len(entries) - n_open
@@ -301,27 +301,14 @@ def build_index(entries, mp, ville=(), hills=(), dynasties=()):
     )
     cards = "".join(card(e, nums[e["id"]]) for e in entries)
     n = len(entries)
-    chapters = home_chapters(entries, ville, hills, dynasties)
 
     body = f"""
-<section class="hero">
-  <div class="hero-wall">
-    <div class="hero-in">
-      <h1 class="plaque xl"><span>Palazzi</span><span>of Rome</span></h1>
-      <p class="intro">The great houses of Rome, one by one: who built them, why they look the way they do, and what happened inside their walls. Around them: the villas and castles of the same families, the hills of Rome and the dynasties behind it all.</p>
-      <div class="hero-cta"><a class="btn solid" href="#browse">Browse palazzi</a><a class="btn line" href="#explore">See the map</a></div>
-      <ul class="counts"><li><a href="#browse"><b data-count="{n}">{n}</b> palazzi</a></li><li><a href="ville.html"><b data-count="{len(ville)}">{len(ville)}</b> villas</a></li><li><a href="colli.html"><b data-count="{len(hills)}">{len(hills)}</b> hills</a></li><li><a href="dynasties.html"><b data-count="{len(dynasties)}">{len(dynasties)}</b> families</a></li></ul>
-    </div>
-  </div>
-  <div class="hero-scene">{art.hero_svg()}</div>
+<section class="section page-head pal-head">
+  <div class="section-head">{eyebrow("The palazzi")}<h1>Choose a <em>door.</em></h1>
+  <p class="lede">Some of Rome’s palaces welcome visitors and some stay behind their gates. Pick a group, then narrow it by era, style, family or architect.</p></div>
 </section>
 
-<section class="section" id="browse">
-  <div class="sec-head">
-    {eyebrow("The palazzi")}
-    <h2>Choose a door</h2>
-    <p class="lede">Some of Rome’s palaces welcome visitors and some stay behind their gates. Pick a group, then narrow it by era, style, family or architect.</p>
-  </div>
+<section class="section pal-browse" id="browse">
   <div class="toolbar">
     <div class="tabs" role="group" aria-label="Show palazzi">
       <button type="button" class="tab on" data-access="all" aria-pressed="true">All <small>{n}</small></button>
@@ -345,8 +332,6 @@ def build_index(entries, mp, ville=(), hills=(), dynasties=()):
   <div class="card-grid" id="results">{cards}</div>
   <p id="empty" class="empty" hidden>No palazzi match these filters yet. The guide has {n} entries so far and more are on the way.</p>
 </section>
-
-{chapters}
 
 <section class="section tint" id="explore">
   <div class="sec-head">
@@ -384,40 +369,163 @@ def build_index(entries, mp, ville=(), hills=(), dynasties=()):
 </section>
 
 """
-    return page("Palazzi of Rome: the stories behind the city’s great houses", body, current="home")
+    return page(f"All the palazzi – {TITLE}", body, current="browse",
+                description="The great palaces of Rome, open and closed: sort them by era, style, family or architect, on a map and a timeline.")
 
 
-def home_chapters(entries, ville, hills, dynasties):
-    def pic(pid):
-        ph = ALLPH.get(pid)
-        return f'<img src="{photo_src(ph, 900)}" alt="" loading="lazy" decoding="async">' if ph else ""
+# ------------------------------------------------------------------ home
 
-    def big(href, pid, eb, title, text, go, cls):
-        return (f'<a class="chap {cls}" href="{href}"><div class="chap-img">{pic(pid)}</div>'
-                f'<div class="chap-txt">{eyebrow(eb)}<h3>{esc(title)}</h3><p>{esc(text)}</p><span class="go">{esc(go)} →</span></div></a>')
+# The home page leads with stories, not lists: (id, photo, hook, line).
+HOME_PALAZZI = [
+    ("colonna", "colonna-p02", "The cannonball on the stairs", "French guns fired it from the Janiculum in 1849. It is still lodged in the marble, a few steps from the most dazzling gallery in Rome."),
+    ("spada", "spada-p02", "The corridor that lies", "Borromini’s colonnade looks four times longer than it is."),
+    ("cancelleria", "cancelleria-p09", "Paid for in one night", "Rome whispered that a cardinal won the money gambling."),
+    ("barberini", "art-barberini-providence", "A ceiling that opens into the sky", "Three bees, one pope and the most triumphant painting in the city."),
+    ("doria-pamphilj", "doria-pamphilj-p01", "The family never moved out", "Four gilded galleries, a Velázquez pope, and owners still upstairs."),
+    ("quirinale", "quirinale-p01", "Popes, kings, presidents", "Twelve hundred rooms on the highest hill, built to escape the river air."),
+    ("civilta", "civilta-p01", "The Square Colosseum", "216 arches for a world’s fair that never happened."),
+]
+HOME_VILLE = [
+    ("castel-santangelo", "castel-santangelo-p01", "The tomb that became a fortress", "Built for an emperor, borrowed by popes in a hurry."),
+    ("farnesina", "farnesina-p02", "Raphael on the walls, graffiti too", "A banker’s pleasure house, and the soldiers who camped in it in 1527."),
+    ("villa-torlonia", "villa-torlonia-p03", "The house of the owls", "A Swiss hut that turned into a stained-glass fantasy."),
+    ("casino-aurora", "casino-aurora-p02", "The villa nobody would buy", "The only ceiling Caravaggio ever painted, and two auctions without a bid."),
+]
+
+
+def home_img(pid, w=800, eager=False):
+    ph = ALLPH.get(pid) or PORTRAITS.get(pid)
+    if not ph:
+        return ""
+    return (f'<img src="{photo_src(ph, w)}" alt="{esc(ph["caption"])}" '
+            f'{"" if eager else "loading=\"lazy\" "}decoding="async" onerror="this.remove()">')
+
+
+def build_index(entries, mp, ville=(), hills=(), dynasties=()):
+    """Home: a front door to all four chapters. The full palazzo browser lives on palazzi.html."""
+    pal = {e["id"]: e for e in entries}
+    vil = {v["id"]: v for v in ville}
+
+    def door(href, pid, n, label, text, cls):
+        return (f'<a class="door {cls}" href="{href}">{home_img(pid, 900, True)}<span class="door-txt">'
+                 f'<strong>{esc(label)}</strong><b>{n}</b><small>{esc(text)}</small></span></a>')
+
+    def tale(folder, by, row, ref, cls):
+        i, pid, hook, line = row
+        e = by[i]
+        return (f'<article class="tale {cls}"><a href="{folder}/{i}.html"><span class="tale-img">{home_img(pid, 1000)}</span>'
+                f'<span class="tale-txt"><span class="tale-name">{esc(e["title"])}</span><strong>{esc(hook)}</strong>'
+                f'<span class="tale-line">{esc(line)}</span></span></a>{want_btn(ref + ":" + i, e["title"])}</article>')
+
+    def head(eb, h2, lede, href, go):
+        return (f'<div class="home-head"><div class="sec-head">{eyebrow(eb)}<h2>{h2}</h2><p class="lede">{esc(lede)}</p></div>'
+                f'<a class="btn line sm" href="{href}">{esc(go)}</a></div>')
+
+    pals = "".join(tale("palazzi", pal, r, "p", "lead" if k == 0 else "") for k, r in enumerate(HOME_PALAZZI) if r[0] in pal)
+    vils = "".join(tale("ville", vil, r, "v", "arch") for r in HOME_VILLE if r[0] in vil)
+
+    def hill_row(h):
+        phs = hill_photos(h)
+        img = f'<img src="{photo_src(phs[0], 500)}" alt="" loading="lazy" decoding="async">' if phs else ""
+        return (f'<li><a href="colli/{h["id"]}.html"><span class="hr-img">{img}</span><span class="hr-txt">'
+                f'<b>{esc(h["title"])}</b><small>{esc(h["tagline"])}</small></span></a></li>')
+
+    def face(d):
+        gal = [x for x in d.get("gallery", []) if x in PORTRAITS]
+        img = (f'<img src="{photo_src(PORTRAITS[gal[0]], 300)}" alt="{esc(PORTRAITS[gal[0]]["caption"])}" loading="lazy" decoding="async">' if gal else "")
+        return f'<li><a href="famiglie/{d["id"]}.html"><span class="face">{img}</span><b>{esc(d["name"])}</b></a></li>'
+
+    def step(href, pid, kind, name, text):
+        return (f'<li><a href="{href}"><span class="st-img">{home_img(pid, 700)}</span><span class="st-kind">{esc(kind)}</span>'
+                f'<b>{esc(name)}</b><span class="st-line">{esc(text)}</span></a></li>')
 
     def small(href, icon, title, text):
         return (f'<a class="chap-s" href="{href}"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg>'
                 f'<span><b>{esc(title)}</b><small>{esc(text)}</small></span></a>')
 
-    return f"""<section class="section chapters" id="chapters">
+    body = f"""
+<script>(function(){{var h=location.hash;if(h==='#browse'||h==='#timeline')location.replace('palazzi.html'+h)}})()</script>
+<section class="hero home-hero">
+  <div class="hero-wall">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <h1 class="plaque xl"><span>Rome</span><span>behind its doors</span></h1>
+        <p class="intro">A handful of families built much of the Rome you walk through: palaces, villas, gardens on the hills. Come in and see what went on inside.</p>
+      </div>
+      <div class="doors">
+        {door("palazzi.html", "barberini-ext1", len(entries), "Palazzi", "The great houses, one by one", "d-pal")}
+        {door("ville.html", "villa-doria-pamphilj-p01", len(ville), "Villas", "And castles, and poets’ rooms", "d-vil")}
+        {door("colli.html", "colle-palatino-p01", len(hills), "Hills", "Where the city began", "d-hil")}
+        {door("dynasties.html", "pam-innocent", len(dynasties), "Families", "Popes, nephews, heiresses", "d-fam")}
+      </div>
+    </div>
+  </div>
+  <div class="hero-scene">{art.hero_svg()}</div>
+</section>
+
+<section class="section h-pal" id="palazzi">
+  {head("The palazzi", "Every palace <em>has a story</em>", "The heart of this guide. Start with one of these stories, or go straight to the full list and sort it by era, style, family or architect.", "palazzi.html", "See all the palazzi")}
+  <div class="tales">{pals}</div>
+</section>
+
+<section class="section h-vil" id="villas">
+  {head("Villas, houses and castles", "Away from <em>the street</em>", "The same people also wanted air, water and a view. So they built a second Rome, among gardens.", "ville.html", "See all the villas")}
+  <div class="tales arches">{vils}</div>
+</section>
+
+<section class="section h-hil" id="hills">
+  {head("The hills of Rome", "Seven hills, <em>and three more</em>", "This is where Rome began, and where it still keeps its best views. Tap a hill on the map, or pick it from the list.", "colli.html", "See all the hills")}
+  <div class="hills-in"><div class="hills-map">{art.colli_map_svg(hills, mp)}</div>
+  <ul class="hill-rows">{"".join(hill_row(h) for h in hills)}</ul></div>
+</section>
+
+<section class="section h-fam" id="families">
+  {head("Family trees", "The people <em>who paid for it</em>", "Bankers, popes, a gardener’s son and a very determined sister-in-law. Pick a face to see the family tree and the houses it left behind.", "dynasties.html", "See all the families")}
+  <ul class="faces">{"".join(face(d) for d in dynasties)}</ul>
+</section>
+
+<section class="section h-thread" id="thread">
+  <div class="sec-head">{eyebrow("How it all connects")}<h2>One family, <em>all over the city</em></h2>
+  <p class="lede">Follow the Farnese and you walk through every part of this guide in a day.</p></div>
+  <ol class="thread">
+    {step("famiglie/farnese.html", "far-paul", "The family", "Farnese", "Alessandro Farnese became a cardinal at 25 and Pope Paul III at 66.")}
+    {step("palazzi/farnese.html", "farnese-p03", "The palace", "Palazzo Farnese", "His cardinal’s house grew to fit a pope, with a cornice by Michelangelo.")}
+    {step("ville/farnesina.html", "farnesina-p09", "The villa", "Villa Farnesina", "His grandson bought a banker’s villa across the river, and the family name stuck to it.")}
+    {step("colli/palatino.html", "colle-palatino-p02", "The hill", "Palatino", "The same grandson planted his gardens on top of an emperor’s palace.")}
+  </ol>
+</section>
+
+<section class="section tint" id="explore">
   <div class="sec-head">
-    {eyebrow("Beyond the palazzi")}
-    <h2>The rest of the city they built</h2>
-    <p class="lede">The same families built out of town and on the hilltops, married into each other and passed their houses on. Each chapter follows one side of that story.</p>
+    {eyebrow("The map")}
+    <h2>All of it on one map</h2>
+    <p class="lede">Circles are palazzi, diamonds are villas, houses and castles, and the shaded shapes are the hills. Green is open to visitors, red is closed.</p>
   </div>
-  <div class="chap-grid">
-    {big("ville.html", "borghese-pinciana-ext1", f"{len(ville)} villas, houses and castles", "Villas", "Pleasure houses in their gardens, a papal fortress and the rooms where poets lived.", "Open the villas", "c-villa")}
-    {big("colli.html", "colle-palatino-p01", f"{len(hills)} hills", "The hills of Rome", "Where the city began, what stood on each hill and what stands there now.", "Climb the hills", "c-hill")}
-    {big("dynasties.html", "art-doria-velazquez", f"{len(dynasties)} families", "Family trees", "Popes, nephews and heiresses: who was related to whom, and which houses they left.", "See the families", "c-fam")}
+  <div class="map-wrap home-map">
+    <div class="map-tools four" role="group" aria-label="Show on map">
+      <button type="button" class="hseg on" data-layer="all" aria-pressed="true">All</button><button type="button" class="hseg" data-layer="palazzi" aria-pressed="false">Palazzi</button><button type="button" class="hseg" data-layer="villas" aria-pressed="false">Villas</button><button type="button" class="hseg" data-layer="hills" aria-pressed="false">Hills</button>
+    </div>
+    <div class="map-stage">{art.map_svg(entries, mp, ville=ville, hills=hills)}
+      <div class="map-zoom" role="group" aria-label="Zoom the map">
+        <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
+      </div>
+    </div>
+    <div class="pin-card" hidden></div>
+    <p class="map-hint">Tap a marker to see which place it is. Pinch or use + to zoom in, drag to move, Fit to go back.</p>
   </div>
+</section>
+
+<section class="section h-tools">
+  <div class="sec-head">{eyebrow("More ways in")}<h2>Look closer</h2></div>
   <div class="chap-row">
-    {small("families.html", "links", "Who built what", "Every family, owner and architect, linked to their buildings")}
+    {small("palazzi.html#timeline", "timeline", "Six centuries of building", "Every palazzo on one timeline, from first stone to today")}
     {small("anatomy.html", "anatomy", "Anatomy of a palazzo", "Base, main floor, cornice, courtyard: learn to read a façade")}
+    {small("families.html", "links", "Who built what", "Every family, owner and architect, linked to their buildings")}
     {small("list.html", "heart", "My want-to-go list", "Save places as you browse, no sign-up, kept for a month")}
   </div>
 </section>
 """
+    return page("Rome behind its doors: palaces, villas, hills and families", body, current="home", cls="home")
 
 
 # ------------------------------------------------------------------ entries
@@ -511,7 +619,7 @@ def render_entry(e, entries, mp, sources):
 <article class="entry">
 <section class="entry-hero">
   <div class="entry-copy">
-    <p class="crumbs"><a href="../index.html#browse">← All palazzi</a></p>
+    <p class="crumbs"><a href="../palazzi.html">← All palazzi</a></p>
     <p class="tags">{tags(e)}</p>
     <h1>{esc(e["title"])}</h1>
     <p class="intro">{esc(e["summary"])}</p>
@@ -620,7 +728,7 @@ def build_list(entries, ville, hills=()):
   and nothing is sent anywhere.</p></div>
   <div class="list-tools">
     <button type="button" id="add-btn" class="btn solid sm" aria-expanded="false" aria-controls="addsheet">+ Add your own place</button>
-    <a class="btn line sm" href="index.html#browse">Browse palazzi</a><a class="btn line sm" href="ville.html#browse">Browse villas</a>
+    <a class="btn line sm" href="palazzi.html">Browse palazzi</a><a class="btn line sm" href="ville.html#browse">Browse villas</a>
   </div>
   {add_sheet("place to your list")}
   <p id="list-count" class="count" aria-live="polite"></p>
@@ -804,7 +912,7 @@ def render_villa(v, ville, sources, mp):
 
 <section class="vwhere">
   <h2>Where it is</h2>
-  <div class="map-stage">{art.ville_map_svg(ville, mp, root="", selected=v["id"])}
+  <div class="map-stage">{art.ville_map_svg(ville, mp, root="../", selected=v["id"])}
     <div class="map-zoom" role="group" aria-label="Zoom the map">
       <button type="button" class="zin" aria-label="Zoom in">+</button><button type="button" class="zout" aria-label="Zoom out">&minus;</button><button type="button" class="zfit" aria-label="Fit the whole map">Fit</button>
     </div>
@@ -1383,6 +1491,7 @@ def build_site(lang="en"):
         (DIST / "colli").mkdir(parents=True, exist_ok=True)
         for h in hills:
             (DIST / "colli" / f'{h["id"]}.html').write_text(render_hill(h, hills, sources, mp, hrefs), encoding="utf-8")
+    (DIST / "palazzi.html").write_text(build_palazzi_index(entries, mp, ville), encoding="utf-8")
     (DIST / "index.html").write_text(build_index(entries, mp, ville, hills, dynasties), encoding="utf-8")
     (DIST / "list.html").write_text(build_list(entries, ville, hills), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")

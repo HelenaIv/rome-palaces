@@ -199,7 +199,7 @@ LABEL_OFFSET = {"stpeters": (14, 4, "start"), "castel": (-12, -8, "end"), "popol
                 "isola": (12, 12, "start"), "navona": (-30, 4, "end"), "campo": (18, -6, "start")}
 
 
-def map_svg(entries, mp, root="", selected=None, mini=False, ville=None):
+def map_svg(entries, mp, root="", selected=None, mini=False, ville=None, hills=None):
     W, H = 900, 600
     nums = {e["id"]: i + 1 for i, e in enumerate(entries)}
     pos = {}
@@ -240,6 +240,16 @@ def map_svg(entries, mp, root="", selected=None, mini=False, ville=None):
         parts.append(f'<path class="map-grid" d="M{gx} 0V{H}"/>')
     for gy in range(0, H + 1, 100):
         parts.append(f'<path class="map-grid" d="M0 {gy}H{W}"/>')
+    hill_labs = []
+    for h in (hills or []):
+        g = mp["colli"][h["id"]]
+        hx, hy = _proj(mp, *g["c"], W, H)
+        k = W / ((mp["bounds"]["lonMax"] - mp["bounds"]["lonMin"]) * 83000)
+        parts.append(f'<a class="mhill" href="{root}colli/{h["id"]}.html" tabindex="-1" aria-hidden="true">'
+                     f'<ellipse cx="{hx:.1f}" cy="{hy:.1f}" rx="{g["rx"]*k:.1f}" ry="{g["ry"]*k:.1f}" transform="rotate({g["rot"]} {hx:.1f} {hy:.1f})"/></a>')
+        lx, ly = min(max(hx, 70), W - 80), min(max(hy, 26), H - 14)
+        hill_labs.append(f'<a class="mhill-lab" href="{root}colli/{h["id"]}.html" aria-label="{esc(h["title"])}">'
+                         f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle">{esc(h["italian"].replace("Colle ", ""))}</text></a>')
     parts.append(f'<path class="river-wide" d="{rpath}"/><path class="river" d="{rpath}"/>')
     rid = "rp-mini" if mini else "rp"
     parts.append(f'<path id="{rid}" d="{rpath}" fill="none" stroke="none"/>'
@@ -254,6 +264,7 @@ def map_svg(entries, mp, root="", selected=None, mini=False, ville=None):
         else:
             parts.append(f'<rect class="map-lm" x="{x-4:.1f}" y="{y-4:.1f}" width="8" height="8" transform="rotate(45 {x:.1f} {y:.1f})"/>')
         parts.append(f'<text class="map-label" x="{x+dx:.1f}" y="{y+dy:.1f}" text-anchor="{anchor}">{esc(lm["name"])}</text>')
+    parts.extend(hill_labs)
     parts.append('<g class="map-north" transform="translate(850 44)"><path d="M0 14L-7 -4H7Z"/><text y="30" text-anchor="middle">N</text></g>')
     for e in entries:
         x, y = pos[e["id"]]

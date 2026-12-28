@@ -171,6 +171,14 @@ function T(s) { return document.documentElement.lang === 'uk' && UKW.hasOwnPrope
     render();
   }
 
+  /* home map: show one layer at a time */
+  $$('.hseg').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $$('.hseg').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      $('.home-map .map').setAttribute('data-layer', b.dataset.layer);
+    });
+  });
+
   /* every map: on a touch screen the first tap names the palazzo instead of leaving the page */
   $$('.map-stage').forEach(function (stage) {
     var svg = $('.map', stage);
@@ -180,17 +188,17 @@ function T(s) { return document.documentElement.lang === 'uk' && UKW.hasOwnPrope
     function clearPick() {
       picked = null;
       svg.classList.remove('has-pick');
-      $$('.mk.pick', svg).forEach(function (m) { m.classList.remove('pick'); });
+      $$('.pick', svg).forEach(function (m) { m.classList.remove('pick'); });
       card.hidden = true; card.innerHTML = '';
     }
     function pick(m) {
       picked = m.getAttribute('data-id');
       svg.classList.add('has-pick');
-      $$('.mk', svg).forEach(function (x) { x.classList.toggle('pick', x === m); });
+      $$('.mk, .vmk', svg).forEach(function (x) { x.classList.toggle('pick', x === m); });
       var closed = m.getAttribute('data-access') !== 'open';
       card.innerHTML =
         '<button type="button" class="pin-x" aria-label="' + T('Close') + '">\u00d7</button>' +
-        '<h4><span class="pin-n' + (closed ? ' closed' : '') + '">' + m.getAttribute('data-n') + '</span>' +
+        '<h4><span class="pin-n' + (closed ? ' closed' : '') + '">' + (m.getAttribute('data-n') || '\u25c6') + '</span>' +
         esc(m.getAttribute('data-title')) + '</h4>' +
         '<p class="pin-where">' + esc(m.getAttribute('data-area')) + '</p>' +
         '<p class="tags"><span class="tag ' + (closed ? 'closed' : 'open') + '">' +
@@ -203,7 +211,7 @@ function T(s) { return document.documentElement.lang === 'uk' && UKW.hasOwnPrope
       var over = r.bottom - (c.top - 10), room = Math.max(0, r.top - 70);
       if (over > 0 && room > 0) window.scrollBy({ top: Math.min(over, room), behavior: 'smooth' });
     }
-    $$('.mk', svg).forEach(function (m) {
+    $$('.mk, .vmk', svg).forEach(function (m) {
       m.addEventListener('click', function (ev) {
         if (svg.__moved) { ev.preventDefault(); return; }
         if (!touchFirst()) return;
@@ -212,7 +220,7 @@ function T(s) { return document.documentElement.lang === 'uk' && UKW.hasOwnPrope
         pick(m);
       });
     });
-    svg.addEventListener('click', function (ev) { if (!ev.target.closest('.mk')) clearPick(); });
+    svg.addEventListener('click', function (ev) { if (!ev.target.closest('.mk, .vmk')) clearPick(); });
     panzoom(svg, stage);
   });
 
