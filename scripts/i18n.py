@@ -225,7 +225,7 @@ def postprocess(path, rel, lang, base_url=SITE_URL):
     doc = path.read_text(encoding="utf-8")
     if lang == "uk":
         doc = translate_html(doc)
-        doc = doc.replace('<html lang="en">', '<html lang="uk">', 1)
+        doc = doc.replace('<html lang="en">', '<html lang="uk">', 1).replace('app-title" content="Rome"', 'app-title" content="Рим"')
     page = "" if rel == "index.html" else rel
     here = base_url + ("uk/" if lang == "uk" else "") + page
     title = re.search(r"<title>(.*?)</title>", doc, re.S).group(1)

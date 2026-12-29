@@ -198,3 +198,11 @@ Owner: the home page must show everything the site has, with palazzi central but
 - Home and chapter pages use the drawn card `site/share-en.jpg` / `share-uk.jpg` (1200x630, window opening onto Galleria Colonna). Source: `scripts/share/make.py`; run it only to change the design. Story pages (palazzo, villa, hill, family) share their own first photo.
 - Titles and lines for the home card are `SHARE` in `scripts/i18n.py`. After a change, Facebook and others need a re-scrape (Sharing Debugger) because they cache.
 - Owner's workflow: every change arrives as a commit in her local repo; she pushes from GitHub Desktop and Hostinger updates. Always rebuild and commit `public/`.
+
+## Installable app and offline reading (2026-12-29)
+
+- `app.html` ("Get the app") installs the guide and saves it. Linked from the home strip (`.app-strip`), the More sheet and the footer.
+- `hosting/sw.js` = service worker (pages network first, photos from the saved copy). `site/offline.js` = install button, saving with progress, quiet updates. `build_offline()` writes the two manifests and `offline.json` (every file with a fingerprint, every photo with one address of about 800-960 px).
+- Photo keys must match in three places: `photoKey()` in sw.js, `offline_photo()` in build.py, and the photo addresses from `photo_src()`. If photos ever move to our own hosting, simplify all three.
+- Saving is only on request (about 110 MB). `OFFLINE_MB` in build.py is the number on the button; update it when many photos are added.
+- Someone who saved it gets changed files on their next online visit.

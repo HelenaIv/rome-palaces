@@ -33,6 +33,7 @@ NAV = [
     ("anatomy.html", "Anatomy", "anatomy", "anatomy", True),
     ("families.html", "Who built what", "families", "links", False),
     ("list.html", "My list", "list", "heart", True),
+    ("app.html", "Get the app", "app", "download", False),
     ("method.html", "How it works", "method", "info", False),
     ("sources.html", "Sources", "sources", "book", False),
 ]
@@ -44,6 +45,7 @@ ICONS = {
     "palazzi": '<rect x="4" y="5" width="16" height="14" rx="1"/><path d="M9 19v-6h6v6M4 9h16"/>',
     "map": '<path d="M9 5l-5 2v12l5-2 6 2 5-2V5l-5 2z"/><path d="M9 5v12M15 7v12"/>',
     "timeline": '<path d="M4 7h10M4 12h16M4 17h7"/><circle cx="17" cy="7" r="2"/><circle cx="14" cy="17" r="2"/>',
+    "download": '<path d="M12 3v11M7.5 10l4.5 4.5 4.5-4.5"/><path d="M4 17v3h16v-3"/>',
     "villa": '<path d="M3 20h18M5 20v-8l7-5 7 5v8"/><path d="M10 20v-4h4v4M8 12h.01M16 12h.01"/>',
     "hill": '<path d="M2 19l6-8 4 5 3-4 7 7z"/><circle cx="17" cy="6" r="2"/>',
     "tree": '<circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v5M6 16v-4h12v4"/>',
@@ -92,7 +94,8 @@ def page(title, body, root="", current="", description="", cls=""):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#e6ae3a"><meta name="description" content="{desc}">
 <title>{esc(title)}</title>
-<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{root}assets/touch-icon.png">
+<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{root}assets/touch-icon.png"><link rel="manifest" href="{root}manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rome">
 <link rel="stylesheet" href="{root}assets/style.css?v={ASSET_V}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -107,11 +110,11 @@ def page(title, body, root="", current="", description="", cls=""):
 <footer class="site-footer">
   <div class="plaque small"><span>Palazzi of Rome</span></div>
   <p>Stories, plans and photographs of the palaces, villas, hills and families of Rome.</p>
-  <div class="foot-links"><a href="{root}method.html">How it works</a><a href="{root}sources.html">Sources</a><a href="{root}families.html">Who built what</a></div>
+  <div class="foot-links"><a href="{root}app.html">Get the app</a><a href="{root}method.html">How it works</a><a href="{root}sources.html">Sources</a><a href="{root}families.html">Who built what</a></div>
 </footer>
 <nav class="tabbar" aria-label="Quick navigation">{tabbar}</nav>
 <div class="scrim" hidden></div>
-<script src="{root}assets/app.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/app.js?v={ASSET_V}" defer></script><script src="{root}assets/offline.js?v={ASSET_V}" defer></script>
 </body></html>
 """
 
@@ -460,6 +463,8 @@ def build_index(entries, mp, ville=(), hills=(), dynasties=()):
   </div>
   <div class="hero-scene">{art.hero_svg()}</div>
 </section>
+
+<a class="app-strip" href="app.html"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS["download"]}</svg><span><b>Take Rome with you</b><small>Put the guide on your phone and read it without internet</small></span><i aria-hidden="true">→</i></a>
 
 <section class="section h-pal" id="palazzi">
   {head("The palazzi", "Every palace <em>has a story</em>", "The heart of this guide. Start with one of these stories, or go straight to the full list and sort it by era, style, family or architect.", "palazzi.html", "See all the palazzi")}
@@ -1494,6 +1499,7 @@ def build_site(lang="en"):
     (DIST / "list.html").write_text(build_list(entries, ville, hills), encoding="utf-8")
     (DIST / "anatomy.html").write_text(build_anatomy(sources), encoding="utf-8")
     (DIST / "sources.html").write_text(build_sources(entries, sources, meta, ville, hills), encoding="utf-8")
+    (DIST / "app.html").write_text(build_app(), encoding="utf-8")
     (DIST / "method.html").write_text(build_method(), encoding="utf-8")
     for e in entries:
         (DIST / "palazzi" / f'{e["id"]}.html').write_text(render_entry(e, entries, mp, sources), encoding="utf-8")
@@ -1509,6 +1515,91 @@ def build_site(lang="en"):
             json.dumps(sorted(left.items(), key=lambda x: -x[1]), ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"Built {lang}: {len(entries)} entries, {len(ville)} villas, {len(hills)} hills and {len(sources)} sources into {DIST}"
           + (f"; {len(left)} English strings left" if uk else ""))
+
+
+def build_app():
+    """The page that installs the guide as an app and saves it for offline reading."""
+    def how(i, title, steps):
+        return f'<details id="how-{i}"><summary>{title}</summary><ol>' + "".join(f"<li>{x}</li>" for x in steps) + "</ol></details>"
+    body = f"""
+<section class="section page-head app-head">
+  <div class="section-head">{eyebrow("The app")}<h1>Take Rome <em>with you.</em></h1>
+  <p class="lede">Put the guide on your phone like an app, then save it. Stories, photographs, family trees and maps open anywhere, even where thick palace walls swallow the signal.</p></div>
+</section>
+<section class="section app-steps">
+  <div class="app-card"><span class="app-n" aria-hidden="true">I</span>
+    <h2>Put it on your home screen</h2>
+    <p>It gets its own icon and opens full screen. No store, no account, and it is free.</p>
+    <button type="button" class="btn solid" id="app-install" hidden>Install the app</button>
+    <p class="app-msg" id="app-msg" role="status"></p>
+    <div id="app-how">
+      {how("ios", "On iPhone and iPad", ["Open this page in Safari.", "Tap the Share button, the square with an arrow.", "Choose “Add to Home Screen”, then “Add”."])}
+      {how("android", "On Android", ["Open this page in Chrome.", "Tap the menu with three dots.", "Choose “Install app” or “Add to Home screen”."])}
+      {how("desk", "On a computer", ["Open this page in Chrome or Edge.", "Click the install icon at the right end of the address bar.", "Confirm with “Install”."])}
+    </div>
+  </div>
+  <div class="app-card"><span class="app-n" aria-hidden="true">II</span>
+    <h2>Save it for offline</h2>
+    <p>Every page and every photo, in English and Ukrainian. Best done on Wi-Fi, before you go out.</p>
+    <p class="ios-note" id="ios-note" hidden>On iPhone, do step I first. Then open Rome from your home screen, tap More, “Get the app”, and save it there.</p>
+    <button type="button" class="btn solid" id="off-save" data-mb="{OFFLINE_MB}">Save everything</button>
+    <progress id="off-bar" max="100" value="0" hidden aria-label="Saving"></progress>
+    <p class="app-msg" id="off-msg" role="status"></p>
+    <button type="button" class="linkish" id="off-wipe" hidden>Remove the saved copy</button>
+  </div>
+</section>
+"""
+    return page(f"Get the app – {TITLE}", body, current="app", description="Install the guide to Rome on your phone and read it without internet: stories, photographs, family trees and maps.")
+
+
+OFFLINE_MB = 110  # photos measured in the browser on 2026-12-29, plus the pages
+
+
+def offline_photo(ph):
+    """(key, address) of the one copy of a photo kept for offline reading. Keys match photoKey() in hosting/sw.js."""
+    import hashlib
+    if ph.get("flickr"):
+        return ph["flickr"], f'https://live.staticflickr.com/{ph["flickr"]}_c.jpg'
+    if ph.get("url"):
+        return ph["url"].split("://", 1)[1].split("/", 1)[1], f'{ph["url"]}?auto=format&fit=crop&w=900&q=75'
+    name = ph["file"].replace(" ", "_")
+    h = hashlib.md5(name.encode("utf-8")).hexdigest()
+    q = quote(name)
+    return name, f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/960px-{q}{'.png' if name.lower().endswith('.svg') else ''}"
+
+
+def build_offline():
+    """Manifests for installing, and offline.json: every file and photo with a fingerprint, read by site/offline.js."""
+    import hashlib
+    out = ROOT / "public"
+    icons = lambda pre: [{"src": f"{pre}assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                         {"src": f"{pre}assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+                         {"src": f"{pre}assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]
+    common = {"display": "standalone", "background_color": "#e6ae3a", "theme_color": "#e6ae3a", "categories": ["travel", "education"]}
+    en = {"id": "rome-en", "name": "Rome behind its doors", "short_name": "Rome", "lang": "en",
+          "description": "The palaces, villas, hills and families of Rome. Works offline.", "start_url": "./index.html", "scope": "./", **common, "icons": icons("")}
+    uk = {"id": "rome-uk", "name": "Рим за дверима", "short_name": "Рим", "lang": "uk",
+          "description": "Палаци, вілли, пагорби й родини Рима. Працює без інтернету.", "start_url": "./index.html", "scope": "../", **common, "icons": icons("")}
+    for d, m in ((out, en), (out / "uk", uk)):
+        (d / "manifest.webmanifest").write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
+    html = "".join(p.read_text(encoding="utf-8") for p in out.rglob("*.html"))
+    photos = {}
+    for reg in (ALLPH, PORTRAITS, ARMS):
+        for ph in reg.values():
+            if photo_src(ph, 2000).split("?")[0].rsplit("_b.jpg", 1)[0] in html or esc(photo_src(ph, 2000)).split("?")[0] in html:
+                k, u = offline_photo(ph)
+                photos[k] = u
+    files = []
+    for p in sorted(out.rglob("*")):
+        rel = p.relative_to(out).as_posix()
+        if p.is_dir() or not re.search(r"\.(html|css|js|svg|woff2|webmanifest|png)$", rel) or rel in ("sw.js", "404.html"):
+            continue
+        fp = hashlib.md5(p.read_bytes()).hexdigest()[:8]
+        files.append([rel + (f"?v={ASSET_V}" if re.search(r"assets/[^/]+\.(css|js)$", rel) else ""), fp])
+    data = {"files": files, "photos": sorted(photos.items())}
+    data["v"] = hashlib.md5(json.dumps(data).encode()).hexdigest()[:10]
+    (out / "offline.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Offline copy: {len(files)} files, {len(photos)} photos")
 
 
 def build_server_files():
@@ -1534,6 +1625,7 @@ def main():
     build_site("en")
     build_site("uk")
     build_server_files()
+    build_offline()
 
 
 if __name__ == "__main__":
