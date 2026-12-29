@@ -149,13 +149,13 @@ Visitors no longer add places into the guide's grids. Every card (palazzi and vi
 
 ## Ukrainian version (/uk/)
 
-The site is built twice: `build_site("en")` writes `dist/`, `build_site("uk")` writes `dist/uk/`. Every page has an EN/УКР switch in the header and hreflang links.
+The site is built twice: `build_site("en")` writes `public/`, `build_site("uk")` writes `public/uk/`. Every page has an EN/УКР switch in the header and hreflang links.
 
 - `content/uk/strings/*.json` – plain `{"English": "Українською"}` maps, one file per entry plus `ui.json`, `common.json`, `schemas.json`, `dynasties-*.json`, `photos-*.json`, `data-misc.json`. They are all merged; the file split is only for editing.
 - `content/uk/bodies/<palazzi|ville|colli>/<id>.md` – translated story bodies. Keep the same `{{c:…}}` and `{{img:…}}` markers as the English body.
 - `scripts/i18n.py` – `deep()` translates frontmatter and JSON data before render (keys in `SKIP_KEYS`, e.g. id, claim, source, k/t/a in schemas, are never touched); `translate_html()` translates the finished UK pages (text nodes and alt/title/aria/data attributes) and applies `PATTERNS` for dates, centuries, counts and source lines.
 - `site/app.js` – `T()` and the `UKW` table translate strings created in the browser.
-- After a build, `dist/uk-leftovers.json` lists English text still visible on UK pages. Source titles, addresses, photo credits and Italian/Latin names stay in the original on purpose.
+- After a build, `uk-leftovers.json` (repo root, not committed) lists English text still visible on UK pages. Source titles, addresses, photo credits and Italian/Latin names stay in the original on purpose.
 - Ukrainian floor numbering: English ground floor = «перший поверх», first floor = «другий поверх».
 - When an English text changes, change the Ukrainian string or body too, or the English version shows through on the UK page.
 
@@ -183,3 +183,10 @@ Owner: the home page must show everything the site has, with palazzi central but
 - The hero sign is sized from its own column (container units), so it cannot run under the photo doors. The painted façade is always shown whole on desktop. Test the hero with the real web fonts (live page), not only with sandbox fallbacks, at 390 to 2240 px.
 - Story photos are never floated or squeezed beside text: up to 1040 px wide on palazzo and villa pages, full column on hill pages, edge to edge on phones.
 - `i18n.leftovers()` ignores `<small>`, so check small captions on the Ukrainian pages by eye.
+
+## Ready for any hosting (2026-12-29)
+
+- `build.py` now writes the finished site to `public/`, and `public/` IS committed (it used to be `dist/`, ignored). After any change to content, site or scripts: rebuild and commit `public/` too.
+- `site.json` holds the site address (canonical, hreflang, sitemap, robots, link previews). Change it when the owner buys a domain, then rebuild.
+- `hosting/` holds `.htaccess` and `404.html`, copied to the root of `public/`. `robots.txt` and `sitemap.xml` are generated.
+- Fonts are self-hosted from `site/*.woff2`. Photos are still loaded from Flickr, Unsplash and Commons.

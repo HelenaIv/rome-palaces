@@ -6,7 +6,7 @@ How it works
   interface found in the built pages. A string with no translation stays in English.
 - content/uk/bodies/<palazzi|ville|colli>/<id>.md hold the translated stories (markdown only,
   same {{c:...}} and {{img:...}} markers as the English).
-- build.py renders the site twice: English into dist/, Ukrainian into dist/uk/.
+- build.py renders the site twice: English into public/, Ukrainian into public/uk/.
   After rendering, postprocess() translates the interface text left in each Ukrainian page
   and adds the language switch to every page in both languages.
 """
@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 UK = ROOT / "content" / "uk"
+SITE_URL = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))["url"].rstrip("/") + "/"
 
 SKIP_KEYS = {"id", "claim", "certainty", "source", "sources", "href", "access", "kind", "group", "status",
              "maps", "file", "url", "page", "flickr", "license", "license_url", "author", "checked",
@@ -206,13 +207,21 @@ def switch(rel, lang):
     return '<a class="lang-sw" href="%suk/%s" hreflang="uk" lang="uk" title="Українською">УКР</a>' % ("../" * depth, rel)
 
 
-def postprocess(path, rel, lang, base_url="https://helenaiv.github.io/rome-palaces/"):
+def postprocess(path, rel, lang, base_url=SITE_URL):
     doc = path.read_text(encoding="utf-8")
     if lang == "uk":
         doc = translate_html(doc)
         doc = doc.replace('<html lang="en">', '<html lang="uk">', 1)
-    alt = ('<link rel="alternate" hreflang="en" href="%s%s"><link rel="alternate" hreflang="uk" href="%suk/%s">'
-           % (base_url, rel, base_url, rel))
+    page = "" if rel == "index.html" else rel
+    here = base_url + ("uk/" if lang == "uk" else "") + page
+    title = re.search(r"<title>(.*?)</title>", doc, re.S).group(1)
+    desc = re.search(r'<meta name="description" content="([^"]*)"', doc).group(1)
+    img = re.search(r'<img src="(https://[^"]+)"', doc)
+    alt = (f'<link rel="canonical" href="{here}"><link rel="alternate" hreflang="en" href="{base_url}{page}">'
+           f'<link rel="alternate" hreflang="uk" href="{base_url}uk/{page}"><link rel="alternate" hreflang="x-default" href="{base_url}{page}">\n'
+           f'<meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">'
+           f'<meta property="og:url" content="{here}"><meta property="og:locale" content="{"uk_UA" if lang == "uk" else "en_GB"}">'
+           + (f'<meta property="og:image" content="{img.group(1)}"><meta name="twitter:card" content="summary_large_image">' if img else ""))
     doc = doc.replace("</title>", "</title>\n" + alt, 1)
     doc = doc.replace("<!--LANG-->", switch(rel, lang), 1)
     path.write_text(doc, encoding="utf-8")

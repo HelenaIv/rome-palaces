@@ -1,4 +1,4 @@
-"""Build the static Rome palazzi field guide into dist/.
+"""Build the static Rome palazzi field guide into public/.
 
 Usage: python scripts/build.py
 Validates content first and stops on any error.
@@ -17,7 +17,7 @@ from rome import (ACCESS, CERTAINTY, COLLI, HILL_STATUS, MARKER, ROOT, STATUS, V
                   load_anatomy, load_dynasties, load_entries, load_map, load_pictures, load_schemas,
                   load_photos, load_sources, validate)
 
-DIST = ROOT / "dist"
+DIST = ROOT / "public"
 LT = lambda x: x  # translator for JSON data, set per language in build_site
 SITE = ROOT / "site"
 TITLE = "Palazzi of Rome"
@@ -92,9 +92,7 @@ def page(title, body, root="", current="", description="", cls=""):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#e6ae3a"><meta name="description" content="{desc}">
 <title>{esc(title)}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap">
-<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{root}assets/touch-icon.png">
 <link rel="stylesheet" href="{root}assets/style.css?v={ASSET_V}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -1407,7 +1405,7 @@ def build_method():
 
 
 def build_site(lang="en"):
-    """Render the whole site. English goes to dist/, Ukrainian to dist/uk/."""
+    """Render the whole site. English goes to public/, Ukrainian to public/uk/."""
     global DIST
     import i18n
     uk = lang == "uk"
@@ -1456,13 +1454,13 @@ def build_site(lang="en"):
     ARMS.update({x["family"]: x for x in pics.get("arms", [])})
     entries.sort(key=lambda e: e["title"].lower())
 
-    base = ROOT / "dist"
+    base = ROOT / "public"
     DIST = base / "uk" if uk else base
     if not uk and base.exists():
         shutil.rmtree(base)
     (DIST / "palazzi").mkdir(parents=True)
     (DIST / "assets").mkdir()
-    for f in SITE.iterdir():
+    for f in sorted(SITE.iterdir()):
         shutil.copy(f, DIST / "assets" / f.name)
     if not uk:
         (DIST / ".nojekyll").write_text("", encoding="utf-8")
@@ -1507,15 +1505,35 @@ def build_site(lang="en"):
         for t in i18n.postprocess(f, rel, lang):
             left[t] = left.get(t, 0) + 1
     if uk:
-        (ROOT / "dist" / "uk-leftovers.json").write_text(
+        (ROOT / "uk-leftovers.json").write_text(
             json.dumps(sorted(left.items(), key=lambda x: -x[1]), ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"Built {lang}: {len(entries)} entries, {len(ville)} villas, {len(hills)} hills and {len(sources)} sources into {DIST}"
           + (f"; {len(left)} English strings left" if uk else ""))
 
 
+def build_server_files():
+    """What a normal web hosting expects next to the pages: 404, robots, sitemap, Apache settings."""
+    import i18n
+    out = ROOT / "public"
+    url = i18n.SITE_URL
+    for f in (ROOT / "hosting").iterdir():
+        shutil.copy(f, out / f.name)
+    rels = sorted(p.relative_to(out).as_posix() for p in out.rglob("*.html") if not p.relative_to(out).as_posix().startswith("uk/"))
+    rels = [r for r in rels if r != "404.html"]
+    clean = lambda r: "" if r == "index.html" else r
+    rows = "".join(
+        f'<url><loc>{url}{pre}{clean(r)}</loc><xhtml:link rel="alternate" hreflang="en" href="{url}{clean(r)}"/>'
+        f'<xhtml:link rel="alternate" hreflang="uk" href="{url}uk/{clean(r)}"/></url>\n' for r in rels for pre in ("", "uk/"))
+    (out / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{rows}</urlset>\n', encoding="utf-8")
+    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {url}sitemap.xml\n", encoding="utf-8")
+
+
 def main():
     build_site("en")
     build_site("uk")
+    build_server_files()
 
 
 if __name__ == "__main__":
