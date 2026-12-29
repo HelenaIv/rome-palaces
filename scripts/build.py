@@ -207,7 +207,7 @@ def inline_figs(html):
 
 def artwork_fig(aid, mode=""):
     ph = ALLPH[aid]
-    img = (f'<img src="{photo_src(ph, 900)}" alt="{esc(ph["caption"])}" loading="lazy" decoding="async" '
+    img = (f'<img src="{photo_src(ph, 1280)}" alt="{esc(ph["caption"])}" loading="lazy" decoding="async" '
            f'onerror="this.closest(\'figure\').classList.add(\'broken\')">')
     return (f'<figure class="artwork zoomable{" wide" if mode == "wide" else ""}{" photo" if ph.get("kind") != "artwork" else ""}" data-full="{photo_src(ph, 2000)}">'
             f'<div class="frame" role="button" tabindex="0" aria-label="Open larger: {esc(ph["caption"])}">{img}</div>'

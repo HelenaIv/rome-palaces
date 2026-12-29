@@ -1005,7 +1005,6 @@ body.colli .backing{margin-top:40px}
 .artwork.wide{max-width:none}
 .prose strong{font-weight:700;color:var(--ink)}
 body.colli .prose strong{color:var(--night)}
-@media (min-width:1000px){.prose .artwork.photo:not(.wide){float:right;width:46%;margin:6px 0 18px 28px}}
 .prose h2,.prose h3{clear:both}
 .prose::after{content:"";display:table;clear:both}
 .prose .fig-row{clear:both;display:grid;grid-template-columns:1fr;gap:18px;margin:26px 0}
@@ -1209,4 +1208,42 @@ body.colli .prose strong{color:var(--night)}
   .faces{--n:7}
   .chap-row{grid-template-columns:repeat(4,1fr)}
   .home-map{margin-inline:auto;max-width:1040px;border:2px solid var(--ink);border-radius:6px;padding:14px}
+}
+
+/* the sign always stays inside its own column, whatever the font; the painted façade is shown whole */
+.hero-copy{container-type:inline-size;width:100%}
+.home-hero .plaque.xl{display:flex;width:100%;max-width:520px;font-size:clamp(46px,21cqw,104px);padding:.32em .3em .4em}
+.home-hero .plaque.xl::before{left:.24em}.home-hero .plaque.xl::after{right:.24em}
+.home-hero .hero-scene{height:auto;aspect-ratio:1200/330}
+@media (max-width:699px){
+  .home-hero .plaque.xl{max-width:330px;font-size:clamp(44px,17cqw,62px)}
+  .home-hero .hero-scene{aspect-ratio:auto;height:190px}
+}
+@media (max-width:699px){
+  .door:not(.d-pal) .door-txt{grid-template-columns:1fr;gap:3px;padding:10px}
+  .door:not(.d-pal) .door-txt b{order:-1;font-size:14px}
+}
+.tale-name{text-shadow:0 1px 6px rgba(0,0,0,.75)}
+.arches .tale-name{text-shadow:none}
+.h-pal .tale-img::after{background:linear-gradient(180deg,rgba(20,14,6,0) 22%,rgba(20,14,6,.72) 58%,rgba(20,14,6,.94))}
+
+/* ---------- photos inside the stories: big, never squeezed beside the text ---------- */
+.prose .artwork,.prose .artwork.photo{float:none;clear:both;width:100%;max-width:none;margin:34px 0 40px;text-align:center}
+.prose .artwork .frame{display:inline-block;max-width:100%;vertical-align:top}
+.prose .artwork .frame img,.prose .artwork.photo .frame img{width:auto;max-width:100%;height:auto;max-height:min(880px,92vh);margin:0 auto;object-fit:contain;background:none}
+.prose .artwork figcaption{max-width:700px;margin:12px auto 0;text-align:left}
+.prose .fig-row .artwork .frame{display:block}
+.prose .fig-row .artwork .frame img,.prose .fig-row .artwork.photo .frame img{width:100%;height:clamp(300px,34vw,520px);max-height:none;object-fit:cover}
+.prose .fig-row .artwork:not(.photo) .frame img{object-fit:contain;background:#26221e}
+@media (max-width:699px){
+  .prose .artwork,.prose .artwork.photo{width:auto;margin:26px calc(-1*var(--pad)) 32px!important}
+  .prose .artwork .frame{display:block;padding:0;border:0;box-shadow:none}
+  .prose .artwork .frame img,.prose .artwork.photo .frame img{width:100%;max-height:none}
+  .prose .fig-row{gap:0;margin:0}
+  .prose .fig-row .artwork .frame img,.prose .fig-row .artwork.photo .frame img{height:auto}
+  .prose .artwork figcaption{padding:0 var(--pad)}
+}
+@media (min-width:1100px){
+  .prose>.artwork,.prose>.artwork.photo,.prose>.fig-row{width:1040px;margin-left:calc(50% - 520px)}
+  .hcols .prose>.artwork,.hcols .prose>.artwork.photo,.hcols .prose>.fig-row,.fam-wrap .prose>.artwork{width:100%;margin-left:0}
 }

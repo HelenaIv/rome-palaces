@@ -247,7 +247,8 @@ def map_svg(entries, mp, root="", selected=None, mini=False, ville=None, hills=N
         k = W / ((mp["bounds"]["lonMax"] - mp["bounds"]["lonMin"]) * 83000)
         parts.append(f'<a class="mhill" href="{root}colli/{h["id"]}.html" tabindex="-1" aria-hidden="true">'
                      f'<ellipse cx="{hx:.1f}" cy="{hy:.1f}" rx="{g["rx"]*k:.1f}" ry="{g["ry"]*k:.1f}" transform="rotate({g["rot"]} {hx:.1f} {hy:.1f})"/></a>')
-        lx, ly = min(max(hx, 70), W - 80), min(max(hy, 26), H - 14)
+        ox, oy = {"campidoglio": (98, 8), "pincio": (14, -4)}.get(h["id"], (0, 0))
+        lx, ly = min(max(hx + ox, 70), W - 80), min(max(hy + oy, 26), H - 14)
         hill_labs.append(f'<a class="mhill-lab" href="{root}colli/{h["id"]}.html" aria-label="{esc(h["title"])}">'
                          f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle">{esc(h["italian"].replace("Colle ", ""))}</text></a>')
     parts.append(f'<path class="river-wide" d="{rpath}"/><path class="river" d="{rpath}"/>')
@@ -263,6 +264,8 @@ def map_svg(entries, mp, root="", selected=None, mini=False, ville=None, hills=N
             parts.append(f'<rect class="map-area" x="{x-10:.1f}" y="{y-8:.1f}" width="20" height="16" rx="3"/>')
         else:
             parts.append(f'<rect class="map-lm" x="{x-4:.1f}" y="{y-4:.1f}" width="8" height="8" transform="rotate(45 {x:.1f} {y:.1f})"/>')
+        if hills and lm["id"] in ("venezia", "campo", "popolo", "termini"):
+            continue  # markers and hill names already fill this spot
         parts.append(f'<text class="map-label" x="{x+dx:.1f}" y="{y+dy:.1f}" text-anchor="{anchor}">{esc(lm["name"])}</text>')
     parts.extend(hill_labs)
     parts.append('<g class="map-north" transform="translate(850 44)"><path d="M0 14L-7 -4H7Z"/><text y="30" text-anchor="middle">N</text></g>')
@@ -292,6 +295,10 @@ def map_svg(entries, mp, root="", selected=None, mini=False, ville=None, hills=N
         x, y = _proj(mp, lon, lat, W, H)
         off = x < 14 or x > W - 14 or y < 14 or y > H - 14
         x, y = min(max(x, 16), W - 16), min(max(y, 16), H - 16)
+        for px, py in ([] if off else pos.values()):  # keep villas off the palazzo markers
+            d = math.hypot(x - px, y - py) or 0.01
+            if d < 36:
+                x, y = px, py - 36
         cls = "vmk" + (" off" if off else "") + (" faded" if selected else "")
         parts.append(
             f'<a class="{cls}" data-id="{v["id"]}" data-title="{esc(v["title"])}" '

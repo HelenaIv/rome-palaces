@@ -177,3 +177,9 @@ Owner: the home page must show everything the site has, with palazzi central but
 - `build_palazzi_index()` = `palazzi.html`: the full list with tabs, search, filters, the synced map and the timeline. Old links `index.html#browse` and `#timeline` redirect there.
 - Hooks only use facts already told in the entries. Their Ukrainian versions are in `content/uk/strings/ui.json`.
 - Villa markers now open the preview card on touch screens too, on every map.
+
+## Layout rules learned the hard way (2026-12-29)
+
+- The hero sign is sized from its own column (container units), so it cannot run under the photo doors. The painted façade is always shown whole on desktop. Test the hero with the real web fonts (live page), not only with sandbox fallbacks, at 390 to 2240 px.
+- Story photos are never floated or squeezed beside text: up to 1040 px wide on palazzo and villa pages, full column on hill pages, edge to edge on phones.
+- `i18n.leftovers()` ignores `<small>`, so check small captions on the Ukrainian pages by eye.
