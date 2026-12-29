@@ -190,3 +190,4 @@ Owner: the home page must show everything the site has, with palazzi central but
 - `site.json` holds the site address (canonical, hreflang, sitemap, robots, link previews). Change it when the owner buys a domain, then rebuild.
 - `hosting/` holds `.htaccess` and `404.html`, copied to the root of `public/`. `robots.txt` and `sitemap.xml` are generated.
 - Fonts are self-hosted from `site/*.woff2`. Photos are still loaded from Flickr, Unsplash and Commons.
+- Owner deploys from GitHub. Root `.htaccess`, `index.html` (fallback redirect), `netlify.toml` and `vercel.json` make a whole-repo deploy work; keep them.

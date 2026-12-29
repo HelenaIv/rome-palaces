@@ -35,7 +35,9 @@ Open `public/index.html` in a browser to preview. `public/` is committed, so the
 **The finished website is the `public/` folder.** Nothing to install: no PHP, no database, no build on the server.
 
 1. Upload everything *inside* `public/` (including the hidden `.htaccess`) to the web folder of the hosting, usually `public_html`, `www` or `htdocs`. `index.html` must sit directly in that folder.
-2. If the hosting deploys from GitHub, choose this repo, branch `main`, no build command, and publish directory `public`.
+2. If the hosting deploys from GitHub, choose this repo and branch `main`, no build command.
+   - It asks for a publish / output folder: `public` (Netlify and Vercel read it from `netlify.toml` and `vercel.json`).
+   - It has no such setting and copies the whole repo into the web folder: that works too, the root `.htaccess` serves everything from `public/`.
 3. Turn on the free SSL certificate and "force HTTPS" in the hosting panel.
 4. Put the real address in `site.json` and run `python scripts/build.py`. It is used in the sitemap, language links and link previews. The pages themselves work at any address.
 
