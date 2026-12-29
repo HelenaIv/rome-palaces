@@ -191,3 +191,4 @@ Owner: the home page must show everything the site has, with palazzi central but
 - `hosting/` holds `.htaccess` and `404.html`, copied to the root of `public/`. `robots.txt` and `sitemap.xml` are generated.
 - Fonts are self-hosted from `site/*.woff2`. Photos are still loaded from Flickr, Unsplash and Commons.
 - Owner deploys from GitHub. Root `.htaccess`, `index.html` (fallback redirect), `netlify.toml` and `vercel.json` make a whole-repo deploy work; keep them.
+- Live address: https://romatales.eu/ (Hostinger, copies the whole repo from GitHub `main` into `/domains/romatales.eu/public_html/`; the root `.htaccess` serves `public/`). GitHub Pages stays as a second copy, with canonical links pointing to romatales.eu.
