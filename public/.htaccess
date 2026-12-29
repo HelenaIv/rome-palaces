@@ -11,7 +11,7 @@ ErrorDocument 404 /404.html
   AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml application/json
 </IfModule>
 <IfModule mod_headers.c>
-  <FilesMatch "^(sw\.js|offline\.json|manifest\.webmanifest)$">
+  <FilesMatch "^(sw\.js|manifest\.webmanifest)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
