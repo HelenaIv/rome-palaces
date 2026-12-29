@@ -17,6 +17,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 UK = ROOT / "content" / "uk"
+# what people see when the home page is shared: title, line, picture description
+SHARE = {
+    "en": ("Rome behind its doors",
+           "A cannonball still stuck in a palace staircase. A corridor that lies. A villa nobody would buy. Step inside the palaces, villas and hills of Rome, and meet the families who built them.",
+           "Green shutters open onto the golden gallery of Palazzo Colonna, beside a street sign reading Rome behind its doors"),
+    "uk": ("Рим за дверима",
+           "Гарматне ядро, що досі сидить у палацових сходах. Коридор, який обманює. Вілла, яку ніхто не купив. Зазирніть у палаци, вілли й на пагорби Рима і познайомтеся з родинами, які їх збудували.",
+           "Зелені віконниці відчинені в золоту галерею палаццо Колонна, поруч табличка «Рим за дверима»"),
+}
 SITE_URL = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))["url"].rstrip("/") + "/"
 
 SKIP_KEYS = {"id", "claim", "certainty", "source", "sources", "href", "access", "kind", "group", "status",
@@ -207,6 +216,11 @@ def switch(rel, lang):
     return '<a class="lang-sw" href="%suk/%s" hreflang="uk" lang="uk" title="Українською">УКР</a>' % ("../" * depth, rel)
 
 
+def share_v(lang):
+    import hashlib
+    return hashlib.md5((ROOT / "site" / f"share-{lang}.jpg").read_bytes()).hexdigest()[:8]
+
+
 def postprocess(path, rel, lang, base_url=SITE_URL):
     doc = path.read_text(encoding="utf-8")
     if lang == "uk":
@@ -217,11 +231,23 @@ def postprocess(path, rel, lang, base_url=SITE_URL):
     title = re.search(r"<title>(.*?)</title>", doc, re.S).group(1)
     desc = re.search(r'<meta name="description" content="([^"]*)"', doc).group(1)
     img = re.search(r'<img src="(https://[^"]+)"', doc)
+    esc_attr = lambda t: t.replace("&amp;", "&").replace("&", "&amp;").replace('"', "&quot;")
+    size = ""
+    if "/" not in rel:  # home and chapter pages share the drawn card, stories share their own photo
+        if rel == "index.html":
+            title, desc = SHARE[lang][0], SHARE[lang][1]
+        pic, pic_alt = f"{base_url}assets/share-{lang}.jpg?v={share_v(lang)}", SHARE[lang][2]
+        size = '<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+    else:
+        pic, pic_alt = (img.group(1) if img else f"{base_url}assets/share-{lang}.jpg?v={share_v(lang)}"), title
+    site_name = "Палаци Риму" if lang == "uk" else "Palazzi of Rome"
+    title, desc = esc_attr(title), esc_attr(desc)
     alt = (f'<link rel="canonical" href="{here}"><link rel="alternate" hreflang="en" href="{base_url}{page}">'
            f'<link rel="alternate" hreflang="uk" href="{base_url}uk/{page}"><link rel="alternate" hreflang="x-default" href="{base_url}{page}">\n'
            f'<meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">'
            f'<meta property="og:url" content="{here}"><meta property="og:locale" content="{"uk_UA" if lang == "uk" else "en_GB"}">'
-           + (f'<meta property="og:image" content="{img.group(1)}"><meta name="twitter:card" content="summary_large_image">' if img else ""))
+           f'<meta property="og:site_name" content="{site_name}"><meta property="og:image" content="{pic}">{size}<meta property="og:image:alt" content="{esc_attr(pic_alt)}">'
+           f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="{pic}">')
     doc = doc.replace("</title>", "</title>\n" + alt, 1)
     doc = doc.replace("<!--LANG-->", switch(rel, lang), 1)
     path.write_text(doc, encoding="utf-8")

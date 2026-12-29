@@ -192,3 +192,9 @@ Owner: the home page must show everything the site has, with palazzi central but
 - Fonts are self-hosted from `site/*.woff2`. Photos are still loaded from Flickr, Unsplash and Commons.
 - Owner deploys from GitHub. Root `.htaccess`, `index.html` (fallback redirect), `netlify.toml` and `vercel.json` make a whole-repo deploy work; keep them.
 - Live address: https://romatales.eu/ (Hostinger, copies the whole repo from GitHub `main` into `/domains/romatales.eu/public_html/`; the root `.htaccess` serves `public/`). GitHub Pages stays as a second copy, with canonical links pointing to romatales.eu.
+
+## Sharing previews (2026-12-29)
+
+- Home and chapter pages use the drawn card `site/share-en.jpg` / `share-uk.jpg` (1200x630, window opening onto Galleria Colonna). Source: `scripts/share/make.py`; run it only to change the design. Story pages (palazzo, villa, hill, family) share their own first photo.
+- Titles and lines for the home card are `SHARE` in `scripts/i18n.py`. After a change, Facebook and others need a re-scrape (Sharing Debugger) because they cache.
+- Owner's workflow: every change arrives as a commit in her local repo; she pushes from GitHub Desktop and Hostinger updates. Always rebuild and commit `public/`.
