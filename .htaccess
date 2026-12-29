@@ -1,5 +1,6 @@
 # For hosting that copies the whole repository into the web folder (Git deploy):
 # every address is served from public/, and the source files stay unreachable.
+ErrorDocument 404 /public/404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteRule ^public(/|$) - [L]
